@@ -36,15 +36,6 @@
 			y: -1.0d
 		}
 		{
-			id: "293C709FF6CFFC31"
-			tasks: [{
-				id: "2EE9B3AB7DACAFFC"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: -2.0d
-		}
-		{
 			id: "5E8A8CCB737A4E66"
 			rewards: [{
 				id: "011810C931948194"
@@ -58,8 +49,8 @@
 				id: "746E1083333FFFEE"
 				type: "checkmark"
 			}]
-			x: -1.0d
-			y: -2.0d
+			x: 1.0d
+			y: -1.0d
 		}
 		{
 			id: "56CEA377B79FD7DB"
@@ -122,7 +113,7 @@
 				type: "item"
 			}]
 			x: 1.0d
-			y: -2.0d
+			y: 0.0d
 		}
 	]
 }

@@ -17,12 +17,19 @@
 	quest.049CC9206DAB9CC9.title: "航空学"
 	quest.053DA16AB02B1E7D.quest_desc: ["各种颜色的稻草人装饰物，当然...遮阳帽也可以穿戴"]
 	quest.053DA16AB02B1E7D.title: "稻草人"
-	quest.0665A5AE6D83F8AB.title: "探索深空"
+	quest.0665A5AE6D83F8AB.quest_desc: [
+		"想要踏足星空，首先需要了解星空。建造一张天文观测台，开始记录天体信息。"
+		""
+		"深空探索后续章节请看任务书 &9深空旅途&r 页。"
+	]
+	quest.0665A5AE6D83F8AB.title: "迈向群星"
 	quest.0792DDC55516F106.quest_desc: ["一种容量很大的容器且带有潜影盒的拆卸后保留容器内物品能力，由巨人动力核心合成。"]
 	quest.085CFB7125C8CE99.quest_desc: ["新的农作物种子，种植它们来制作美食"]
 	quest.085CFB7125C8CE99.title: "作物"
 	quest.0D4761FC0298B4CA.quest_desc: ["物品堆叠上限已提高"]
 	quest.0FA49665B30BAD53.title: "制作 模具"
+	quest.0FB47A29A76B9668.quest_desc: ["构造火箭的最低要求，是火箭核心+火箭控制台+若干火箭推进器+铁块密封（基础隔热）+强力胶粘连整个结构，最后在火箭核心处组装完成火箭。"]
+	quest.0FB47A29A76B9668.title: "火箭"
 	quest.1201D5EDF8846691.title: "QBZ191 突击步枪"
 	quest.14AF1620D09732A0.quest_desc: ["在巨大的寒冰迷宫中，探寻冰川和海洋中的秘密，揭开船队失踪的真相"]
 	quest.14AF1620D09732A0.title: "海灵物语"
@@ -42,7 +49,6 @@
 	quest.280BBDE90521CD69.quest_desc: ["圆面包面胚和模具合成吐司面胚"]
 	quest.280BBDE90521CD69.title: "制作 吐司面胚"
 	quest.283AA3E96B5A3E95.title: "面粉转换"
-	quest.293C709FF6CFFC31.quest_desc: [" 默认按Alt+Y选择模型，按Y触发模型动作"]
 	quest.2AD42E6D0A6CE422.quest_desc: ["将奶瓶/奶桶等放入搅拌机搅拌，获取瓶装淡奶油，将瓶装淡奶油再放入搅拌机搅拌获取黄油块"]
 	quest.2AD42E6D0A6CE422.title: "准备原料：黄油块"
 	quest.2ADE2F3C0F30AB28.title: "兑换 矿石包"
@@ -94,6 +100,8 @@
 	quest.3F6903C3E6AE602B.title: "简介"
 	quest.40B3FBC64DD71783.quest_desc: ["使用面包刀切割吐司获取吐司片。吐司片可以食用，也可以用吐司片进一步制备各种食品"]
 	quest.40B3FBC64DD71783.title: "制作 吐司片"
+	quest.41024D47E10080D2.title: "月眠神殿"
+	quest.41FFAF408A5034E0.title: "水星"
 	quest.4227E09F186789CA.quest_desc: ["新增一些果树，可以用这些果树的果实制作美食"]
 	quest.4227E09F186789CA.title: "果树"
 	quest.4AAC8843372095FE.quest_desc: ["激活传送石碑，以实现消耗经验值在两块石碑之间传送"]
@@ -102,6 +110,7 @@
 	quest.4D2AA721D02D0F67.quest_desc: ["&a使用自然保护区动物产出的物品兑换生态币，以兑换整合包中诸多道具。&r"]
 	quest.4E6C052D1C98839C.quest_desc: ["用于方便转换面粉"]
 	quest.4E6C052D1C98839C.title: "面粉转换"
+	quest.4E70414FC02A708F.title: "宇航服"
 	quest.51DAA56A35327411.quest_desc: ["添加了各种神奇的蜡烛，这些蜡烛不仅好看，还能在小范围内为玩家提供实用的Buff"]
 	quest.51DAA56A35327411.title: "蜡烛"
 	quest.52DE0882BB6912D5.quest_desc: [
@@ -121,6 +130,7 @@
 	quest.56CEA377B79FD7DB.quest_desc: ["机械师，武装起自己！"]
 	quest.58F52FCDB605AA4D.quest_desc: ["使用奶桶和玻璃瓶合成瓶装奶"]
 	quest.58F52FCDB605AA4D.title: "准备原料：瓶装奶"
+	quest.5A18E283D1573427.title: "金星"
 	quest.5E8A8CCB737A4E66.quest_desc: ["大面积防止刷怪！！！"]
 	quest.5F377F31F1635FC7.quest_desc: ["丰饶食记添加一系列农业相关作物、果树食物和装饰"]
 	quest.5F377F31F1635FC7.title: "丰饶食记"
@@ -158,6 +168,11 @@
 	quest.76E8460FAEFEEAB9.title: "准备原料：全麦面粉"
 	quest.7808DD2FE7EA5184.title: "兑换 机械地牢钥匙"
 	quest.787F180D7A09997E.title: "下界、末地更新"
+	quest.7ADE7690444157AC.quest_desc: [
+		"探索外星之前首先要收集星球相关的数据，第一个星球将从近地行星月球开始。"
+		"首先需要使用天问望远镜收集行星观测数据，用星图台将行星数据写入到星图中，当观测数据足够（即科研点达标）时，火箭即可导航至该星球。"
+	]
+	quest.7ADE7690444157AC.title: "观星"
 	quest.7DC0E43B54FCFC8F.quest_desc: ["&b本任务子章节介绍整合包科技部分内容&r"]
 	quest.7DC0E43B54FCFC8F.title: "科技飞升"
 	reward_table.103709C275B2C42D.title: "生态币矿石包"
@@ -170,7 +185,6 @@
 	task.175F258A47D5271D.title: "面粉转换"
 	task.25795AC68467FEA2.title: "果树"
 	task.2BA4B2E82C363FFC.title: "安山时代"
-	task.2EE9B3AB7DACAFFC.title: "是！史蒂夫模型"
 	task.3501D5C0A5E74429.title: "灵魂出窍"
 	task.43DE56EA9596E245.title: "蜡烛"
 	task.550A1813BB88BFD2.title: "生态币兑换"
