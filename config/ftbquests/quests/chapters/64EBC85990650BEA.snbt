@@ -2,58 +2,49 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "64ebc85990650bea"
-	group: ""
+	group: "7000000000000001"
+	icon: {
+		id: "waystones:waystone"
+	}
 	id: "64EBC85990650BEA"
-	images: [{
-		click_action: "none:"
-		height: 7.0d
-		id: "107CAE27BC24AF34"
-		image: "creaturefeature:block/spool_top"
-		rotation: 0.0d
-		width: 7.0d
-		x: 0.0d
-		y: -1.0d
-	}]
+	images: [ ]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
-			id: "0D4761FC0298B4CA"
-			tasks: [{
-				id: "79534F8142C10C81"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: 0.0d
-		}
-		{
-			id: "66A8A34342A09504"
-			tasks: [{
-				id: "3501D5C0A5E74429"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: -1.0d
-		}
-		{
-			id: "5E8A8CCB737A4E66"
+			id: "329C0186F4B04BF0"
 			rewards: [{
-				id: "011810C931948194"
+				count: 8
+				id: "7002000000000301"
 				item: {
 					count: 1
-					id: "torchmaster:megatorch"
+					id: "minecraft:cooked_beef"
 				}
 				type: "item"
 			}]
+			shape: "square"
+			size: 1.0d
 			tasks: [{
-				id: "746E1083333FFFEE"
-				type: "checkmark"
+				id: "025AA03FD1E6A2AF"
+				item: { count: 1, id: "paraglider:paraglider" }
+				type: "item"
 			}]
-			x: 1.0d
-			y: -1.0d
+			x: -5.5d
+			y: -1.5d
 		}
 		{
 			id: "56CEA377B79FD7DB"
+			rewards: [{
+				count: 4
+				id: "7002000000000302"
+				item: {
+					count: 1
+					id: "create:brass_ingot"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
 			tasks: [
 				{
 					id: "5DDE221960FD7016"
@@ -76,18 +67,8 @@
 					type: "item"
 				}
 			]
-			x: -1.0d
-			y: -1.0d
-		}
-		{
-			id: "329C0186F4B04BF0"
-			tasks: [{
-				id: "025AA03FD1E6A2AF"
-				item: { count: 1, id: "paraglider:paraglider" }
-				type: "item"
-			}]
-			x: -1.0d
-			y: 0.0d
+			x: -3.5d
+			y: -1.5d
 		}
 		{
 			id: "4AAC8843372095FE"
@@ -107,13 +88,303 @@
 					type: "item"
 				}
 			]
+			shape: "square"
+			size: 1.0d
 			tasks: [{
 				id: "4276973DD79B20F6"
 				item: { count: 1, id: "waystones:waystone" }
 				type: "item"
 			}]
+			x: -5.5d
+			y: 0.5d
+		}
+		{
+			icon: {
+				id: "minecraft:ender_eye"
+			}
+			id: "66A8A34342A09504"
+			shape: "gear"
+			size: 1.0d
+			tasks: [{
+				id: "3501D5C0A5E74429"
+				type: "checkmark"
+			}]
+			x: -3.5d
+			y: 0.5d
+		}
+		{
+			icon: {
+				id: "kubejs:andesite_original_ore_rock"
+			}
+			id: "34C7813229535028"
+			rewards: [
+				{
+					id: "7002000000000303"
+					item: {
+						count: 1
+						id: "minecraft:stone_pickaxe"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7002000000000304"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "63CE5CA074EFD10B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["34C7813229535028"]
+			icon: {
+				id: "kubejs:iron_ore_dust"
+			}
+			id: "7002000000000101"
+			min_required_tasks: 1
+			rewards: [
+				{
+					count: 4
+					id: "7002000000000305"
+					item: {
+						count: 1
+						id: "create:belt_connector"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7002000000000306"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "7002000000000201"
+					item: { count: 1, id: "minecraft:andesite" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "7002000000000202"
+					item: { count: 1, id: "minecraft:raw_iron" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "7002000000000203"
+					item: { count: 1, id: "minecraft:raw_copper" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "7002000000000204"
+					item: { count: 1, id: "create:raw_zinc" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "7002000000000205"
+					item: { count: 1, id: "minecraft:lapis_lazuli" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["34C7813229535028"]
+			icon: {
+				id: "minecraft:mace"
+			}
+			id: "7002000000000102"
+			rewards: [{
+				id: "7002000000000307"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.0d
+			tasks: [{
+				id: "7002000000000206"
+				type: "checkmark"
+			}]
 			x: 1.0d
-			y: 0.0d
+			y: 0.5d
+		}
+		{
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "0D4761FC0298B4CA"
+			shape: "gear"
+			size: 1.0d
+			tasks: [{
+				id: "79534F8142C10C81"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "torchmaster:megatorch"
+			}
+			id: "5E8A8CCB737A4E66"
+			rewards: [{
+				id: "011810C931948194"
+				item: {
+					count: 1
+					id: "torchmaster:megatorch"
+				}
+				type: "item"
+			}]
+			shape: "gear"
+			size: 1.0d
+			tasks: [{
+				id: "746E1083333FFFEE"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "sophisticatedstorage:basic_tier_upgrade"
+			}
+			id: "7002000000000103"
+			min_required_tasks: 1
+			rewards: [
+				{
+					id: "7002000000000308"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:basic_to_iron_tier_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "7002000000000309"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:packing_tape"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7002000000000207"
+					item: { count: 1, id: "sophisticatedstorage:basic_tier_upgrade" }
+					type: "item"
+				}
+				{
+					id: "7002000000000208"
+					item: { count: 1, id: "sophisticatedstorage:chest" }
+					type: "item"
+				}
+				{
+					id: "7002000000000209"
+					item: { count: 1, id: "sophisticatedstorage:barrel" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7002000000000103"]
+			icon: {
+				id: "sophisticatedstorage:stack_upgrade_tier_1"
+			}
+			id: "7002000000000104"
+			min_required_tasks: 1
+			rewards: [{
+				count: 4
+				id: "700200000000030A"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:upgrade_base"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "700200000000020A"
+					item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_1" }
+					type: "item"
+				}
+				{
+					id: "700200000000020B"
+					item: { count: 1, id: "sophisticatedstorage:compacting_upgrade" }
+					type: "item"
+				}
+				{
+					id: "700200000000020C"
+					item: { count: 1, id: "sophisticatedstorage:pickup_upgrade" }
+					type: "item"
+				}
+				{
+					id: "700200000000020D"
+					item: { count: 1, id: "sophisticatedstorage:void_upgrade" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7002000000000103"]
+			id: "7002000000000105"
+			rewards: [
+				{
+					id: "700200000000030B"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:storage_tool"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "700200000000030C"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:storage_link"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "700200000000020E"
+				item: { count: 1, id: "sophisticatedstorage:controller" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 2.0d
 		}
 	]
 }

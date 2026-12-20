@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "0bb9e78ca69384db"
-	group: ""
+	group: "7000000000000003"
 	icon: {
 		components: {
 			"ftbquests:icon": "betterend:block/end_portal"
@@ -11,172 +11,16 @@
 	}
 	id: "0BB9E78CA69384DB"
 	images: [ ]
-	order_index: 3
-	quest_links: [ ]
+	order_index: 1
+	quest_links: [{
+		id: "7007000000000401"
+		linked_quest: "0665A5AE6D83F8AB"
+		shape: "hexagon"
+		size: 1.5d
+		x: -13.0d
+		y: 2.0d
+	}]
 	quests: [
-		{
-			dependencies: [
-				"0FB47A29A76B9668"
-				"4E70414FC02A708F"
-			]
-			id: "753F1BEC85F7F64B"
-			rewards: [{
-				id: "664E9EA98B00221D"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				dimension: "northstar:moon"
-				id: "2B6AEEF6DD80D776"
-				type: "dimension"
-			}]
-			x: -10.0d
-			y: -3.5d
-		}
-		{
-			dependencies: ["753F1BEC85F7F64B"]
-			id: "5FA002B22A495EA8"
-			rewards: [{
-				id: "58E4B8FC9BA13B43"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "0F1B9ECCDF5EF356"
-				structure: "northstar:lunar_base"
-				type: "structure"
-			}]
-			x: -7.5d
-			y: -4.5d
-		}
-		{
-			dependencies: ["753F1BEC85F7F64B"]
-			id: "35AC992352B693ED"
-			rewards: [{
-				count: 10
-				id: "6E89DA983CDFD055"
-				item: {
-					components: {
-						"ftbquests:missing_item": "northstar_moon_addon:moon_bloom"
-					}
-					count: 1
-					id: "ftbquests:missing_item"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				biome: "northstar_planet_addon:moon_forest"
-				icon: {
-					id: "northstar_planet_addon:moonlight_sapling"
-				}
-				id: "6AEB87E9DD39A665"
-				type: "biome"
-			}]
-			x: -7.5d
-			y: -3.5d
-		}
-		{
-			dependencies: ["35AC992352B693ED"]
-			id: "71E03378BEA4305E"
-			rewards: [
-				{
-					id: "2BE7CA5A2E4FA8BF"
-					item: {
-						count: 1
-						id: "northstar_planet_addon:mooncake"
-					}
-					type: "item"
-				}
-				{
-					id: "6A1E4FC33F2841DB"
-					type: "xp"
-					xp: 500
-				}
-			]
-			tasks: [{
-				id: "162D15E722AD4554"
-				item: { count: 1, id: "minecraft:golden_carrot" }
-				type: "item"
-			}]
-			x: -5.5d
-			y: -3.5d
-		}
-		{
-			dependencies: ["71E03378BEA4305E"]
-			id: "566C0149AB2A0890"
-			rewards: [{
-				id: "52D285CE99CEE677"
-				type: "xp"
-				xp: 500
-			}]
-			tasks: [
-				{
-					entity: "northstar_moon_addon:lunar_deer"
-					id: "61D834271B26C89E"
-					type: "kill"
-					value: 1L
-				}
-				{
-					id: "41C8917D5E9C1B37"
-					item: { count: 1, id: "northstar_planet_addon:lunar_deer_spawn_egg" }
-					type: "item"
-				}
-			]
-			x: -3.5d
-			y: -3.5d
-		}
-		{
-			dependencies: ["0665A5AE6D83F8AB"]
-			id: "4B28334F108BC296"
-			tasks: [{
-				dimension: "northstar:mars"
-				id: "73C51D9EC1338693"
-				type: "dimension"
-			}]
-			x: -10.0d
-			y: -0.5d
-		}
-		{
-			dependencies: ["753F1BEC85F7F64B"]
-			id: "3F1932ADD92B8586"
-			rewards: [{
-				id: "50FDDA6FAFE210D1"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				biome: "northstar_planet_addon:open_hot_spring"
-				icon: {
-					id: "northstar_planet_addon:hot_spring_bucket"
-				}
-				id: "6E6B5CE49AEA2E64"
-				type: "biome"
-			}]
-			x: -7.5d
-			y: -2.5d
-		}
-		{
-			dependencies: ["0665A5AE6D83F8AB"]
-			id: "41FFAF408A5034E0"
-			tasks: [{
-				dimension: "northstar:mercury"
-				id: "67FCA59D85CE0392"
-				type: "dimension"
-			}]
-			x: -10.0d
-			y: 2.5d
-		}
-		{
-			dependencies: ["0665A5AE6D83F8AB"]
-			id: "5A18E283D1573427"
-			tasks: [{
-				dimension: "northstar:venus"
-				id: "2DDDF7C361AC3657"
-				type: "dimension"
-			}]
-			x: -10.0d
-			y: 5.0d
-		}
 		{
 			dependencies: ["0665A5AE6D83F8AB"]
 			id: "7ADE7690444157AC"
@@ -214,6 +58,8 @@
 					xp: 100
 				}
 			]
+			shape: "square"
+			size: 1.0d
 			tasks: [
 				{
 					id: "0A00ECD9090F6224"
@@ -227,7 +73,7 @@
 				}
 			]
 			x: -10.0d
-			y: -6.5d
+			y: -9.0d
 		}
 		{
 			dependencies: ["7ADE7690444157AC"]
@@ -265,6 +111,8 @@
 					xp: 100
 				}
 			]
+			shape: "square"
+			size: 1.0d
 			tasks: [
 				{
 					id: "50DBBBAC211F6BAE"
@@ -294,8 +142,8 @@
 					type: "item"
 				}
 			]
-			x: -11.0d
-			y: -5.0d
+			x: -7.5d
+			y: -10.0d
 		}
 		{
 			dependencies: ["7ADE7690444157AC"]
@@ -325,6 +173,8 @@
 					xp: 100
 				}
 			]
+			shape: "square"
+			size: 1.0d
 			tasks: [
 				{
 					id: "7AC12B0FAC95D254"
@@ -347,18 +197,1585 @@
 					type: "item"
 				}
 			]
-			x: -9.0d
-			y: -5.0d
+			x: -7.5d
+			y: -8.0d
 		}
 		{
+			dependencies: ["7ADE7690444157AC"]
+			icon: {
+				id: "northstar:electrolysis_machine"
+			}
+			id: "7007000000000101"
+			min_required_tasks: 1
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7007000000000301"
+					item: {
+						count: 1
+						id: "northstar:solar_panel"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7007000000000302"
+					item: {
+						count: 1
+						id: "northstar:oxygen_bucket"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7007000000000303"
+					item: {
+						count: 1
+						id: "northstar:liquid_hydrogen_bucket"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7007000000000201"
+					item: { count: 1, id: "northstar:electrolysis_machine" }
+					type: "item"
+				}
+				{
+					id: "7007000000000202"
+					item: { count: 1, id: "northstar:oxygen_sealer" }
+					type: "item"
+				}
+				{
+					id: "7007000000000203"
+					item: { count: 1, id: "northstar:oxygen_filler" }
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: -9.0d
+		}
+		{
+			dependencies: [
+				"0FB47A29A76B9668"
+				"4E70414FC02A708F"
+			]
+			id: "753F1BEC85F7F64B"
+			rewards: [{
+				id: "664E9EA98B00221D"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				dimension: "northstar:moon"
+				id: "2B6AEEF6DD80D776"
+				type: "dimension"
+			}]
+			x: -10.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["753F1BEC85F7F64B"]
+			id: "5FA002B22A495EA8"
+			rewards: [{
+				id: "58E4B8FC9BA13B43"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "0F1B9ECCDF5EF356"
+				structure: "northstar:lunar_base"
+				type: "structure"
+			}]
+			x: -7.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["753F1BEC85F7F64B"]
+			id: "35AC992352B693ED"
+			rewards: [{
+				count: 10
+				id: "6E89DA983CDFD055"
+				item: {
+					count: 1
+					id: "northstar_planet_addon:moon_bloom"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				biome: "northstar_planet_addon:moon_forest"
+				icon: {
+					id: "northstar_planet_addon:moonlight_sapling"
+				}
+				id: "6AEB87E9DD39A665"
+				type: "biome"
+			}]
+			x: -7.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["753F1BEC85F7F64B"]
+			id: "3F1932ADD92B8586"
+			rewards: [{
+				id: "50FDDA6FAFE210D1"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				biome: "northstar_planet_addon:open_hot_spring"
+				icon: {
+					id: "northstar_planet_addon:hot_spring_bucket"
+				}
+				id: "6E6B5CE49AEA2E64"
+				type: "biome"
+			}]
+			x: -7.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["753F1BEC85F7F64B"]
+			icon: {
+				id: "northstar_planet_addon:dreamsleep_altar"
+			}
 			id: "41024D47E10080D2"
+			rewards: [{
+				id: "4A8F12C39D6E7B01"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "square"
+			size: 1.0d
 			tasks: [{
 				id: "41F50C7DD93DF476"
 				structure: "northstar_planet_addon:moon_sleep_temple"
 				type: "structure"
 			}]
-			x: -7.5d
+			x: -4.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["35AC992352B693ED"]
+			id: "71E03378BEA4305E"
+			rewards: [
+				{
+					id: "2BE7CA5A2E4FA8BF"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:mooncake"
+					}
+					type: "item"
+				}
+				{
+					id: "6A1E4FC33F2841DB"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "162D15E722AD4554"
+				item: { count: 1, id: "minecraft:golden_carrot" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["71E03378BEA4305E"]
+			icon: {
+				id: "northstar_planet_addon:moon_deer_antler"
+			}
+			id: "566C0149AB2A0890"
+			rewards: [{
+				id: "52D285CE99CEE677"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "northstar_planet_addon:lunar_deer"
+					id: "61D834271B26C89E"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "41C8917D5E9C1B37"
+					item: { count: 1, id: "northstar_planet_addon:moon_deer_antler" }
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["566C0149AB2A0890"]
+			icon: {
+				id: "northstar_planet_addon:moon_deer_axe"
+			}
+			id: "7007000000000102"
+			min_required_tasks: 1
+			rewards: [
+				{
+					count: 6
+					id: "7007000000000304"
+					item: {
+						count: 1
+						id: "northstar:lunar_sapphire_shard"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7007000000000305"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:mooncake"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7007000000000204"
+					item: { count: 1, id: "northstar_planet_addon:moon_deer_axe" }
+					type: "item"
+				}
+				{
+					id: "7007000000000205"
+					item: { count: 1, id: "northstar_planet_addon:moon_spirit_elixir" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["0665A5AE6D83F8AB"]
+			id: "4B28334F108BC296"
+			rewards: [{
+				count: 2
+				id: "7007000000000306"
+				item: {
+					count: 1
+					id: "northstar:oxygen_bucket"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				dimension: "northstar:mars"
+				id: "73C51D9EC1338693"
+				type: "dimension"
+			}]
+			x: -10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B28334F108BC296"]
+			icon: {
+				id: "northstar_planet_addon:red_ironstone"
+			}
+			id: "7007000000000103"
+			min_required_tasks: 1
+			rewards: [
+				{
+					count: 4
+					id: "7007000000000307"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:mars_strawberry_seeds"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7007000000000308"
+					item: {
+						count: 1
+						id: "northstar:oxygen_bucket"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					biome: "northstar_planet_addon:mars_rusty_wasteland"
+					icon: {
+						id: "northstar_planet_addon:red_ironstone"
+					}
+					id: "7007000000000206"
+					type: "biome"
+				}
+				{
+					biome: "northstar_planet_addon:mars_polar_ice_cap"
+					icon: {
+						id: "northstar_planet_addon:mars_ice"
+					}
+					id: "7007000000000207"
+					type: "biome"
+				}
+				{
+					biome: "northstar_planet_addon:mars_volcanic_highlands"
+					icon: {
+						id: "minecraft:basalt"
+					}
+					id: "7007000000000208"
+					type: "biome"
+				}
+				{
+					id: "7007000000000209"
+					structure: "northstar:martian_base"
+					type: "structure"
+				}
+			]
+			x: -7.0d
 			y: -1.5d
+		}
+		{
+			dependencies: ["4B28334F108BC296"]
+			id: "7007000000000104"
+			rewards: [
+				{
+					count: 4
+					id: "7007000000000309"
+					item: {
+						count: 1
+						id: "northstar:martian_steel_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "700700000000030A"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "700700000000020A"
+				item: { count: 1, id: "northstar:martian_steel_ingot" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B28334F108BC296"]
+			icon: {
+				id: "northstar_planet_addon:rust_scorpion_stinger"
+			}
+			id: "7007000000000105"
+			min_required_tasks: 1
+			rewards: [
+				{
+					count: 2
+					id: "700700000000030B"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:anti_corrosion_coating"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "700700000000030C"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:dry_ice"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					entity: "northstar_planet_addon:demon_moth"
+					id: "700700000000020B"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "northstar_planet_addon:rust_scorpion"
+					id: "700700000000020C"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "northstar_planet_addon:ice_grub"
+					id: "700700000000020D"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "700700000000020E"
+					item: { count: 1, id: "northstar_planet_addon:demon_moth_wing_membrane" }
+					type: "item"
+				}
+				{
+					id: "700700000000020F"
+					item: { count: 1, id: "northstar_planet_addon:rust_scorpion_stinger" }
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7007000000000104"]
+			icon: {
+				id: "northstar_planet_addon:portable_cooler"
+			}
+			id: "7007000000000106"
+			rewards: [
+				{
+					count: 2
+					id: "700700000000030D"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:liquid_oxygen_coolant_tank"
+					}
+					type: "item"
+				}
+				{
+					id: "700700000000030E"
+					item: {
+						count: 1
+						id: "minecraft:lava_bucket"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7007000000000210"
+					item: { count: 1, id: "northstar_planet_addon:sandstorm_goggles" }
+					type: "item"
+				}
+				{
+					id: "7007000000000211"
+					item: { count: 1, id: "northstar_planet_addon:portable_cooler" }
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7007000000000106"]
+			hide_until_deps_visible: true
+			icon: {
+				id: "northstar_planet_addon:star_core_heart"
+			}
+			id: "7007000000000107"
+			min_required_tasks: 1
+			rewards: [
+				{
+					count: 4
+					id: "700700000000030F"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:star_core_shard"
+					}
+					type: "item"
+				}
+				{
+					count: 300
+					id: "7007000000000310"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7007000000000311"
+					type: "xp"
+					xp: 800
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					entity: "northstar_planet_addon:ares"
+					id: "7007000000000212"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "7007000000000213"
+					item: { count: 1, id: "northstar_planet_addon:star_core_shard" }
+					type: "item"
+				}
+				{
+					id: "7007000000000214"
+					item: { count: 1, id: "northstar_planet_addon:star_core_heart" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7007000000000107"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "northstar_planet_addon:molten_core_sword"
+			}
+			id: "7007000000000108"
+			min_required_tasks: 1
+			optional: true
+			rewards: [
+				{
+					id: "7007000000000312"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:star_core_heart"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7007000000000313"
+					item: {
+						count: 1
+						id: "northstar:martian_steel_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7007000000000215"
+					item: { count: 1, id: "northstar_planet_addon:molten_core_sword" }
+					type: "item"
+				}
+				{
+					id: "7007000000000216"
+					item: { count: 1, id: "northstar_planet_addon:starcore_cannon" }
+					type: "item"
+				}
+				{
+					id: "7007000000000217"
+					item: { count: 1, id: "northstar_planet_addon:molten_core_chestplate" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0665A5AE6D83F8AB"]
+			id: "41FFAF408A5034E0"
+			rewards: [{
+				count: 2
+				id: "7007000000000314"
+				item: {
+					count: 1
+					id: "northstar:liquid_hydrogen_bucket"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				dimension: "northstar:mercury"
+				id: "67FCA59D85CE0392"
+				type: "dimension"
+			}]
+			x: -10.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["41FFAF408A5034E0"]
+			icon: {
+				id: "northstar_planet_addon:mercury_sand"
+			}
+			id: "7007000000000109"
+			min_required_tasks: 1
+			rewards: [
+				{
+					count: 4
+					id: "7007000000000315"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:sunfish_jam"
+					}
+					type: "item"
+				}
+				{
+					id: "7007000000000316"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:reflection_mirror"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					biome: "northstar_planet_addon:dry_riverbed"
+					icon: {
+						id: "northstar_planet_addon:mercury_sand"
+					}
+					id: "7007000000000218"
+					type: "biome"
+				}
+				{
+					entity: "northstar_planet_addon:scorch_skink"
+					id: "7007000000000219"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "northstar_planet_addon:sand_mantis"
+					id: "700700000000021A"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "northstar_planet_addon:sunfish"
+					id: "700700000000021B"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -7.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["41FFAF408A5034E0"]
+			icon: {
+				id: "northstar:titanium_ingot"
+			}
+			id: "700700000000010A"
+			rewards: [
+				{
+					count: 4
+					id: "7007000000000317"
+					item: {
+						count: 1
+						id: "northstar:titanium_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7007000000000318"
+					item: {
+						count: 1
+						id: "northstar:tungsten_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7007000000000319"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "700700000000021C"
+					item: { count: 1, id: "northstar:titanium_ingot" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "700700000000021D"
+					item: { count: 1, id: "northstar:tungsten_ingot" }
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["41FFAF408A5034E0"]
+			icon: {
+				id: "northstar_planet_addon:corona_scale"
+			}
+			id: "700700000000010B"
+			min_required_tasks: 1
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "700700000000031A"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:corona_scale"
+					}
+					type: "item"
+				}
+				{
+					count: 200
+					id: "700700000000031B"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					entity: "northstar_planet_addon:blazing_sunfish_king"
+					id: "700700000000021E"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "700700000000021F"
+					item: { count: 1, id: "northstar_planet_addon:corona_scale" }
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["700700000000010A"]
+			icon: {
+				id: "northstar_planet_addon:messenger_bell"
+			}
+			id: "700700000000010C"
+			min_required_tasks: 1
+			rewards: [
+				{
+					count: 4
+					id: "700700000000031C"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:tungsten_anchor_pin"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "700700000000031D"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:liquid_oxygen_bomb"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7007000000000220"
+					item: { count: 1, id: "northstar_planet_addon:messenger_bell" }
+					type: "item"
+				}
+				{
+					id: "7007000000000221"
+					item: { count: 1, id: "northstar_planet_addon:tungsten_anchor_pin" }
+					type: "item"
+				}
+				{
+					id: "7007000000000222"
+					structure: "northstar_planet_addon:mercury_messenger_arena"
+					type: "structure"
+				}
+			]
+			x: -4.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["700700000000010C"]
+			hide_until_deps_visible: true
+			icon: {
+				id: "northstar_planet_addon:caduceus_core"
+			}
+			id: "700700000000010D"
+			min_required_tasks: 1
+			rewards: [
+				{
+					count: 2
+					id: "700700000000031E"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:tungsten_heater_plate"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "700700000000031F"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:liquid_oxygen_bomb"
+					}
+					type: "item"
+				}
+				{
+					count: 300
+					id: "7007000000000320"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "northstar_planet_addon:mercurius"
+					id: "7007000000000223"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "7007000000000224"
+					item: { count: 1, id: "northstar_planet_addon:caduceus_core" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["700700000000010D"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "northstar_planet_addon:janus_mask"
+			}
+			id: "700700000000010E"
+			min_required_tasks: 1
+			rewards: [
+				{
+					count: 8
+					id: "7007000000000321"
+					item: {
+						count: 1
+						id: "northstar:tungsten_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 400
+					id: "7007000000000322"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7007000000000323"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					entity: "northstar_planet_addon:janus"
+					id: "7007000000000225"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "7007000000000226"
+					item: { count: 1, id: "northstar_planet_addon:janus_mask" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["0665A5AE6D83F8AB"]
+			icon: {
+				id: "northstar_planet_addon:cloud_sail_membrane"
+			}
+			id: "700700000000010F"
+			rewards: [
+				{
+					id: "7007000000000324"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:barometer"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7007000000000325"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:cloud_algae_jelly"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				dimension: "northstar_planet_addon:venus_clouds"
+				id: "7007000000000227"
+				type: "dimension"
+			}]
+			x: -10.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["700700000000010F"]
+			icon: {
+				id: "northstar_planet_addon:fungus_fiber"
+			}
+			id: "7007000000000110"
+			min_required_tasks: 1
+			rewards: [
+				{
+					id: "7007000000000326"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:fungus_shears"
+					}
+					type: "item"
+				}
+				{
+					id: "7007000000000327"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:air_bag"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					biome: "northstar_planet_addon:metal_frost_highlands"
+					icon: {
+						id: "northstar_planet_addon:frost_scale"
+					}
+					id: "7007000000000228"
+					type: "biome"
+				}
+				{
+					id: "7007000000000229"
+					item: { count: 1, id: "northstar_planet_addon:fungus_fiber" }
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["700700000000010F"]
+			icon: {
+				id: "northstar_planet_addon:cloud_chart"
+			}
+			id: "7007000000000111"
+			min_required_tasks: 1
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "7007000000000328"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:cloud_map_fragment"
+					}
+					type: "item"
+				}
+				{
+					id: "7007000000000329"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:cloud_hook"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "700700000000022A"
+					item: { count: 1, id: "northstar_planet_addon:cloud_chart" }
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "700700000000022B"
+					item: { count: 1, id: "northstar_planet_addon:cloud_map_fragment" }
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["700700000000010F"]
+			icon: {
+				id: "northstar_planet_addon:whale_bone"
+			}
+			id: "7007000000000112"
+			min_required_tasks: 1
+			rewards: [
+				{
+					id: "700700000000032A"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:pressure_compensator"
+					}
+					type: "item"
+				}
+				{
+					id: "700700000000032B"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:acid_coating"
+					}
+					type: "item"
+				}
+				{
+					count: 300
+					id: "700700000000032C"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "northstar_planet_addon:nephele"
+					id: "700700000000022C"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "700700000000022D"
+					item: { count: 1, id: "northstar_planet_addon:whale_bone" }
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["7007000000000112"]
+			id: "5A18E283D1573427"
+			rewards: [
+				{
+					count: 4
+					id: "700700000000032D"
+					item: {
+						count: 1
+						id: "northstar:tungsten_sheet"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "700700000000032E"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:sulfur_crystal"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				dimension: "northstar:venus"
+				id: "2DDDF7C361AC3657"
+				type: "dimension"
+			}]
+			x: -1.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["5A18E283D1573427"]
+			id: "7007000000000113"
+			rewards: [
+				{
+					id: "700700000000032F"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:heat_sink"
+					}
+					type: "item"
+				}
+				{
+					id: "7007000000000330"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:ballistic_calibrator"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "700700000000022E"
+				item: { count: 1, id: "northstar_planet_addon:acid_proof_alloy_plate" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["7007000000000113"]
+			icon: {
+				id: "northstar_planet_addon:sulfur_crystal_block"
+			}
+			id: "7007000000000114"
+			min_required_tasks: 1
+			rewards: [
+				{
+					count: 4
+					id: "7007000000000331"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:pressure_stew"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7007000000000332"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:sulfur_crystal"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "700700000000022F"
+					structure: "northstar_planet_addon:observation_tower"
+					type: "structure"
+				}
+				{
+					id: "7007000000000230"
+					structure: "northstar_planet_addon:lava_tube_city"
+					type: "structure"
+				}
+				{
+					biome: "northstar_planet_addon:lava_tube_galleries"
+					icon: {
+						id: "northstar_planet_addon:sulfur_crystal_block"
+					}
+					id: "7007000000000231"
+					type: "biome"
+				}
+			]
+			x: 4.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["7007000000000114"]
+			hide_until_deps_visible: true
+			icon: {
+				id: "northstar_planet_addon:core_shard"
+			}
+			id: "7007000000000115"
+			min_required_tasks: 1
+			rewards: [
+				{
+					count: 3
+					id: "7007000000000333"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:core_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "7007000000000334"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:pressure_hammer"
+					}
+					type: "item"
+				}
+				{
+					count: 500
+					id: "7007000000000335"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "northstar_planet_addon:hephaestus"
+					id: "7007000000000232"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "7007000000000233"
+					item: { count: 1, id: "northstar_planet_addon:core_shard" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["7007000000000115"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "northstar_planet_addon:phosphoros_core"
+			}
+			id: "7007000000000116"
+			min_required_tasks: 1
+			rewards: [
+				{
+					count: 2
+					id: "7007000000000336"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:phosphoros_feast"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7007000000000337"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:cosmic_alloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 1000
+					id: "7007000000000338"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7007000000000339"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					entity: "northstar_planet_addon:aphrodite"
+					id: "7007000000000234"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "7007000000000235"
+					item: { count: 1, id: "northstar_planet_addon:phosphoros_core" }
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["753F1BEC85F7F64B"]
+			hide_dependency_lines: true
+			id: "7007000000000117"
+			rewards: [
+				{
+					count: 2
+					id: "700700000000033A"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:vacuum_sensor"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "700700000000033B"
+					item: {
+						count: 1
+						id: "create:cogwheel"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7007000000000236"
+				item: { count: 1, id: "northstar_planet_addon:vacuum_pump" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["7007000000000117"]
+			icon: {
+				id: "northstar_planet_addon:titanium_centrifuge"
+			}
+			id: "7007000000000118"
+			rewards: [
+				{
+					count: 8
+					id: "700700000000033C"
+					item: {
+						count: 1
+						id: "northstar:lunar_sapphire_shard"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "700700000000033D"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7007000000000237"
+					item: { count: 1, id: "northstar_planet_addon:titanium_centrifuge" }
+					type: "item"
+				}
+				{
+					id: "7007000000000238"
+					item: { count: 1, id: "northstar_planet_addon:lunar_silicate_residue" }
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["7007000000000118"]
+			id: "7007000000000119"
+			rewards: [
+				{
+					id: "700700000000033E"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:iron_drill_bit"
+					}
+					type: "item"
+				}
+				{
+					id: "700700000000033F"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:gold_drill_bit"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7007000000000239"
+				item: { count: 1, id: "northstar_planet_addon:pure_miner" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["7007000000000117"]
+			icon: {
+				id: "northstar_planet_addon:shuttle_controller"
+			}
+			id: "700700000000011A"
+			optional: true
+			rewards: [
+				{
+					id: "7007000000000340"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:rocket_loading_platform"
+					}
+					type: "item"
+				}
+				{
+					id: "7007000000000341"
+					item: {
+						count: 1
+						id: "northstar:auto_lander"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "700700000000023A"
+					item: { count: 1, id: "northstar_planet_addon:shuttle_controller" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "700700000000023B"
+					item: { count: 1, id: "northstar_planet_addon:refueling_dock" }
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: 15.5d
+		}
+		{
+			dependencies: [
+				"7007000000000118"
+				"7007000000000119"
+			]
+			id: "700700000000011B"
+			rewards: [
+				{
+					id: "7007000000000342"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:cosmic_alloy_drill_bit"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7007000000000343"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:cosmic_alloy_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "700700000000023C"
+				item: { count: 1, id: "northstar_planet_addon:cosmic_alloy_ingot" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["700700000000011B"]
+			hide_until_deps_visible: true
+			icon: {
+				id: "northstar_planet_addon:orbital_silo"
+			}
+			id: "700700000000011C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7007000000000344"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:orbital_piercer_rod"
+					}
+					type: "item"
+				}
+				{
+					id: "7007000000000345"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:orbital_shelter_pod"
+					}
+					type: "item"
+				}
+				{
+					id: "7007000000000346"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:orbital_supply_pod"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "700700000000023D"
+					item: { count: 1, id: "northstar_planet_addon:orbital_silo" }
+					type: "item"
+				}
+				{
+					id: "700700000000023E"
+					item: { count: 1, id: "northstar_planet_addon:orbital_designator" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 13.5d
 		}
 	]
 }

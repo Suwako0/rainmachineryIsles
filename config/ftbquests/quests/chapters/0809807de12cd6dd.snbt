@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "0809807de12cd6dd"
-	group: ""
+	group: "7000000000000004"
 	icon: {
 		id: "bountifulfares:passion_glazed_salmon"
 	}
@@ -17,7 +17,7 @@
 		x: -8.0d
 		y: -2.0d
 	}]
-	order_index: 4
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
@@ -1044,6 +1044,183 @@
 			}]
 			x: 5.5d
 			y: 6.0d
+		}
+		{
+			dependencies: ["5F377F31F1635FC7"]
+			id: "7009000000000101"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "7009000000000301"
+					item: {
+						count: 1
+						id: "bountifulfares:ceramic_clay"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7009000000000302"
+					item: {
+						count: 1
+						id: "bountifulfares:flour"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7009000000000201"
+				item: { count: 1, id: "bountifulfares:gristmill" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7009000000000101"]
+			id: "7009000000000102"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "7009000000000303"
+					item: {
+						count: 1
+						id: "bountifulfares:ceramic_dish"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7009000000000304"
+					item: {
+						count: 1
+						id: "bountifulfares:tea_leaves"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7009000000000202"
+				item: { count: 1, id: "bountifulfares:fermentation_vessel" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7009000000000102"]
+			icon: {
+				id: "bountifulfares:elderberry_wine_bottle"
+			}
+			id: "7009000000000103"
+			min_required_tasks: 1
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7009000000000305"
+					item: {
+						count: 1
+						id: "bountifulfares:passion_fruit_tart"
+					}
+					type: "item"
+				}
+				{
+					count: 80
+					id: "7009000000000306"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7009000000000203"
+					item: { count: 1, id: "bountifulfares:apple_cider_jar" }
+					type: "item"
+				}
+				{
+					id: "7009000000000204"
+					item: { count: 1, id: "bountifulfares:elderberry_wine_bottle" }
+					type: "item"
+				}
+				{
+					id: "7009000000000205"
+					item: { count: 1, id: "bountifulfares:mead_bottle" }
+					type: "item"
+				}
+				{
+					id: "7009000000000206"
+					item: { count: 1, id: "bountifulfares:green_tea_bottle" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7009000000000103"]
+			icon: {
+				id: "bountifulfares:bountiful_stew"
+			}
+			id: "7009000000000104"
+			min_required_tasks: 1
+			optional: true
+			rewards: [
+				{
+					id: "7009000000000307"
+					item: {
+						count: 1
+						id: "bountifulfares:artisan_brush"
+					}
+					type: "item"
+				}
+				{
+					count: 150
+					id: "7009000000000308"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7009000000000309"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7009000000000207"
+					item: { count: 1, id: "bountifulfares:bountiful_stew" }
+					type: "item"
+				}
+				{
+					id: "7009000000000208"
+					item: { count: 1, id: "bountifulfares:passion_glazed_salmon" }
+					type: "item"
+				}
+				{
+					id: "7009000000000209"
+					item: { count: 1, id: "bountifulfares:artisan_bread" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 5.0d
 		}
 	]
 }

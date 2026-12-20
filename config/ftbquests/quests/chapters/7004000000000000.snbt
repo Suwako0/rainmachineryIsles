@@ -1,0 +1,581 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7004000000000000"
+	group: "7000000000000002"
+	icon: {
+		id: "aeronautics:andesite_propeller"
+	}
+	id: "7004000000000000"
+	images: [ ]
+	order_index: 1
+	quest_links: [{
+		id: "7004000000000401"
+		linked_quest: "049CC9206DAB9CC9"
+		shape: "hexagon"
+		size: 1.5d
+		x: -6.0d
+		y: 0.0d
+	}]
+	quests: [
+		{
+			id: "7004000000000101"
+			rewards: [
+				{
+					count: 32
+					id: "7004000000000301"
+					item: {
+						count: 1
+						id: "minecraft:oak_planks"
+					}
+					type: "item"
+				}
+				{
+					id: "7004000000000302"
+					item: {
+						count: 1
+						id: "minecraft:shears"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7004000000000201"
+				item: { count: 1, id: "whaleborne:helm" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["7004000000000101"]
+			id: "6EBA714191D5841F"
+			rewards: [
+				{
+					id: "7004000000000303"
+					item: {
+						count: 1
+						id: "whaleborne:anchor"
+					}
+					type: "item"
+				}
+				{
+					id: "7004000000000304"
+					item: {
+						count: 1
+						id: "whaleborne:mast"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "4EC58539746B38C9"
+				item: { count: 1, id: "whaleborne:sail" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["6EBA714191D5841F"]
+			icon: {
+				id: "whaleborne:cannon"
+			}
+			id: "7004000000000102"
+			min_required_tasks: 1
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "7004000000000305"
+					item: {
+						count: 1
+						id: "minecraft:gunpowder"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7004000000000306"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7004000000000202"
+					item: { count: 1, id: "whaleborne:cannon" }
+					type: "item"
+				}
+				{
+					id: "7004000000000203"
+					item: { count: 1, id: "whaleborne:anchor" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["049CC9206DAB9CC9"]
+			icon: {
+				id: "create_aeronautics_toolgun:survival_structure_tool"
+			}
+			id: "7004000000000103"
+			min_required_tasks: 1
+			rewards: [
+				{
+					count: 2
+					id: "7004000000000307"
+					item: {
+						count: 1
+						id: "simulated:honey_glue"
+					}
+					type: "item"
+				}
+				{
+					id: "7004000000000308"
+					item: {
+						count: 1
+						id: "create_aeronautics_toolgun:disposable_vehicle_container"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7004000000000204"
+					item: { count: 1, id: "create_aeronautics_toolgun:survival_structure_tool" }
+					type: "item"
+				}
+				{
+					id: "7004000000000205"
+					item: { count: 1, id: "create_aeronautics_toolgun:magnetic_gun" }
+					type: "item"
+				}
+				{
+					id: "7004000000000206"
+					item: { count: 1, id: "create_aeronautics_toolgun:portable_structure_container" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7004000000000103"]
+			icon: {
+				id: "aeronautics_utility_objects:brass_universal_joint"
+			}
+			id: "7004000000000104"
+			min_required_tasks: 1
+			rewards: [
+				{
+					count: 2
+					id: "7004000000000309"
+					item: {
+						count: 1
+						id: "aeronautics_utility_objects:universal_joint_rod"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "700400000000030A"
+					item: {
+						count: 1
+						id: "aeronautics_utility_objects:hydraulic_rod"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7004000000000207"
+					item: { count: 1, id: "aeronautics_utility_objects:brass_universal_joint" }
+					type: "item"
+				}
+				{
+					id: "7004000000000208"
+					item: { count: 1, id: "aeronautics_utility_objects:hydraulic_connection_head" }
+					type: "item"
+				}
+				{
+					id: "7004000000000209"
+					item: { count: 1, id: "aeronautics_utility_objects:damping_stress_bearing" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7004000000000104"]
+			icon: {
+				id: "aeronautics:propeller_bearing"
+			}
+			id: "7004000000000105"
+			min_required_tasks: 1
+			rewards: [
+				{
+					id: "700400000000030B"
+					item: {
+						count: 1
+						id: "aeronautics:aviators_goggles"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "700400000000030C"
+					item: {
+						count: 1
+						id: "aeronautics:white_envelope"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "700400000000020A"
+					item: { count: 1, id: "aeronautics:andesite_propeller" }
+					type: "item"
+				}
+				{
+					id: "700400000000020B"
+					item: { count: 1, id: "aeronautics:propeller_bearing" }
+					type: "item"
+				}
+				{
+					id: "700400000000020C"
+					item: { count: 1, id: "aeronautics:white_envelope" }
+					type: "item"
+				}
+				{
+					id: "700400000000020D"
+					item: { count: 1, id: "aeronautics:adjustable_burner" }
+					type: "item"
+				}
+				{
+					id: "700400000000020E"
+					item: { count: 1, id: "simulated:red_portable_engine" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7004000000000104"]
+			icon: {
+				id: "simulated:steering_wheel"
+			}
+			id: "7004000000000106"
+			min_required_tasks: 1
+			rewards: [
+				{
+					id: "700400000000030D"
+					item: {
+						count: 1
+						id: "simulated:altitude_sensor"
+					}
+					type: "item"
+				}
+				{
+					id: "700400000000030E"
+					item: {
+						count: 1
+						id: "simulated:gimbal_sensor"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "700400000000020F"
+					item: { count: 1, id: "simulated:steering_wheel" }
+					type: "item"
+				}
+				{
+					id: "7004000000000210"
+					item: { count: 1, id: "simulated:throttle_lever" }
+					type: "item"
+				}
+				{
+					id: "7004000000000211"
+					item: { count: 1, id: "simulated:linked_typewriter" }
+					type: "item"
+				}
+				{
+					id: "7004000000000212"
+					item: { count: 1, id: "simulated:navigation_table" }
+					type: "item"
+				}
+				{
+					id: "7004000000000213"
+					item: { count: 1, id: "simulated:gyroscopic_mechanism" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"7004000000000105"
+				"7004000000000106"
+			]
+			icon: {
+				id: "aeronautics:levitite"
+			}
+			id: "7004000000000107"
+			min_required_tasks: 1
+			rewards: [
+				{
+					id: "700400000000030F"
+					item: {
+						count: 1
+						id: "create_aeronautics_toolgun:portable_structure_container"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7004000000000310"
+					item: {
+						count: 1
+						id: "createdieselgenerators:diesel_bucket"
+					}
+					type: "item"
+				}
+				{
+					id: "7004000000000311"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7004000000000214"
+					item: { count: 1, id: "aeronautics:levitite" }
+					type: "item"
+				}
+				{
+					id: "7004000000000215"
+					item: { count: 1, id: "simulated:docking_connector" }
+					type: "item"
+				}
+				{
+					id: "7004000000000216"
+					item: { count: 1, id: "create_aeronautics_toolgun:portable_structure_container" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["049CC9206DAB9CC9"]
+			icon: {
+				id: "create_submarine:ballast_tank"
+			}
+			id: "7004000000000108"
+			rewards: [
+				{
+					count: 2
+					id: "7004000000000312"
+					item: {
+						count: 1
+						id: "create_submarine:ballast_vent"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7004000000000313"
+					item: {
+						count: 1
+						id: "create_submarine:iron_pressurizer"
+					}
+					type: "item"
+				}
+				{
+					id: "7004000000000314"
+					item: {
+						count: 1
+						id: "create_submarine:oxygene_diffuser"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7004000000000217"
+					item: { count: 1, id: "create_submarine:ballast_tank" }
+					type: "item"
+				}
+				{
+					id: "7004000000000218"
+					item: { count: 1, id: "create_submarine:submarine_propeller" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7004000000000108"]
+			icon: {
+				id: "kubejs:zinc_original_ore_rock"
+			}
+			id: "7004000000000109"
+			rewards: [
+				{
+					id: "7004000000000315"
+					item: {
+						count: 1
+						id: "create_submarine:electrolyzer"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7004000000000316"
+					item: {
+						count: 1
+						id: "create:raw_zinc"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				count: 9L
+				id: "7004000000000219"
+				item: { count: 1, id: "kubejs:zinc_ore_dust" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["049CC9206DAB9CC9"]
+			icon: {
+				id: "create:track"
+			}
+			id: "700400000000010A"
+			min_required_tasks: 1
+			optional: true
+			rewards: [
+				{
+					count: 32
+					id: "7004000000000317"
+					item: {
+						count: 1
+						id: "create:track"
+					}
+					type: "item"
+				}
+				{
+					id: "7004000000000318"
+					item: {
+						count: 1
+						id: "railways:conductor_whistle"
+					}
+					type: "item"
+				}
+				{
+					id: "7004000000000319"
+					item: {
+						count: 1
+						id: "railways:red_conductor_cap"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					count: 16L
+					id: "700400000000021A"
+					item: { count: 1, id: "create:track" }
+					type: "item"
+				}
+				{
+					id: "700400000000021B"
+					item: { count: 1, id: "create:track_station" }
+					type: "item"
+				}
+				{
+					id: "700400000000021C"
+					item: { count: 1, id: "railways:semaphore" }
+					type: "item"
+				}
+				{
+					id: "700400000000021D"
+					item: { count: 1, id: "railways:handcar" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["700400000000010A"]
+			icon: {
+				id: "escalated:metal_walkway_steps"
+			}
+			id: "700400000000010B"
+			min_required_tasks: 1
+			optional: true
+			rewards: [{
+				count: 16
+				id: "700400000000031A"
+				item: {
+					count: 1
+					id: "escalated:metal_walkway_steps"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "700400000000021E"
+					item: { count: 1, id: "escalated:wooden_walkway_steps" }
+					type: "item"
+				}
+				{
+					id: "700400000000021F"
+					item: { count: 1, id: "escalated:metal_walkway_steps" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.5d
+		}
+	]
+}

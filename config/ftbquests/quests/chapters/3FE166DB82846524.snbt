@@ -2,7 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "3fe166db82846524"
-	group: ""
+	group: "7000000000000001"
+	icon: {
+		id: "paraglider:paraglider"
+	}
 	id: "3FE166DB82846524"
 	images: [ ]
 	order_index: 0
@@ -37,11 +40,61 @@
 					type: "item"
 				}
 			]
+			shape: "hexagon"
+			size: 1.5d
 			tasks: [{
 				id: "3BC347E25592B2D9"
 				type: "checkmark"
 			}]
-			x: 5.0d
+			x: -10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3F6903C3E6AE602B"]
+			icon: {
+				id: "kubejs:andesite_original_ore_rock"
+			}
+			id: "7DC0E43B54FCFC8F"
+			min_required_tasks: 1
+			rewards: [
+				{
+					count: 10
+					id: "07791EBF74F7E354"
+					item: {
+						count: 1
+						id: "minecraft:andesite"
+					}
+					type: "item"
+				}
+				{
+					id: "7001000000000301"
+					item: {
+						count: 1
+						id: "minecraft:iron_pickaxe"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "599AEDD710C70A5E"
+					item: { count: 1, id: "kubejs:andesite_dust" }
+					type: "item"
+				}
+				{
+					id: "7001000000000201"
+					item: { count: 1, id: "kubejs:iron_ore_dust" }
+					type: "item"
+				}
+				{
+					id: "7001000000000202"
+					item: { count: 1, id: "kubejs:copper_ore_dust" }
+					type: "item"
+				}
+			]
+			x: -7.5d
 			y: 0.0d
 		}
 		{
@@ -92,17 +145,86 @@
 					type: "item"
 				}
 			]
+			shape: "hexagon"
+			size: 1.5d
 			tasks: [{
 				consume_items: false
 				id: "3738BF49336CB89D"
 				item: { count: 1, id: "create:cogwheel" }
 				type: "item"
 			}]
-			x: 9.0d
+			x: -5.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["7DC0E43B54FCFC8F"]
+			dependencies: ["02DCE47C7EAEADE7"]
+			id: "7001000000000101"
+			rewards: [
+				{
+					count: 8
+					id: "7001000000000302"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7001000000000303"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.25d
+			tasks: [{
+				id: "7001000000000203"
+				item: { count: 1, id: "create:precision_mechanism" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7001000000000101"]
+			id: "0180CB955520D588"
+			rewards: [
+				{
+					count: 30
+					id: "7001000000000304"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7001000000000305"
+					item: {
+						count: 1
+						id: "minecraft:lead"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "59D4B10C8D92411E"
+				item: { count: 1, id: "ecologicalgarden:breeding_guide" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0180CB955520D588"]
 			id: "3B61D9650E9D51D7"
 			rewards: [
 				{
@@ -154,6 +276,8 @@
 					type: "item"
 				}
 			]
+			shape: "hexagon"
+			size: 1.25d
 			tasks: [
 				{
 					consume_items: false
@@ -174,149 +298,79 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: -1.0d
+			x: 3.5d
+			y: -2.5d
 		}
 		{
-			dependencies: ["3CA5851DD8FF7348"]
-			id: "34C7813229535028"
-			tasks: [{
-				id: "63CE5CA074EFD10B"
-				type: "checkmark"
-			}]
-			x: 0.5d
-			y: -3.0d
-		}
-		{
-			dependencies: ["02DCE47C7EAEADE7"]
+			dependencies: ["7001000000000101"]
 			id: "049CC9206DAB9CC9"
+			rewards: [
+				{
+					count: 2
+					id: "7001000000000306"
+					item: {
+						count: 1
+						id: "create:super_glue"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7001000000000307"
+					item: {
+						count: 1
+						id: "aeronautics:andesite_propeller"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
 			tasks: [{
 				consume_items: false
 				id: "26491E0AF2576F7F"
 				item: { count: 1, id: "simulated:physics_assembler" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: 1.0d
-		}
-		{
-			dependencies: ["7DC0E43B54FCFC8F"]
-			id: "0180CB955520D588"
-			tasks: [{
-				consume_items: false
-				id: "59D4B10C8D92411E"
-				item: { count: 1, id: "ecologicalgarden:breeding_guide" }
-				type: "item"
-			}]
-			x: 8.0d
-			y: 1.0d
-		}
-		{
-			dependencies: ["02DCE47C7EAEADE7"]
-			id: "0665A5AE6D83F8AB"
-			tasks: [{
-				consume_items: false
-				id: "750082CD44747D06"
-				item: { count: 1, id: "northstar:telescope" }
-				type: "item"
-			}]
-			x: 10.0d
-			y: -1.0d
-		}
-		{
-			dependencies: ["3CA5851DD8FF7348"]
-			id: "52DE0882BB6912D5"
-			rewards: [{
-				id: "09C88D157CA7A211"
-				type: "xp"
-				xp: 500
-			}]
-			tasks: [{
-				id: "08ACE6D3626FE7E3"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: -2.0d
-		}
-		{
-			dependencies: ["3CA5851DD8FF7348"]
-			id: "787F180D7A09997E"
-			rewards: [
-				{
-					count: 5
-					id: "796C089326BD8262"
-					item: {
-						count: 1
-						id: "betterend:ender_dust"
-					}
-					type: "item"
-				}
-				{
-					count: 10
-					id: "011357BCD0FA2ADD"
-					item: {
-						count: 1
-						id: "betternether:cincinnasite_ingot"
-					}
-					type: "item"
-				}
-			]
-			tasks: [
-				{
-					consume_items: false
-					id: "4133F5879CA968C6"
-					item: { count: 1, id: "betternether:glowstone_pile" }
-					type: "item"
-				}
-				{
-					consume_items: false
-					id: "50F9E5208D96CA87"
-					item: { count: 1, id: "betterend:ender_shard" }
-					type: "item"
-				}
-			]
 			x: 0.5d
 			y: 2.5d
 		}
 		{
-			dependencies: ["3F6903C3E6AE602B"]
+			dependencies: ["049CC9206DAB9CC9"]
+			icon: {
+				id: "dimdungeons:item_portal_key"
+			}
 			id: "3CA5851DD8FF7348"
-			rewards: [{
-				id: "75DE0220216A4795"
-				item: {
-					count: 1
-					id: "minecraft:hay_block"
+			rewards: [
+				{
+					id: "75DE0220216A4795"
+					item: {
+						count: 1
+						id: "minecraft:hay_block"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					count: 2
+					id: "7001000000000308"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.0d
 			tasks: [{
 				id: "043ADF49CE8039DF"
 				type: "checkmark"
 			}]
-			x: 3.0d
-			y: 0.0d
+			x: 2.5d
+			y: 2.5d
 		}
 		{
-			dependencies: ["3F6903C3E6AE602B"]
-			id: "7DC0E43B54FCFC8F"
-			rewards: [{
-				count: 10
-				id: "07791EBF74F7E354"
-				item: {
-					count: 1
-					id: "minecraft:andesite"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "599AEDD710C70A5E"
-				type: "checkmark"
-			}]
-			x: 7.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["02DCE47C7EAEADE7"]
+			dependencies: ["3CA5851DD8FF7348"]
 			id: "383E2C892B4B16C8"
 			rewards: [
 				{
@@ -334,100 +388,191 @@
 					xp: 500
 				}
 			]
+			shape: "hexagon"
+			size: 1.5d
 			tasks: [{
 				id: "0B301859AB880723"
-				item: { count: 1, id: "gear_giant:gear_giant_core" }
+				item: { count: 1, id: "gear_giant:gear_giant_heart" }
 				type: "item"
 			}]
-			x: 11.0d
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"3B61D9650E9D51D7"
+				"383E2C892B4B16C8"
+			]
+			dependency_requirement: "one_completed"
+			id: "0665A5AE6D83F8AB"
+			rewards: [{
+				count: 4
+				id: "7001000000000309"
+				item: {
+					count: 1
+					id: "create:sturdy_sheet"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				consume_items: false
+				id: "750082CD44747D06"
+				item: { count: 1, id: "northstar:telescope" }
+				type: "item"
+			}]
+			x: 7.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["3CA5851DD8FF7348"]
-			id: "21BEA2DA0F7A8CB3"
-			tasks: [{
-				id: "20617A1C934DC9FA"
-				item: { count: 1, id: "dimdungeons:item_portal_key" }
-				type: "item"
-			}]
-			x: 1.5d
-			y: 3.0d
-		}
-		{
-			dependencies: ["3CA5851DD8FF7348"]
-			id: "6EBA714191D5841F"
-			tasks: [{
-				id: "4EC58539746B38C9"
-				item: { count: 1, id: "whaleborne:sail" }
-				type: "item"
-			}]
-			x: 1.5d
-			y: -3.5d
-		}
-		{
-			dependencies: ["3CA5851DD8FF7348"]
+			dependencies: ["0665A5AE6D83F8AB"]
+			hide_until_deps_complete: true
 			icon: {
-				id: "aquamirae:ship_graveyard_echo"
+				id: "northstar_planet_addon:moon_deer_antler"
 			}
-			id: "14AF1620D09732A0"
+			id: "7001000000000102"
+			min_required_tasks: 1
 			rewards: [
 				{
-					count: 3
-					id: "614D7E8D26CBAD66"
+					count: 2
+					id: "700100000000030A"
 					item: {
 						count: 1
-						id: "aquamirae:sea_casserole"
+						id: "northstar:liquid_hydrogen_bucket"
 					}
 					type: "item"
 				}
 				{
-					id: "0BFC556F6827F106"
-					type: "xp"
-					xp: 500
+					count: 200
+					id: "700100000000030B"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
 				}
 			]
-			tasks: [{
-				biome: "#aquamirae:ice_maze"
-				icon: {
-					id: "aquamirae:rune_of_the_storm"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "northstar_planet_addon:lunar_deer"
+					id: "7001000000000204"
+					type: "kill"
+					value: 1L
 				}
-				id: "434558B5C337F390"
-				type: "biome"
-			}]
-			x: 0.0d
-			y: 1.5d
+				{
+					id: "7001000000000205"
+					item: { count: 1, id: "northstar_planet_addon:moon_deer_antler" }
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 0.0d
 		}
 		{
-			dependencies: ["383E2C892B4B16C8"]
-			id: "0792DDC55516F106"
-			rewards: [{
-				id: "4B504A57F0692C81"
-				type: "xp"
-				xp: 500
-			}]
-			tasks: [{
-				id: "375A67F596E5053D"
-				item: { count: 1, id: "gear_giant:brass_gear_chest" }
-				type: "item"
-			}]
-			x: 12.5d
-			y: -1.0d
+			dependencies: ["7001000000000102"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "northstar_planet_addon:molten_core_soul"
+			}
+			id: "7001000000000103"
+			min_required_tasks: 2
+			rewards: [
+				{
+					count: 4
+					id: "700100000000030C"
+					item: {
+						count: 1
+						id: "northstar:titanium_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 400
+					id: "700100000000030D"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "northstar_planet_addon:ares"
+					id: "7001000000000206"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "northstar_planet_addon:mercurius"
+					id: "7001000000000207"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "northstar_planet_addon:janus"
+					id: "7001000000000208"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 12.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["383E2C892B4B16C8"]
-			id: "1B41E68ED2E08D0E"
-			rewards: [{
-				id: "4EC3C86F9D8CCFB4"
-				type: "xp"
-				xp: 500
-			}]
-			tasks: [{
-				id: "12CFBE6A8EBD3551"
-				item: { count: 1, id: "gear_giant:mechanical_hook" }
-				type: "item"
-			}]
-			x: 12.5d
-			y: 0.5d
+			dependencies: ["7001000000000103"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "northstar_planet_addon:phosphoros_core"
+			}
+			id: "7001000000000104"
+			min_required_tasks: 1
+			rewards: [
+				{
+					count: 4
+					id: "700100000000030E"
+					item: {
+						count: 1
+						id: "northstar_planet_addon:cosmic_alloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "700100000000030F"
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
+					type: "item"
+				}
+				{
+					id: "7001000000000310"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					entity: "northstar_planet_addon:aphrodite"
+					id: "7001000000000209"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "700100000000020A"
+					item: { count: 1, id: "northstar_planet_addon:phosphoros_core" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 0.0d
 		}
 	]
 }

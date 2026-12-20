@@ -2,19 +2,44 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "5647cced0438d1e2"
-	group: ""
+	group: "7000000000000004"
+	icon: {
+		id: "kubejs:environment_coin"
+	}
 	id: "5647CCED0438D1E2"
-	images: [{
-		click_action: "none:"
-		height: 12.0d
-		id: "34E171A4A407E900"
-		image: "create:block/crafter_side"
-		rotation: 0.0d
-		width: 12.0d
-		x: -2.5d
-		y: -1.0d
-	}]
-	order_index: 2
+	images: [
+		{
+			click_action: "none:"
+			height: 9.0d
+			id: "34E171A4A407E900"
+			image: "create:block/crafter_side"
+			rotation: 0.0d
+			width: 8.5d
+			x: -5.625d
+			y: 0.125d
+		}
+		{
+			click_action: "none:"
+			height: 4.0d
+			id: "7008000000000401"
+			image: "create:block/brass_casing"
+			rotation: 0.0d
+			width: 6.75d
+			x: 3.75d
+			y: -1.625d
+		}
+		{
+			click_action: "none:"
+			height: 2.75d
+			id: "7008000000000402"
+			image: "create:block/industrial_iron_block"
+			rotation: 0.0d
+			width: 8.0d
+			x: 4.5d
+			y: 2.25d
+		}
+	]
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
@@ -35,8 +60,8 @@
 				item: { count: 1, id: "ecologicalgarden:deer_horn" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: -4.5d
+			x: -8.75d
+			y: -3.0d
 		}
 		{
 			can_repeat: true
@@ -56,8 +81,8 @@
 				item: { count: 1, id: "ecologicalgarden:marmot_grass_seed" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: -4.5d
+			x: -7.5d
+			y: -3.0d
 		}
 		{
 			can_repeat: true
@@ -77,8 +102,8 @@
 				item: { count: 1, id: "ecologicalgarden:wombat_cube_feces" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: -4.5d
+			x: -6.25d
+			y: -3.0d
 		}
 		{
 			can_repeat: true
@@ -98,8 +123,8 @@
 				item: { count: 1, id: "ecologicalgarden:alaskan_malamute_coarse_fur" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: -4.5d
+			x: -5.0d
+			y: -3.0d
 		}
 		{
 			can_repeat: true
@@ -119,8 +144,8 @@
 				item: { count: 1, id: "ecologicalgarden:arctic_fox_fur" }
 				type: "item"
 			}]
-			x: -1.0d
-			y: -4.5d
+			x: -3.75d
+			y: -3.0d
 		}
 		{
 			can_repeat: true
@@ -140,8 +165,8 @@
 				item: { count: 1, id: "ecologicalgarden:bamboo_rat_chewed_fibers" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: -4.5d
+			x: -2.5d
+			y: -3.0d
 		}
 		{
 			can_repeat: true
@@ -161,8 +186,8 @@
 				item: { count: 1, id: "ecologicalgarden:capybara_skin_secretion" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: -3.5d
+			x: -8.75d
+			y: -1.75d
 		}
 		{
 			can_repeat: true
@@ -182,8 +207,8 @@
 				item: { count: 1, id: "ecologicalgarden:fennec_fox_ear_fur" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: -3.5d
+			x: -7.5d
+			y: -1.75d
 		}
 		{
 			can_repeat: true
@@ -203,12 +228,12 @@
 				item: { count: 1, id: "ecologicalgarden:ferret_fur" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: -3.5d
+			x: -6.25d
+			y: -1.75d
 		}
 		{
+			can_repeat: true
 			id: "1FACE169BDF149B7"
-			optional: true
 			rewards: [{
 				count: 45
 				id: "577C82A5A67F4E75"
@@ -224,8 +249,8 @@
 				item: { count: 1, id: "ecologicalgarden:gerbil_drought_seed" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: -3.5d
+			x: -5.0d
+			y: -1.75d
 		}
 		{
 			can_repeat: true
@@ -245,8 +270,8 @@
 				item: { count: 1, id: "ecologicalgarden:golden_gradient_cat_fur_ball" }
 				type: "item"
 			}]
-			x: -1.0d
-			y: -3.5d
+			x: -3.75d
+			y: -1.75d
 		}
 		{
 			can_repeat: true
@@ -266,8 +291,8 @@
 				item: { count: 1, id: "ecologicalgarden:guinea_pig_fur" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: -3.5d
+			x: -2.5d
+			y: -1.75d
 		}
 		{
 			can_repeat: true
@@ -287,8 +312,8 @@
 				item: { count: 1, id: "ecologicalgarden:hedgehog_soft_spine_molting" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: -2.5d
+			x: -8.75d
+			y: -0.5d
 		}
 		{
 			can_repeat: true
@@ -308,8 +333,8 @@
 				item: { count: 1, id: "ecologicalgarden:ivory" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: -2.5d
+			x: -7.5d
+			y: -0.5d
 		}
 		{
 			can_repeat: true
@@ -329,8 +354,8 @@
 				item: { count: 1, id: "ecologicalgarden:keur_duck_egg" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: -2.5d
+			x: -6.25d
+			y: -0.5d
 		}
 		{
 			can_repeat: true
@@ -350,8 +375,8 @@
 				item: { count: 1, id: "ecologicalgarden:koala_eucalyptus_residue" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: -2.5d
+			x: -5.0d
+			y: -0.5d
 		}
 		{
 			can_repeat: true
@@ -371,8 +396,8 @@
 				item: { count: 1, id: "ecologicalgarden:lion_mane_fluff" }
 				type: "item"
 			}]
-			x: -1.0d
-			y: -2.5d
+			x: -3.75d
+			y: -0.5d
 		}
 		{
 			can_repeat: true
@@ -392,8 +417,8 @@
 				item: { count: 1, id: "ecologicalgarden:lop_eared_rabbit_down" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: -2.5d
+			x: -2.5d
+			y: -0.5d
 		}
 		{
 			can_repeat: true
@@ -413,8 +438,8 @@
 				item: { count: 1, id: "ecologicalgarden:panda_feces" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: -1.5d
+			x: -8.75d
+			y: 0.75d
 		}
 		{
 			can_repeat: true
@@ -434,8 +459,8 @@
 				item: { count: 1, id: "ecologicalgarden:peacock_feather" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: -1.5d
+			x: -7.5d
+			y: 0.75d
 		}
 		{
 			can_repeat: true
@@ -455,8 +480,8 @@
 				item: { count: 1, id: "ecologicalgarden:penguin_feather" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: -1.5d
+			x: -6.25d
+			y: 0.75d
 		}
 		{
 			can_repeat: true
@@ -476,8 +501,8 @@
 				item: { count: 1, id: "ecologicalgarden:raccoon_dog_tail" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: -1.5d
+			x: -5.0d
+			y: 0.75d
 		}
 		{
 			can_repeat: true
@@ -497,8 +522,8 @@
 				item: { count: 1, id: "ecologicalgarden:raccoon_shining_stone" }
 				type: "item"
 			}]
-			x: -1.0d
-			y: -1.5d
+			x: -3.75d
+			y: 0.75d
 		}
 		{
 			can_repeat: true
@@ -518,8 +543,8 @@
 				item: { count: 1, id: "ecologicalgarden:red_fox_tail_hair" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: -1.5d
+			x: -2.5d
+			y: 0.75d
 		}
 		{
 			can_repeat: true
@@ -539,8 +564,8 @@
 				item: { count: 1, id: "ecologicalgarden:sand_cat_paw_dander" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: -0.5d
+			x: -8.75d
+			y: 2.0d
 		}
 		{
 			can_repeat: true
@@ -560,8 +585,8 @@
 				item: { count: 1, id: "ecologicalgarden:snow_hare_winter_fur" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: -0.5d
+			x: -7.5d
+			y: 2.0d
 		}
 		{
 			can_repeat: true
@@ -581,8 +606,8 @@
 				item: { count: 1, id: "ecologicalgarden:tiger_whiskers" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: -0.5d
+			x: -6.25d
+			y: 2.0d
 		}
 		{
 			can_repeat: true
@@ -602,8 +627,8 @@
 				item: { count: 1, id: "ecologicalgarden:polar_bear_fur" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: -0.5d
+			x: -5.0d
+			y: 2.0d
 		}
 		{
 			can_repeat: true
@@ -623,8 +648,8 @@
 				item: { count: 1, id: "ecologicalgarden:wolf_fur" }
 				type: "item"
 			}]
-			x: -1.0d
-			y: -0.5d
+			x: -3.75d
+			y: 2.0d
 		}
 		{
 			can_repeat: true
@@ -644,8 +669,8 @@
 				item: { count: 1, id: "ecologicalgarden:cow_hoof" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: -0.5d
+			x: -2.5d
+			y: 2.0d
 		}
 		{
 			can_repeat: true
@@ -665,8 +690,8 @@
 				item: { count: 1, id: "ecologicalgarden:pig_fur" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: 0.5d
+			x: -6.25d
+			y: 3.25d
 		}
 		{
 			can_repeat: true
@@ -686,8 +711,8 @@
 				item: { count: 1, id: "ecologicalgarden:sugar_glider_nectar_jar" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 0.5d
+			x: -5.0d
+			y: 3.25d
 		}
 		{
 			can_repeat: false
@@ -711,11 +736,13 @@
 					type: "item"
 				}
 			]
+			shape: "hexagon"
+			size: 1.5d
 			tasks: [{
 				id: "550A1813BB88BFD2"
 				type: "checkmark"
 			}]
-			x: -2.5d
+			x: 0.0d
 			y: -5.5d
 		}
 		{
@@ -748,11 +775,14 @@
 				}
 				type: "item"
 			}]
+			shape: "hexagon"
+			size: 1.15d
 			tasks: [
 				{
 					consume_items: true
 					id: "6FF22D07FC16E60F"
-					item: { components: { "minecraft:custom_data": { GunCurrentAmmoCount: 30, GunFireMode: "AUTO", GunId: "tacz:ak47", HasBulletInBarrel: 1b } }, count: 1, id: "tacz:modern_kinetic_gun" }
+					item: { components: { "minecraft:custom_data": { GunCurrentAmmoCount: 0, GunFireMode: "AUTO", GunId: "tacz:ak47", HasBulletInBarrel: 0b } }, count: 1, id: "tacz:modern_kinetic_gun" }
+					match_components: "fuzzy"
 					type: "item"
 				}
 				{
@@ -777,8 +807,8 @@
 					type: "item"
 				}
 			]
-			x: -5.0d
-			y: 2.0d
+			x: 1.5d
+			y: 2.25d
 		}
 		{
 			can_repeat: true
@@ -810,11 +840,14 @@
 				}
 				type: "item"
 			}]
+			shape: "hexagon"
+			size: 1.15d
 			tasks: [
 				{
 					consume_items: true
 					id: "5A43FB3B5C4E0AA8"
-					item: { components: { "minecraft:custom_data": { GunCurrentAmmoCount: 10, GunFireMode: "SEMI", GunId: "tacz:mk14", HasBulletInBarrel: 1b } }, count: 1, id: "tacz:modern_kinetic_gun" }
+					item: { components: { "minecraft:custom_data": { GunCurrentAmmoCount: 0, GunFireMode: "SEMI", GunId: "tacz:mk14", HasBulletInBarrel: 0b } }, count: 1, id: "tacz:modern_kinetic_gun" }
+					match_components: "fuzzy"
 					type: "item"
 				}
 				{
@@ -839,8 +872,8 @@
 					type: "item"
 				}
 			]
-			x: -4.0d
-			y: 2.0d
+			x: 3.0d
+			y: 2.25d
 		}
 		{
 			can_repeat: true
@@ -872,11 +905,14 @@
 				}
 				type: "item"
 			}]
+			shape: "hexagon"
+			size: 1.15d
 			tasks: [
 				{
 					consume_items: true
 					id: "534FEF40902E385E"
-					item: { components: { "minecraft:custom_data": { GunCurrentAmmoCount: 30, GunFireMode: "AUTO", GunId: "tacz:qbz_95", HasBulletInBarrel: 1b } }, count: 1, id: "tacz:modern_kinetic_gun" }
+					item: { components: { "minecraft:custom_data": { GunCurrentAmmoCount: 0, GunFireMode: "AUTO", GunId: "tacz:qbz_95", HasBulletInBarrel: 0b } }, count: 1, id: "tacz:modern_kinetic_gun" }
+					match_components: "fuzzy"
 					type: "item"
 				}
 				{
@@ -901,8 +937,8 @@
 					type: "item"
 				}
 			]
-			x: -3.0d
-			y: 2.0d
+			x: 4.5d
+			y: 2.25d
 		}
 		{
 			can_repeat: true
@@ -934,11 +970,14 @@
 				}
 				type: "item"
 			}]
+			shape: "hexagon"
+			size: 1.15d
 			tasks: [
 				{
 					consume_items: true
 					id: "1324359C91D51998"
-					item: { components: { "minecraft:custom_data": { GunCurrentAmmoCount: 20, GunFireMode: "AUTO", GunId: "tacz:vector45", HasBulletInBarrel: 1b } }, count: 1, id: "tacz:modern_kinetic_gun" }
+					item: { components: { "minecraft:custom_data": { GunCurrentAmmoCount: 0, GunFireMode: "AUTO", GunId: "tacz:vector45", HasBulletInBarrel: 0b } }, count: 1, id: "tacz:modern_kinetic_gun" }
+					match_components: "fuzzy"
 					type: "item"
 				}
 				{
@@ -963,8 +1002,8 @@
 					type: "item"
 				}
 			]
-			x: -2.0d
-			y: 2.0d
+			x: 6.0d
+			y: 2.25d
 		}
 		{
 			can_repeat: true
@@ -996,11 +1035,14 @@
 				}
 				type: "item"
 			}]
+			shape: "hexagon"
+			size: 1.15d
 			tasks: [
 				{
 					consume_items: true
 					id: "0AADA50A2E6D0D48"
-					item: { components: { "minecraft:custom_data": { GunCurrentAmmoCount: 75, GunFireMode: "AUTO", GunId: "tacz:m249", HasBulletInBarrel: 1b } }, count: 1, id: "tacz:modern_kinetic_gun" }
+					item: { components: { "minecraft:custom_data": { GunCurrentAmmoCount: 0, GunFireMode: "AUTO", GunId: "tacz:m249", HasBulletInBarrel: 0b } }, count: 1, id: "tacz:modern_kinetic_gun" }
+					match_components: "fuzzy"
 					type: "item"
 				}
 				{
@@ -1025,8 +1067,8 @@
 					type: "item"
 				}
 			]
-			x: -1.0d
-			y: 2.0d
+			x: 7.5d
+			y: 2.25d
 		}
 		{
 			can_repeat: true
@@ -1042,6 +1084,7 @@
 				}
 				type: "item"
 			}]
+			shape: "square"
 			tasks: [
 				{
 					consume_items: true
@@ -1051,13 +1094,14 @@
 					type: "item"
 				}
 				{
+					consume_items: true
 					id: "556F10EEAF9616DC"
 					item: { count: 1, id: "create:sturdy_sheet" }
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 2.0d
+			x: 1.5d
+			y: -2.5d
 		}
 		{
 			can_repeat: true
@@ -1072,6 +1116,7 @@
 				table_id: 1168413359128888365L
 				type: "random"
 			}]
+			shape: "square"
 			tasks: [
 				{
 					consume_items: true
@@ -1088,8 +1133,8 @@
 					type: "item"
 				}
 			]
-			x: -4.5d
-			y: 3.0d
+			x: 4.5d
+			y: -2.5d
 		}
 		{
 			can_repeat: true
@@ -1105,6 +1150,7 @@
 				}
 				type: "item"
 			}]
+			shape: "square"
 			tasks: [
 				{
 					consume_items: true
@@ -1120,8 +1166,8 @@
 					type: "item"
 				}
 			]
-			x: -3.5d
-			y: 3.0d
+			x: 6.0d
+			y: -2.5d
 		}
 		{
 			can_repeat: true
@@ -1137,6 +1183,7 @@
 				}
 				type: "item"
 			}]
+			shape: "square"
 			tasks: [{
 				consume_items: true
 				count: 50L
@@ -1144,8 +1191,8 @@
 				item: { count: 1, id: "kubejs:environment_coin" }
 				type: "item"
 			}]
-			x: -2.5d
-			y: 3.0d
+			x: 2.25d
+			y: -0.75d
 		}
 		{
 			can_repeat: true
@@ -1159,6 +1206,7 @@
 				table_id: 6322903197217801748L
 				type: "choice"
 			}]
+			shape: "square"
 			tasks: [{
 				consume_items: true
 				count: 50L
@@ -1166,8 +1214,8 @@
 				item: { count: 1, id: "kubejs:environment_coin" }
 				type: "item"
 			}]
-			x: -1.5d
-			y: 3.0d
+			x: 3.75d
+			y: -0.75d
 		}
 		{
 			can_repeat: true
@@ -1181,6 +1229,7 @@
 				table_id: 3679421311508177661L
 				type: "random"
 			}]
+			shape: "square"
 			tasks: [{
 				consume_items: true
 				count: 50L
@@ -1188,10 +1237,11 @@
 				item: { count: 1, id: "kubejs:environment_coin" }
 				type: "item"
 			}]
-			x: -0.5d
-			y: 3.0d
+			x: 5.25d
+			y: -0.75d
 		}
 		{
+			can_repeat: true
 			icon: {
 				id: "dimdungeons:item_portal_key"
 			}
@@ -1202,6 +1252,7 @@
 				id: "76CF0A06B91BA47A"
 				type: "command"
 			}]
+			shape: "square"
 			tasks: [{
 				consume_items: true
 				count: 100L
@@ -1209,8 +1260,8 @@
 				item: { count: 1, id: "kubejs:environment_coin" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: 4.0d
+			x: 3.0d
+			y: -2.5d
 		}
 	]
 }

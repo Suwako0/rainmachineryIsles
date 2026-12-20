@@ -1,0 +1,350 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "700a000000000000"
+	group: "7000000000000004"
+	icon: {
+		id: "simulatedcoasters:coaster_cart"
+	}
+	id: "700A000000000000"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "simulatedcoasters:coaster_track"
+			}
+			id: "700A000000000101"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "700A000000000301"
+					item: {
+						count: 1
+						id: "simulatedcoasters:coaster_anchorpoint"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "700A000000000302"
+					item: {
+						count: 1
+						id: "simulatedcoasters:rivet"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "700A000000000303"
+					item: {
+						count: 1
+						id: "create:metal_girder"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "700A000000000201"
+					item: { count: 1, id: "simulatedcoasters:coaster_anchorpoint" }
+					type: "item"
+				}
+				{
+					id: "700A000000000202"
+					item: { count: 1, id: "simulatedcoasters:coaster_track" }
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["700A000000000101"]
+			id: "700A000000000102"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "700A000000000304"
+					item: {
+						count: 1
+						id: "simulatedcoasters:red_balloon"
+					}
+					type: "item"
+				}
+				{
+					count: 80
+					id: "700A000000000305"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "700A000000000203"
+				item: { count: 1, id: "simulatedcoasters:coaster_cart" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -2.5d
+		}
+		{
+			icon: {
+				id: "casualswing:oak_swing_seat"
+			}
+			id: "700A000000000103"
+			min_required_tasks: 1
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "700A000000000306"
+					item: {
+						count: 1
+						id: "casualswing:oak_swing_seat"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "700A000000000307"
+					item: {
+						count: 1
+						id: "casualswing:fabric_rope"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "700A000000000204"
+					item: { count: 1, id: "casualswing:thick_swing_rope" }
+					type: "item"
+				}
+				{
+					id: "700A000000000205"
+					item: { count: 1, id: "casualswing:thin_swing_rope" }
+					type: "item"
+				}
+				{
+					id: "700A000000000206"
+					item: { count: 1, id: "casualswing:fabric_rope" }
+					type: "item"
+				}
+				{
+					id: "700A000000000207"
+					item: { count: 1, id: "casualswing:end_rod_rope" }
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["700A000000000103"]
+			icon: {
+				id: "casualswing:sea_lantern_moon_swing_seat"
+			}
+			id: "700A000000000104"
+			min_required_tasks: 1
+			optional: true
+			rewards: [
+				{
+					id: "700A000000000308"
+					item: {
+						count: 1
+						id: "casualswing:sea_lantern_moon_swing_seat"
+					}
+					type: "item"
+				}
+				{
+					count: 60
+					id: "700A000000000309"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "700A000000000208"
+					item: { count: 1, id: "casualswing:backed_oak_swing_seat" }
+					type: "item"
+				}
+				{
+					id: "700A000000000209"
+					item: { count: 1, id: "casualswing:backed_cherry_swing_seat" }
+					type: "item"
+				}
+				{
+					id: "700A00000000020A"
+					item: { count: 1, id: "casualswing:quartz_moon_swing_seat" }
+					type: "item"
+				}
+				{
+					id: "700A00000000020B"
+					item: { count: 1, id: "casualswing:sea_lantern_moon_swing_seat" }
+					type: "item"
+				}
+				{
+					id: "700A00000000020C"
+					item: { count: 1, id: "casualswing:blue_ice_moon_swing_seat" }
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:framed_glass"
+			}
+			id: "700A000000000105"
+			min_required_tasks: 1
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "700A00000000030A"
+					item: {
+						count: 1
+						id: "create:framed_glass"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "700A00000000030B"
+					item: {
+						count: 1
+						id: "create:tiled_glass_pane"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "700A00000000020D"
+					item: { count: 1, id: "minecraft:glass" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "700A00000000020E"
+					item: { count: 1, id: "create:framed_glass" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "700A00000000020F"
+					item: { count: 1, id: "create:tiled_glass" }
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "livingwind:wind_vane"
+			}
+			id: "700A000000000106"
+			min_required_tasks: 1
+			optional: true
+			rewards: [
+				{
+					id: "700A00000000030C"
+					item: {
+						count: 1
+						id: "livingwind:windmill"
+					}
+					type: "item"
+				}
+				{
+					count: 60
+					id: "700A00000000030D"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "700A000000000210"
+					item: { count: 1, id: "livingwind:wind_vane" }
+					type: "item"
+				}
+				{
+					id: "700A000000000211"
+					item: { count: 1, id: "livingwind:windmill" }
+					type: "item"
+				}
+				{
+					id: "700A000000000212"
+					item: { count: 1, id: "livingwind:redstone_wind_vane" }
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "minecraft:name_tag"
+			}
+			id: "700A000000000107"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "700A00000000030E"
+					item: {
+						count: 1
+						id: "minecraft:name_tag"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "700A00000000030F"
+					item: {
+						count: 1
+						id: "minecraft:cod"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [{
+				id: "700A000000000213"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+	]
+}

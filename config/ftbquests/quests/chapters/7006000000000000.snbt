@@ -1,0 +1,949 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7006000000000000"
+	group: "7000000000000003"
+	icon: {
+		id: "aquamirae:ship_graveyard_echo"
+	}
+	id: "7006000000000000"
+	images: [ ]
+	order_index: 0
+	quest_links: [
+		{
+			id: "7006000000000401"
+			linked_quest: "3CA5851DD8FF7348"
+			size: 1.5d
+			x: -9.5d
+			y: 0.0d
+		}
+		{
+			id: "7006000000000402"
+			linked_quest: "52DE0882BB6912D5"
+			x: -6.5d
+			y: -5.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["3CA5851DD8FF7348"]
+			hide_dependency_lines: true
+			icon: {
+				id: "immersive_pillagers:raiders_horn"
+			}
+			id: "7006000000000101"
+			min_required_tasks: 1
+			rewards: [
+				{
+					count: 32
+					id: "7006000000000301"
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
+					type: "item"
+				}
+				{
+					count: 60
+					id: "7006000000000302"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					icon: {
+						id: "immersive_pillagers:raiders_horn"
+					}
+					id: "7006000000000201"
+					structure: "immersive_pillagers:camp"
+					type: "structure"
+				}
+				{
+					icon: {
+						id: "immersive_pillagers:research_note"
+					}
+					id: "7006000000000202"
+					structure: "immersive_pillagers:lab"
+					type: "structure"
+				}
+				{
+					icon: {
+						id: "immersive_pillagers:research_note"
+					}
+					id: "7006000000000203"
+					structure: "immersive_pillagers:snow_lab"
+					type: "structure"
+				}
+				{
+					icon: {
+						id: "immersive_pillagers:research_note"
+					}
+					id: "7006000000000204"
+					structure: "immersive_pillagers:desert_lab"
+					type: "structure"
+				}
+			]
+			x: -3.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7006000000000101"]
+			icon: {
+				id: "immersive_pillagers:research_note"
+			}
+			id: "7006000000000102"
+			min_required_tasks: 1
+			rewards: [
+				{
+					id: "7006000000000303"
+					item: {
+						count: 1
+						id: "immersive_pillagers:rusty_key"
+					}
+					type: "item"
+				}
+				{
+					count: 80
+					id: "7006000000000304"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7006000000000205"
+					item: { count: 1, id: "immersive_pillagers:research_note" }
+					type: "item"
+				}
+				{
+					id: "7006000000000206"
+					item: { count: 1, id: "immersive_pillagers:rusty_key" }
+					type: "item"
+				}
+				{
+					id: "7006000000000207"
+					item: { count: 1, id: "immersive_pillagers:raiders_horn" }
+					type: "item"
+				}
+				{
+					entity: "immersive_pillagers:undead_pillager"
+					id: "7006000000000208"
+					type: "kill"
+					value: 3L
+				}
+			]
+			x: -0.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7006000000000102"]
+			icon: {
+				id: "immersive_pillagers:crude_totem_of_undying"
+			}
+			id: "7006000000000103"
+			min_required_tasks: 1
+			rewards: [
+				{
+					id: "7006000000000305"
+					item: {
+						count: 1
+						id: "minecraft:totem_of_undying"
+					}
+					type: "item"
+				}
+				{
+					count: 120
+					id: "7006000000000306"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7006000000000307"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "7006000000000209"
+					item: { count: 1, id: "immersive_pillagers:crude_totem_of_undying" }
+					type: "item"
+				}
+				{
+					id: "700600000000020A"
+					item: { count: 1, id: "immersive_pillagers:wanted_poster" }
+					type: "item"
+				}
+				{
+					entity: "immersive_pillagers:undead_evoker"
+					id: "700600000000020B"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3CA5851DD8FF7348"]
+			icon: {
+				id: "aquamirae:ship_graveyard_echo"
+			}
+			id: "14AF1620D09732A0"
+			rewards: [
+				{
+					count: 3
+					id: "614D7E8D26CBAD66"
+					item: {
+						count: 1
+						id: "aquamirae:sea_casserole"
+					}
+					type: "item"
+				}
+				{
+					id: "0BFC556F6827F106"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				biome: "#aquamirae:ice_maze"
+				icon: {
+					id: "aquamirae:rune_of_the_storm"
+				}
+				id: "434558B5C337F390"
+				type: "biome"
+			}]
+			x: -6.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["14AF1620D09732A0"]
+			icon: {
+				id: "aquamirae:shell_horn"
+			}
+			id: "7006000000000104"
+			min_required_tasks: 1
+			rewards: [
+				{
+					count: 2
+					id: "7006000000000308"
+					item: {
+						count: 1
+						id: "aquamirae:sea_stew"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7006000000000309"
+					item: {
+						count: 1
+						id: "aquamirae:pirate_pouch"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "700600000000020C"
+					item: { count: 1, id: "aquamirae:shell_horn" }
+					type: "item"
+				}
+				{
+					id: "700600000000020D"
+					item: { count: 1, id: "aquamirae:ship_graveyard_echo" }
+					type: "item"
+				}
+				{
+					id: "700600000000020E"
+					item: { count: 1, id: "aquamirae:rune_of_the_storm" }
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7006000000000104"]
+			icon: {
+				id: "aquamirae:frozen_key"
+			}
+			id: "7006000000000105"
+			min_required_tasks: 1
+			rewards: [
+				{
+					count: 2
+					id: "700600000000030A"
+					item: {
+						count: 1
+						id: "aquamirae:abyssal_amethyst"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "700600000000030B"
+					item: {
+						count: 1
+						id: "aquamirae:poseidon_breakfast"
+					}
+					type: "item"
+				}
+				{
+					count: 150
+					id: "700600000000030C"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "700600000000030D"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "aquamirae:captain_cornelia"
+					id: "700600000000020F"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "7006000000000210"
+					item: { count: 1, id: "aquamirae:frozen_key" }
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7006000000000105"]
+			icon: {
+				id: "aquamirae:abyssal_heaume"
+			}
+			id: "7006000000000106"
+			min_required_tasks: 1
+			optional: true
+			rewards: [
+				{
+					id: "700600000000030E"
+					item: {
+						count: 1
+						id: "aquamirae:abyssal_upgrade_smithing_template"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "700600000000030F"
+					item: {
+						count: 1
+						id: "aquamirae:treasure_pouch"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7006000000000211"
+					item: { count: 1, id: "aquamirae:abyssal_heaume" }
+					type: "item"
+				}
+				{
+					id: "7006000000000212"
+					item: { count: 1, id: "aquamirae:abyssal_brigandine" }
+					type: "item"
+				}
+				{
+					id: "7006000000000213"
+					item: { count: 1, id: "aquamirae:dreadwake" }
+					type: "item"
+				}
+				{
+					id: "7006000000000214"
+					item: { count: 1, id: "aquamirae:tempest_trident" }
+					type: "item"
+				}
+				{
+					id: "7006000000000215"
+					item: { count: 1, id: "aquamirae:terrible_blade" }
+					type: "item"
+				}
+				{
+					id: "7006000000000216"
+					item: { count: 1, id: "aquamirae:remnant_saber" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3CA5851DD8FF7348"]
+			id: "21BEA2DA0F7A8CB3"
+			rewards: [
+				{
+					id: "7006000000000310"
+					item: {
+						count: 1
+						id: "dimdungeons:item_guidebook"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7006000000000311"
+					item: {
+						count: 1
+						id: "dimdungeons:item_homeward_pearl"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "20617A1C934DC9FA"
+				item: { count: 1, id: "dimdungeons:item_portal_key" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["21BEA2DA0F7A8CB3"]
+			icon: {
+				id: "dimdungeons:block_portal_keyhole"
+			}
+			id: "7006000000000107"
+			rewards: [
+				{
+					count: 16
+					id: "7006000000000312"
+					item: {
+						count: 1
+						id: "minecraft:stone_bricks"
+					}
+					type: "item"
+				}
+				{
+					id: "7006000000000313"
+					item: {
+						count: 1
+						id: "dimdungeons:item_portal_key"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "7006000000000217"
+					item: { count: 1, id: "dimdungeons:block_gilded_portal" }
+					type: "item"
+				}
+				{
+					id: "7006000000000218"
+					item: { count: 1, id: "dimdungeons:block_portal_keyhole" }
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7006000000000107"]
+			icon: {
+				id: "create:brass_casing"
+			}
+			id: "7006000000000108"
+			min_required_tasks: 1
+			rewards: [
+				{
+					count: 100
+					id: "7006000000000314"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7006000000000315"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "7006000000000316"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					dimension: "dimdungeons:dungeon_dimension"
+					icon: {
+						id: "dimdungeons:block_gold_portal"
+					}
+					id: "7006000000000219"
+					type: "dimension"
+				}
+				{
+					id: "700600000000021A"
+					item: { count: 1, id: "dimdungeons:block_portal_crown" }
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7006000000000108"]
+			icon: {
+				id: "dimdungeons:block_portal_crown"
+			}
+			id: "7006000000000109"
+			min_required_tasks: 1
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7006000000000317"
+					item: {
+						count: 1
+						id: "dimdungeons:item_homeward_pearl"
+					}
+					type: "item"
+				}
+				{
+					count: 150
+					id: "7006000000000318"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7006000000000319"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "700600000000021B"
+					item: { count: 1, id: "dimdungeons:block_portal_crown" }
+					type: "item"
+				}
+				{
+					id: "700600000000021C"
+					item: { count: 1, id: "dimdungeons:item_secret_bell" }
+					type: "item"
+				}
+				{
+					id: "700600000000021D"
+					item: { count: 1, id: "dimdungeons:item_blank_advanced_key" }
+					type: "item"
+				}
+				{
+					id: "700600000000021E"
+					item: { count: 1, id: "dimdungeons:item_blank_build_key" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3CA5851DD8FF7348"]
+			icon: {
+				id: "betternether:glowstone_pile"
+			}
+			id: "787F180D7A09997E"
+			min_required_tasks: 1
+			rewards: [{
+				count: 10
+				id: "011357BCD0FA2ADD"
+				item: {
+					count: 1
+					id: "betternether:cincinnasite_ingot"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					consume_items: false
+					id: "4133F5879CA968C6"
+					item: { count: 1, id: "betternether:glowstone_pile" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "700600000000021F"
+					item: { count: 1, id: "betternether:cincinnasite_ingot" }
+					type: "item"
+				}
+			]
+			x: -6.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["787F180D7A09997E"]
+			icon: {
+				id: "betternether:cincinnasite_forge"
+			}
+			id: "700600000000010A"
+			min_required_tasks: 1
+			rewards: [
+				{
+					count: 4
+					id: "700600000000031A"
+					item: {
+						count: 1
+						id: "betternether:nether_ruby"
+					}
+					type: "item"
+				}
+				{
+					id: "700600000000031B"
+					item: {
+						count: 1
+						id: "betternether:nether_brewing_stand"
+					}
+					type: "item"
+				}
+				{
+					id: "700600000000031C"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7006000000000220"
+					item: { count: 1, id: "betternether:cincinnasite_forge" }
+					type: "item"
+				}
+				{
+					id: "7006000000000221"
+					item: { count: 1, id: "betternether:nether_ruby" }
+					type: "item"
+				}
+				{
+					id: "7006000000000222"
+					item: { count: 1, id: "betternether:flaming_ruby_sword" }
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["787F180D7A09997E"]
+			id: "700600000000010B"
+			rewards: [
+				{
+					count: 4
+					id: "700600000000031D"
+					item: {
+						count: 1
+						id: "netherdepthsupgrade:lava_glass"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "700600000000031E"
+					item: {
+						count: 1
+						id: "minecraft:magma_cream"
+					}
+					type: "item"
+				}
+				{
+					count: 80
+					id: "700600000000031F"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7006000000000223"
+				item: { count: 1, id: "netherdepthsupgrade:lava_fishing_rod" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["700600000000010B"]
+			icon: {
+				id: "netherdepthsupgrade:blazefish"
+			}
+			id: "700600000000010C"
+			min_required_tasks: 1
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7006000000000320"
+					item: {
+						count: 1
+						id: "netherdepthsupgrade:lava_sponge"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7006000000000321"
+					item: {
+						count: 1
+						id: "netherdepthsupgrade:soul_sucker_leather"
+					}
+					type: "item"
+				}
+				{
+					count: 120
+					id: "7006000000000322"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7006000000000224"
+					item: { count: 1, id: "netherdepthsupgrade:blazefish" }
+					type: "item"
+				}
+				{
+					id: "7006000000000225"
+					item: { count: 1, id: "netherdepthsupgrade:searing_cod" }
+					type: "item"
+				}
+				{
+					id: "7006000000000226"
+					item: { count: 1, id: "netherdepthsupgrade:soulsucker" }
+					type: "item"
+				}
+				{
+					id: "7006000000000227"
+					item: { count: 1, id: "netherdepthsupgrade:obsidianfish" }
+					type: "item"
+				}
+				{
+					id: "7006000000000228"
+					item: { count: 1, id: "netherdepthsupgrade:soul_sucker_boots" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3CA5851DD8FF7348"]
+			hide_dependency_lines: true
+			icon: {
+				id: "betterend:ender_shard"
+			}
+			id: "700600000000010D"
+			min_required_tasks: 1
+			rewards: [{
+				count: 5
+				id: "796C089326BD8262"
+				item: {
+					count: 1
+					id: "betterend:ender_dust"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					consume_items: false
+					id: "50F9E5208D96CA87"
+					item: { count: 1, id: "betterend:ender_shard" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7006000000000229"
+					item: { count: 1, id: "betterend:thallasium_ingot" }
+					type: "item"
+				}
+			]
+			x: -6.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["700600000000010D"]
+			icon: {
+				id: "betterend:infusion_pedestal"
+			}
+			id: "700600000000010E"
+			min_required_tasks: 1
+			rewards: [
+				{
+					count: 4
+					id: "7006000000000323"
+					item: {
+						count: 1
+						id: "betterend:terminite_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7006000000000324"
+					item: {
+						count: 1
+						id: "betterend:crystal_shards"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "700600000000022A"
+					item: { count: 1, id: "betterend:infusion_pedestal" }
+					type: "item"
+				}
+				{
+					id: "700600000000022B"
+					item: { count: 1, id: "betterend:terminite_ingot" }
+					type: "item"
+				}
+				{
+					id: "700600000000022C"
+					item: { count: 1, id: "betterend:diamond_hammer" }
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["700600000000010E"]
+			icon: {
+				id: "betterend:aeternium_ingot"
+			}
+			id: "700600000000010F"
+			min_required_tasks: 1
+			rewards: [
+				{
+					count: 2
+					id: "7006000000000325"
+					item: {
+						count: 1
+						id: "betterend:aeternium_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "7006000000000326"
+					item: {
+						count: 1
+						id: "betterend:eternal_crystal"
+					}
+					type: "item"
+				}
+				{
+					count: 200
+					id: "7006000000000327"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7006000000000328"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "700600000000022D"
+					item: { count: 1, id: "betterend:aeternium_ingot" }
+					type: "item"
+				}
+				{
+					id: "700600000000022E"
+					item: { count: 1, id: "betterend:elytra_armored" }
+					type: "item"
+				}
+				{
+					id: "700600000000022F"
+					item: { count: 1, id: "betterend:elytra_crystalite" }
+					type: "item"
+				}
+				{
+					id: "7006000000000230"
+					item: { count: 1, id: "betterend:eternal_crystal" }
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 5.0d
+		}
+	]
+}
