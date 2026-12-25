@@ -24,7 +24,7 @@
 			shape: "hexagon"
 			size: 1.5d
 			x: 1.0d
-			y: 5.5d
+			y: 6.0d
 		}
 	]
 	quests: [
@@ -34,7 +34,6 @@
 				id: "create:water_wheel"
 			}
 			id: "7003000000000101"
-			min_required_tasks: 1
 			rewards: [
 				{
 					count: 16
@@ -74,11 +73,13 @@
 				{
 					id: "7003000000000202"
 					item: { count: 1, id: "create:large_water_wheel" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "7003000000000203"
 					item: { count: 1, id: "create:windmill_bearing" }
+					optional_task: true
 					type: "item"
 				}
 			]
@@ -91,7 +92,6 @@
 				id: "create:deployer"
 			}
 			id: "7003000000000102"
-			min_required_tasks: 1
 			rewards: [
 				{
 					count: 8
@@ -116,13 +116,14 @@
 			size: 1.0d
 			tasks: [
 				{
-					id: "7003000000000204"
-					item: { count: 1, id: "create:mechanical_drill" }
+					id: "7003000000000205"
+					item: { count: 1, id: "create:deployer" }
 					type: "item"
 				}
 				{
-					id: "7003000000000205"
-					item: { count: 1, id: "create:deployer" }
+					id: "7003000000000204"
+					item: { count: 1, id: "create:mechanical_drill" }
+					optional_task: true
 					type: "item"
 				}
 			]
@@ -168,6 +169,7 @@
 					count: 2L
 					id: "7003000000000207"
 					item: { count: 1, id: "create:chute" }
+					optional_task: true
 					type: "item"
 				}
 			]
@@ -216,6 +218,42 @@
 				}
 			]
 			x: 4.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["7003000000000104"]
+			icon: {
+				id: "create:encased_fan"
+			}
+			id: "7003000000000115"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7003000000000328"
+					item: {
+						count: 1
+						id: "create:encased_fan"
+					}
+					type: "item"
+				}
+				{
+					id: "7003000000000329"
+					item: {
+						count: 1
+						id: "minecraft:soul_campfire"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "700300000000022D"
+				item: { count: 1, id: "create:mechanical_saw" }
+				type: "item"
+			}]
+			x: 7.0d
 			y: -4.5d
 		}
 		{
@@ -459,6 +497,51 @@
 			y: -1.5d
 		}
 		{
+			dependencies: ["700300000000010A"]
+			icon: {
+				id: "create:steam_engine"
+			}
+			id: "7003000000000116"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "700300000000032A"
+					item: {
+						count: 1
+						id: "create:steam_engine"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "700300000000032B"
+					item: {
+						count: 1
+						id: "create:fluid_tank"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "700300000000022E"
+					item: { count: 1, id: "create:steam_engine" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "700300000000022F"
+					item: { count: 1, id: "create:fluid_tank" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -1.5d
+		}
+		{
 			dependencies: ["7003000000000106"]
 			icon: {
 				id: "createdieselgenerators:oil_scanner"
@@ -494,6 +577,7 @@
 				{
 					id: "7003000000000216"
 					item: { count: 1, id: "createdieselgenerators:pumpjack_head" }
+					optional_task: true
 					type: "item"
 				}
 			]
@@ -538,7 +622,6 @@
 				id: "createdieselgenerators:diesel_engine"
 			}
 			id: "700300000000010D"
-			min_required_tasks: 1
 			rewards: [
 				{
 					id: "700300000000031A"
@@ -568,11 +651,13 @@
 				{
 					id: "7003000000000219"
 					item: { count: 1, id: "createdieselgenerators:large_diesel_engine" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "700300000000021A"
 					item: { count: 1, id: "createdieselgenerators:huge_diesel_engine" }
+					optional_task: true
 					type: "item"
 				}
 			]
@@ -660,7 +745,6 @@
 				id: "create_enchantment_industry:blaze_enchanter"
 			}
 			id: "7003000000000110"
-			min_required_tasks: 1
 			rewards: [
 				{
 					count: 8
@@ -692,6 +776,7 @@
 				{
 					id: "700300000000021F"
 					item: { count: 1, id: "create_enchantment_industry:blaze_forger" }
+					optional_task: true
 					type: "item"
 				}
 			]
@@ -704,7 +789,6 @@
 				id: "create_power_loader:andesite_chunk_loader"
 			}
 			id: "7003000000000111"
-			min_required_tasks: 1
 			rewards: [
 				{
 					count: 8
@@ -729,23 +813,26 @@
 			size: 1.0d
 			tasks: [
 				{
-					id: "7003000000000220"
-					item: { count: 1, id: "create_power_loader:empty_andesite_chunk_loader" }
-					type: "item"
-				}
-				{
 					id: "7003000000000221"
 					item: { count: 1, id: "create_power_loader:andesite_chunk_loader" }
 					type: "item"
 				}
 				{
+					id: "7003000000000220"
+					item: { count: 1, id: "create_power_loader:empty_andesite_chunk_loader" }
+					optional_task: true
+					type: "item"
+				}
+				{
 					id: "7003000000000222"
 					item: { count: 1, id: "create_power_loader:empty_brass_chunk_loader" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "7003000000000223"
 					item: { count: 1, id: "create_power_loader:brass_chunk_loader" }
+					optional_task: true
 					type: "item"
 				}
 			]
@@ -758,7 +845,6 @@
 				id: "tentaworks:copper_tentacle_rig"
 			}
 			id: "7003000000000112"
-			min_required_tasks: 1
 			rewards: [{
 				id: "7003000000000324"
 				item: {
@@ -771,18 +857,20 @@
 			size: 1.0d
 			tasks: [
 				{
-					id: "7003000000000224"
-					item: { count: 1, id: "tentaworks:tentacle" }
-					type: "item"
-				}
-				{
 					id: "7003000000000225"
 					item: { count: 1, id: "tentaworks:copper_tentacle_rig" }
 					type: "item"
 				}
 				{
+					id: "7003000000000224"
+					item: { count: 1, id: "tentaworks:tentacle" }
+					optional_task: true
+					type: "item"
+				}
+				{
 					id: "7003000000000226"
 					item: { count: 1, id: "tentaworks:netherite_tentacle_rig" }
+					optional_task: true
 					type: "item"
 				}
 			]
@@ -795,7 +883,6 @@
 				id: "extra_gauges:logic_gauge"
 			}
 			id: "7003000000000113"
-			min_required_tasks: 1
 			rewards: [
 				{
 					count: 2
@@ -827,25 +914,123 @@
 				{
 					id: "7003000000000228"
 					item: { count: 1, id: "extra_gauges:integer_gauge" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "7003000000000229"
 					item: { count: 1, id: "extra_gauges:comparator_gauge" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "700300000000022A"
 					item: { count: 1, id: "extra_gauges:counter_gauge" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "700300000000022B"
 					item: { count: 1, id: "extra_gauges:display_collector" }
+					optional_task: true
 					type: "item"
 				}
 			]
 			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7003000000000108"]
+			icon: {
+				id: "create:stock_ticker"
+			}
+			id: "7003000000000117"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "700300000000032C"
+					item: {
+						count: 1
+						id: "create:packager"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "700300000000032D"
+					item: {
+						count: 1
+						id: "create:stock_link"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7003000000000230"
+					item: { count: 1, id: "create:packager" }
+					type: "item"
+				}
+				{
+					id: "7003000000000231"
+					item: { count: 1, id: "create:stock_link" }
+					type: "item"
+				}
+				{
+					id: "7003000000000232"
+					item: { count: 1, id: "create:stock_ticker" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7003000000000117"]
+			icon: {
+				id: "create:package_frogport"
+			}
+			id: "7003000000000118"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "700300000000032E"
+					item: {
+						count: 1
+						id: "minecraft:chain"
+					}
+					type: "item"
+				}
+				{
+					id: "700300000000032F"
+					item: {
+						count: 1
+						id: "create:repackager"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7003000000000233"
+					item: { count: 1, id: "create:chain_conveyor" }
+					type: "item"
+				}
+				{
+					id: "7003000000000234"
+					item: { count: 1, id: "create:package_frogport" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 5.5d
 			y: 3.5d
 		}
 		{
@@ -868,7 +1053,7 @@
 				type: "item"
 			}]
 			x: -2.0d
-			y: 5.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["383E2C892B4B16C8"]
@@ -886,7 +1071,7 @@
 				type: "item"
 			}]
 			x: 4.0d
-			y: 4.75d
+			y: 5.25d
 		}
 		{
 			dependencies: ["383E2C892B4B16C8"]
@@ -904,7 +1089,7 @@
 				type: "item"
 			}]
 			x: 4.0d
-			y: 6.25d
+			y: 6.75d
 		}
 	]
 }

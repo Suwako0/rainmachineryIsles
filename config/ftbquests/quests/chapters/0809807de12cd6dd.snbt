@@ -1119,7 +1119,6 @@
 				id: "bountifulfares:elderberry_wine_bottle"
 			}
 			id: "7009000000000103"
-			min_required_tasks: 1
 			optional: true
 			rewards: [
 				{
@@ -1152,16 +1151,19 @@
 				{
 					id: "7009000000000204"
 					item: { count: 1, id: "bountifulfares:elderberry_wine_bottle" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "7009000000000205"
 					item: { count: 1, id: "bountifulfares:mead_bottle" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "7009000000000206"
 					item: { count: 1, id: "bountifulfares:green_tea_bottle" }
+					optional_task: true
 					type: "item"
 				}
 			]
@@ -1174,7 +1176,6 @@
 				id: "bountifulfares:bountiful_stew"
 			}
 			id: "7009000000000104"
-			min_required_tasks: 1
 			optional: true
 			rewards: [
 				{
@@ -1211,11 +1212,13 @@
 				{
 					id: "7009000000000208"
 					item: { count: 1, id: "bountifulfares:passion_glazed_salmon" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "7009000000000209"
 					item: { count: 1, id: "bountifulfares:artisan_bread" }
+					optional_task: true
 					type: "item"
 				}
 			]

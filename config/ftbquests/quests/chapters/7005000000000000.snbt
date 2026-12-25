@@ -34,7 +34,6 @@
 				id: "ecologicalgarden:cage"
 			}
 			id: "7005000000000101"
-			min_required_tasks: 1
 			rewards: [
 				{
 					count: 4
@@ -79,6 +78,42 @@
 			]
 			x: -3.0d
 			y: -2.0d
+		}
+		{
+			dependencies: ["7005000000000101"]
+			icon: {
+				id: "ecologicalgarden:breeding_guide"
+			}
+			id: "7005000000000109"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7005000000000312"
+					item: {
+						count: 1
+						id: "ecologicalgarden:cage"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7005000000000313"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tasks: [{
+				id: "700500000000020B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["7005000000000101"]
@@ -254,11 +289,48 @@
 					count: 30L
 					id: "7005000000000208"
 					item: { count: 1, id: "tacz:ammo" }
+					optional_task: true
 					type: "item"
 				}
 			]
 			x: 3.0d
 			y: 1.5d
+		}
+		{
+			dependencies: ["7005000000000106"]
+			icon: {
+				id: "tacz:workbench_c"
+			}
+			id: "700500000000010A"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "7005000000000314"
+					item: {
+						count: 1
+						id: "create:iron_sheet"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7005000000000315"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tasks: [{
+				id: "700500000000020C"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["7005000000000106"]
@@ -325,6 +397,51 @@
 				type: "checkmark"
 			}]
 			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7005000000000107"]
+			icon: {
+				id: "minecraft:blue_ice"
+			}
+			id: "700500000000010B"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "7005000000000316"
+					item: {
+						count: 1
+						id: "minecraft:blue_ice"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7005000000000317"
+					item: {
+						count: 1
+						id: "minecraft:blaze_powder"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7005000000000318"
+					item: {
+						count: 1
+						id: "minecraft:lapis_lazuli"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tasks: [{
+				id: "700500000000020D"
+				type: "checkmark"
+			}]
+			x: 9.0d
 			y: 2.5d
 		}
 		{

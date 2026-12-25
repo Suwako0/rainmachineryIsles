@@ -55,7 +55,6 @@
 				id: "kubejs:andesite_original_ore_rock"
 			}
 			id: "7DC0E43B54FCFC8F"
-			min_required_tasks: 1
 			rewards: [
 				{
 					count: 10
@@ -86,11 +85,13 @@
 				{
 					id: "7001000000000201"
 					item: { count: 1, id: "kubejs:iron_ore_dust" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "7001000000000202"
 					item: { count: 1, id: "kubejs:copper_ore_dust" }
+					optional_task: true
 					type: "item"
 				}
 			]
@@ -432,7 +433,6 @@
 				id: "northstar_planet_addon:moon_deer_antler"
 			}
 			id: "7001000000000102"
-			min_required_tasks: 1
 			rewards: [
 				{
 					count: 2
@@ -459,6 +459,7 @@
 				{
 					entity: "northstar_planet_addon:lunar_deer"
 					id: "7001000000000204"
+					optional_task: true
 					type: "kill"
 					value: 1L
 				}
@@ -478,7 +479,6 @@
 				id: "northstar_planet_addon:molten_core_soul"
 			}
 			id: "7001000000000103"
-			min_required_tasks: 2
 			rewards: [
 				{
 					count: 4
@@ -505,6 +505,7 @@
 				{
 					entity: "northstar_planet_addon:ares"
 					id: "7001000000000206"
+					optional_task: true
 					type: "kill"
 					value: 1L
 				}
@@ -517,6 +518,7 @@
 				{
 					entity: "northstar_planet_addon:janus"
 					id: "7001000000000208"
+					optional_task: true
 					type: "kill"
 					value: 1L
 				}
@@ -531,7 +533,6 @@
 				id: "northstar_planet_addon:phosphoros_core"
 			}
 			id: "7001000000000104"
-			min_required_tasks: 1
 			rewards: [
 				{
 					count: 4
@@ -562,6 +563,7 @@
 				{
 					entity: "northstar_planet_addon:aphrodite"
 					id: "7001000000000209"
+					optional_task: true
 					type: "kill"
 					value: 1L
 				}

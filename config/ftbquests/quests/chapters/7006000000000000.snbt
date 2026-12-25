@@ -32,7 +32,6 @@
 				id: "immersive_pillagers:raiders_horn"
 			}
 			id: "7006000000000101"
-			min_required_tasks: 1
 			rewards: [
 				{
 					count: 32
@@ -69,6 +68,7 @@
 						id: "immersive_pillagers:research_note"
 					}
 					id: "7006000000000202"
+					optional_task: true
 					structure: "immersive_pillagers:lab"
 					type: "structure"
 				}
@@ -77,6 +77,7 @@
 						id: "immersive_pillagers:research_note"
 					}
 					id: "7006000000000203"
+					optional_task: true
 					structure: "immersive_pillagers:snow_lab"
 					type: "structure"
 				}
@@ -85,6 +86,7 @@
 						id: "immersive_pillagers:research_note"
 					}
 					id: "7006000000000204"
+					optional_task: true
 					structure: "immersive_pillagers:desert_lab"
 					type: "structure"
 				}
@@ -98,7 +100,6 @@
 				id: "immersive_pillagers:research_note"
 			}
 			id: "7006000000000102"
-			min_required_tasks: 1
 			rewards: [
 				{
 					id: "7006000000000303"
@@ -129,16 +130,19 @@
 				{
 					id: "7006000000000206"
 					item: { count: 1, id: "immersive_pillagers:rusty_key" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "7006000000000207"
 					item: { count: 1, id: "immersive_pillagers:raiders_horn" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					entity: "immersive_pillagers:undead_pillager"
 					id: "7006000000000208"
+					optional_task: true
 					type: "kill"
 					value: 3L
 				}
@@ -152,7 +156,6 @@
 				id: "immersive_pillagers:crude_totem_of_undying"
 			}
 			id: "7006000000000103"
-			min_required_tasks: 1
 			rewards: [
 				{
 					id: "7006000000000305"
@@ -188,11 +191,13 @@
 				{
 					id: "700600000000020A"
 					item: { count: 1, id: "immersive_pillagers:wanted_poster" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					entity: "immersive_pillagers:undead_evoker"
 					id: "700600000000020B"
+					optional_task: true
 					type: "kill"
 					value: 1L
 				}
@@ -238,10 +243,58 @@
 		{
 			dependencies: ["14AF1620D09732A0"]
 			icon: {
+				id: "aquamirae:echo_compass"
+			}
+			id: "7006000000000110"
+			rewards: [
+				{
+					id: "7006000000000329"
+					item: {
+						count: 1
+						id: "aquamirae:logbook"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "700600000000032A"
+					item: {
+						count: 1
+						id: "aquamirae:esca_skewer"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7006000000000231"
+					item: { count: 1, id: "aquamirae:fin" }
+					type: "item"
+				}
+				{
+					id: "7006000000000232"
+					item: { count: 1, id: "aquamirae:echo_compass" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7006000000000233"
+					item: { count: 1, id: "aquamirae:salvager_helmet" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7006000000000110"]
+			icon: {
 				id: "aquamirae:shell_horn"
 			}
 			id: "7006000000000104"
-			min_required_tasks: 1
 			rewards: [
 				{
 					count: 2
@@ -273,15 +326,17 @@
 				{
 					id: "700600000000020D"
 					item: { count: 1, id: "aquamirae:ship_graveyard_echo" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "700600000000020E"
 					item: { count: 1, id: "aquamirae:rune_of_the_storm" }
+					optional_task: true
 					type: "item"
 				}
 			]
-			x: -3.5d
+			x: -0.5d
 			y: -2.5d
 		}
 		{
@@ -290,7 +345,6 @@
 				id: "aquamirae:frozen_key"
 			}
 			id: "7006000000000105"
-			min_required_tasks: 1
 			rewards: [
 				{
 					count: 2
@@ -329,18 +383,19 @@
 			size: 1.5d
 			tasks: [
 				{
-					entity: "aquamirae:captain_cornelia"
-					id: "700600000000020F"
-					type: "kill"
-					value: 1L
-				}
-				{
 					id: "7006000000000210"
 					item: { count: 1, id: "aquamirae:frozen_key" }
 					type: "item"
 				}
+				{
+					entity: "aquamirae:captain_cornelia"
+					id: "700600000000020F"
+					optional_task: true
+					type: "kill"
+					value: 1L
+				}
 			]
-			x: -0.5d
+			x: 2.5d
 			y: -2.5d
 		}
 		{
@@ -349,7 +404,6 @@
 				id: "aquamirae:abyssal_heaume"
 			}
 			id: "7006000000000106"
-			min_required_tasks: 1
 			optional: true
 			rewards: [
 				{
@@ -381,30 +435,35 @@
 				{
 					id: "7006000000000212"
 					item: { count: 1, id: "aquamirae:abyssal_brigandine" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "7006000000000213"
 					item: { count: 1, id: "aquamirae:dreadwake" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "7006000000000214"
 					item: { count: 1, id: "aquamirae:tempest_trident" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "7006000000000215"
 					item: { count: 1, id: "aquamirae:terrible_blade" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "7006000000000216"
 					item: { count: 1, id: "aquamirae:remnant_saber" }
+					optional_task: true
 					type: "item"
 				}
 			]
-			x: 2.5d
+			x: 5.5d
 			y: -2.5d
 		}
 		{
@@ -415,7 +474,7 @@
 					id: "7006000000000310"
 					item: {
 						count: 1
-						id: "dimdungeons:item_guidebook"
+						id: "dimdungeons:item_portal_key"
 					}
 					type: "item"
 				}
@@ -488,7 +547,6 @@
 				id: "create:brass_casing"
 			}
 			id: "7006000000000108"
-			min_required_tasks: 1
 			rewards: [
 				{
 					count: 100
@@ -528,6 +586,7 @@
 				{
 					id: "700600000000021A"
 					item: { count: 1, id: "dimdungeons:block_portal_crown" }
+					optional_task: true
 					type: "item"
 				}
 			]
@@ -540,7 +599,6 @@
 				id: "dimdungeons:block_portal_crown"
 			}
 			id: "7006000000000109"
-			min_required_tasks: 1
 			optional: true
 			rewards: [
 				{
@@ -578,20 +636,65 @@
 				{
 					id: "700600000000021C"
 					item: { count: 1, id: "dimdungeons:item_secret_bell" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "700600000000021D"
 					item: { count: 1, id: "dimdungeons:item_blank_advanced_key" }
+					optional_task: true
 					type: "item"
 				}
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7006000000000109"]
+			icon: {
+				id: "dimdungeons:item_blank_build_key"
+			}
+			id: "7006000000000111"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "700600000000032B"
+					item: {
+						count: 1
+						id: "dimdungeons:item_homeward_pearl"
+					}
+					type: "item"
+				}
+				{
+					count: 120
+					id: "700600000000032C"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
 				{
 					id: "700600000000021E"
 					item: { count: 1, id: "dimdungeons:item_blank_build_key" }
 					type: "item"
 				}
+				{
+					dimension: "dimdungeons:build_dimension"
+					icon: {
+						id: "dimdungeons:item_blank_build_key"
+					}
+					id: "7006000000000234"
+					optional_task: true
+					type: "dimension"
+				}
 			]
-			x: 2.5d
+			x: 5.5d
 			y: 0.0d
 		}
 		{
@@ -600,7 +703,6 @@
 				id: "betternether:glowstone_pile"
 			}
 			id: "787F180D7A09997E"
-			min_required_tasks: 1
 			rewards: [{
 				count: 10
 				id: "011357BCD0FA2ADD"
@@ -623,6 +725,7 @@
 					consume_items: false
 					id: "700600000000021F"
 					item: { count: 1, id: "betternether:cincinnasite_ingot" }
+					optional_task: true
 					type: "item"
 				}
 			]
@@ -635,7 +738,6 @@
 				id: "betternether:cincinnasite_forge"
 			}
 			id: "700600000000010A"
-			min_required_tasks: 1
 			rewards: [
 				{
 					count: 4
@@ -671,11 +773,13 @@
 				{
 					id: "7006000000000221"
 					item: { count: 1, id: "betternether:nether_ruby" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "7006000000000222"
 					item: { count: 1, id: "betternether:flaming_ruby_sword" }
+					optional_task: true
 					type: "item"
 				}
 			]
@@ -730,7 +834,6 @@
 				id: "netherdepthsupgrade:blazefish"
 			}
 			id: "700600000000010C"
-			min_required_tasks: 1
 			optional: true
 			rewards: [
 				{
@@ -772,21 +875,25 @@
 				{
 					id: "7006000000000225"
 					item: { count: 1, id: "netherdepthsupgrade:searing_cod" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "7006000000000226"
 					item: { count: 1, id: "netherdepthsupgrade:soulsucker" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "7006000000000227"
 					item: { count: 1, id: "netherdepthsupgrade:obsidianfish" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "7006000000000228"
 					item: { count: 1, id: "netherdepthsupgrade:soul_sucker_boots" }
+					optional_task: true
 					type: "item"
 				}
 			]
@@ -800,7 +907,6 @@
 				id: "betterend:ender_shard"
 			}
 			id: "700600000000010D"
-			min_required_tasks: 1
 			rewards: [{
 				count: 5
 				id: "796C089326BD8262"
@@ -823,6 +929,7 @@
 					consume_items: false
 					id: "7006000000000229"
 					item: { count: 1, id: "betterend:thallasium_ingot" }
+					optional_task: true
 					type: "item"
 				}
 			]
@@ -835,7 +942,6 @@
 				id: "betterend:infusion_pedestal"
 			}
 			id: "700600000000010E"
-			min_required_tasks: 1
 			rewards: [
 				{
 					count: 4
@@ -867,11 +973,13 @@
 				{
 					id: "700600000000022B"
 					item: { count: 1, id: "betterend:terminite_ingot" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "700600000000022C"
 					item: { count: 1, id: "betterend:diamond_hammer" }
+					optional_task: true
 					type: "item"
 				}
 			]
@@ -884,7 +992,6 @@
 				id: "betterend:aeternium_ingot"
 			}
 			id: "700600000000010F"
-			min_required_tasks: 1
 			rewards: [
 				{
 					count: 2
@@ -929,21 +1036,346 @@
 				{
 					id: "700600000000022E"
 					item: { count: 1, id: "betterend:elytra_armored" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "700600000000022F"
 					item: { count: 1, id: "betterend:elytra_crystalite" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "7006000000000230"
 					item: { count: 1, id: "betterend:eternal_crystal" }
+					optional_task: true
 					type: "item"
 				}
 			]
 			x: -0.5d
 			y: 5.0d
+		}
+		{
+			dependencies: ["3CA5851DD8FF7348"]
+			hide_dependency_lines: true
+			icon: {
+				id: "royalvariations:spiritual_crown"
+			}
+			id: "7006000000000112"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "700600000000032D"
+					item: {
+						count: 1
+						id: "royalvariations:spiritual_crown_shard"
+					}
+					type: "item"
+				}
+				{
+					count: 80
+					id: "700600000000032E"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7006000000000235"
+					item: { count: 1, id: "royalvariations:spiritual_crown_shard" }
+					type: "item"
+				}
+				{
+					id: "7006000000000236"
+					item: { count: 1, id: "royalvariations:spiritual_crown" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -6.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["7006000000000112"]
+			icon: {
+				id: "royalvariations:royal_bone"
+			}
+			id: "7006000000000113"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "700600000000032F"
+					item: {
+						count: 1
+						id: "royalvariations:royal_armor_fragments"
+					}
+					type: "item"
+				}
+				{
+					count: 120
+					id: "7006000000000330"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					entity: "royalvariations:royal_zombie"
+					id: "7006000000000237"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "royalvariations:royal_skeleton"
+					id: "7006000000000238"
+					optional_task: true
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -3.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["7006000000000113"]
+			icon: {
+				id: "royalvariations:royal_ender_pearl"
+			}
+			id: "7006000000000114"
+			optional: true
+			rewards: [
+				{
+					id: "7006000000000331"
+					item: {
+						count: 1
+						id: "royalvariations:royal_upgrade_smithing_template"
+					}
+					type: "item"
+				}
+				{
+					count: 150
+					id: "7006000000000332"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					entity: "royalvariations:royal_creeper"
+					id: "7006000000000239"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "royalvariations:royal_enderman"
+					id: "700600000000023A"
+					optional_task: true
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -0.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["7006000000000114"]
+			icon: {
+				id: "royalvariations:royal_knight_cuirass"
+			}
+			id: "7006000000000115"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "7006000000000333"
+					item: {
+						count: 1
+						id: "royalvariations:royal_armor_fragments"
+					}
+					type: "item"
+				}
+				{
+					count: 200
+					id: "7006000000000334"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7006000000000335"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "700600000000023B"
+					item: { count: 1, id: "royalvariations:royal_knight_cuirass" }
+					type: "item"
+				}
+				{
+					id: "700600000000023C"
+					item: { count: 1, id: "royalvariations:royal_bow" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "700600000000023D"
+					item: { count: 1, id: "royalvariations:royal_staff" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "700600000000023E"
+					item: { count: 1, id: "royalvariations:spectral_gauntlet" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "700600000000023F"
+					item: { count: 1, id: "royalvariations:royal_telelocator" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["3CA5851DD8FF7348"]
+			hide_dependency_lines: true
+			icon: {
+				id: "creaturefeature:dream_silk"
+			}
+			id: "7006000000000116"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7006000000000336"
+					item: {
+						count: 1
+						id: "creaturefeature:fiendish_soda"
+					}
+					type: "item"
+				}
+				{
+					count: 80
+					id: "7006000000000337"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7006000000000240"
+					item: { count: 1, id: "creaturefeature:dream_silk" }
+					type: "item"
+				}
+				{
+					id: "7006000000000241"
+					item: { count: 1, id: "creaturefeature:down_feather" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7006000000000242"
+					item: { count: 1, id: "creaturefeature:solar_shard" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7006000000000243"
+					item: { count: 1, id: "creaturefeature:ectoplasm" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -6.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["7006000000000116"]
+			icon: {
+				id: "creaturefeature:flintlock"
+			}
+			id: "7006000000000117"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "7006000000000338"
+					item: {
+						count: 1
+						id: "creaturefeature:vitric_arrow"
+					}
+					type: "item"
+				}
+				{
+					count: 120
+					id: "7006000000000339"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7006000000000244"
+					item: { count: 1, id: "creaturefeature:flintlock" }
+					type: "item"
+				}
+				{
+					id: "7006000000000245"
+					item: { count: 1, id: "creaturefeature:heavy_axe" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7006000000000246"
+					item: { count: 1, id: "creaturefeature:weathering_rod" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7006000000000247"
+					item: { count: 1, id: "creaturefeature:vertigo_horn" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 10.0d
 		}
 	]
 }

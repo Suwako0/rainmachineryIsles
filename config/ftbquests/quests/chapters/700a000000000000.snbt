@@ -8,10 +8,45 @@
 	}
 	id: "700A000000000000"
 	images: [ ]
-	order_index: 2
+	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
+			id: "700A000000000108"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "700A000000000310"
+					item: {
+						count: 1
+						id: "create:metal_girder"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "700A000000000311"
+					item: {
+						count: 1
+						id: "create:industrial_iron_block"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "700A000000000214"
+				item: { count: 1, id: "simulatedcoasters:rivet" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["700A000000000108"]
 			icon: {
 				id: "simulatedcoasters:coaster_track"
 			}
@@ -99,11 +134,44 @@
 			y: -2.5d
 		}
 		{
+			dependencies: ["700A000000000102"]
+			id: "700A000000000109"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "700A000000000312"
+					item: {
+						count: 1
+						id: "simulatedcoasters:red_balloon"
+					}
+					type: "item"
+				}
+				{
+					count: 60
+					id: "700A000000000313"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "700A000000000215"
+				item: { count: 1, id: "simulatedcoasters:red_balloon" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -2.5d
+		}
+		{
 			icon: {
 				id: "casualswing:oak_swing_seat"
 			}
 			id: "700A000000000103"
-			min_required_tasks: 1
 			optional: true
 			rewards: [
 				{
@@ -136,16 +204,19 @@
 				{
 					id: "700A000000000205"
 					item: { count: 1, id: "casualswing:thin_swing_rope" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "700A000000000206"
 					item: { count: 1, id: "casualswing:fabric_rope" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "700A000000000207"
 					item: { count: 1, id: "casualswing:end_rod_rope" }
+					optional_task: true
 					type: "item"
 				}
 			]
@@ -158,7 +229,6 @@
 				id: "casualswing:sea_lantern_moon_swing_seat"
 			}
 			id: "700A000000000104"
-			min_required_tasks: 1
 			optional: true
 			rewards: [
 				{
@@ -190,21 +260,25 @@
 				{
 					id: "700A000000000209"
 					item: { count: 1, id: "casualswing:backed_cherry_swing_seat" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "700A00000000020A"
 					item: { count: 1, id: "casualswing:quartz_moon_swing_seat" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "700A00000000020B"
 					item: { count: 1, id: "casualswing:sea_lantern_moon_swing_seat" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "700A00000000020C"
 					item: { count: 1, id: "casualswing:blue_ice_moon_swing_seat" }
+					optional_task: true
 					type: "item"
 				}
 			]
@@ -216,7 +290,6 @@
 				id: "create:framed_glass"
 			}
 			id: "700A000000000105"
-			min_required_tasks: 1
 			optional: true
 			rewards: [
 				{
@@ -251,12 +324,14 @@
 					count: 4L
 					id: "700A00000000020E"
 					item: { count: 1, id: "create:framed_glass" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "700A00000000020F"
 					item: { count: 1, id: "create:tiled_glass" }
+					optional_task: true
 					type: "item"
 				}
 			]
@@ -268,7 +343,6 @@
 				id: "livingwind:wind_vane"
 			}
 			id: "700A000000000106"
-			min_required_tasks: 1
 			optional: true
 			rewards: [
 				{
@@ -300,11 +374,13 @@
 				{
 					id: "700A000000000211"
 					item: { count: 1, id: "livingwind:windmill" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "700A000000000212"
 					item: { count: 1, id: "livingwind:redstone_wind_vane" }
+					optional_task: true
 					type: "item"
 				}
 			]
@@ -344,7 +420,7 @@
 				type: "checkmark"
 			}]
 			x: 2.0d
-			y: 0.0d
+			y: 1.25d
 		}
 	]
 }

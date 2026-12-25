@@ -33,6 +33,56 @@
 			y: -1.5d
 		}
 		{
+			dependencies: ["329C0186F4B04BF0"]
+			icon: {
+				id: "paraglider:stamina_vessel"
+			}
+			id: "7002000000000106"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "700200000000030D"
+					item: {
+						count: 1
+						id: "paraglider:spirit_orb"
+					}
+					type: "item"
+				}
+				{
+					id: "700200000000030E"
+					item: {
+						count: 1
+						id: "paraglider:enduring_elixir_1"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "700200000000020F"
+					item: { count: 1, id: "paraglider:spirit_orb" }
+					type: "item"
+				}
+				{
+					id: "7002000000000210"
+					item: { count: 1, id: "paraglider:stamina_vessel" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7002000000000211"
+					item: { count: 1, id: "paraglider:heart_container" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: -3.5d
+		}
+		{
 			id: "56CEA377B79FD7DB"
 			rewards: [{
 				count: 4
@@ -54,16 +104,19 @@
 				{
 					id: "61C543AAFDE7698A"
 					item: { count: 1, id: "creatorsword:netherite_creator_sword" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "2A334A5C1DDF5C76"
 					item: { count: 1, id: "creatorsword:frogport_grapple" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "1A814602BFDBF212"
 					item: { count: 1, id: "creatorsword:cogwheel_shield" }
+					optional_task: true
 					type: "item"
 				}
 			]
@@ -151,7 +204,6 @@
 				id: "kubejs:iron_ore_dust"
 			}
 			id: "7002000000000101"
-			min_required_tasks: 1
 			rewards: [
 				{
 					count: 4
@@ -191,18 +243,21 @@
 					count: 2L
 					id: "7002000000000203"
 					item: { count: 1, id: "minecraft:raw_copper" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					count: 2L
 					id: "7002000000000204"
 					item: { count: 1, id: "create:raw_zinc" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					count: 2L
 					id: "7002000000000205"
 					item: { count: 1, id: "minecraft:lapis_lazuli" }
+					optional_task: true
 					type: "item"
 				}
 			]
@@ -270,7 +325,6 @@
 				id: "sophisticatedstorage:basic_tier_upgrade"
 			}
 			id: "7002000000000103"
-			min_required_tasks: 1
 			rewards: [
 				{
 					id: "7002000000000308"
@@ -300,11 +354,13 @@
 				{
 					id: "7002000000000208"
 					item: { count: 1, id: "sophisticatedstorage:chest" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "7002000000000209"
 					item: { count: 1, id: "sophisticatedstorage:barrel" }
+					optional_task: true
 					type: "item"
 				}
 			]
@@ -317,7 +373,6 @@
 				id: "sophisticatedstorage:stack_upgrade_tier_1"
 			}
 			id: "7002000000000104"
-			min_required_tasks: 1
 			rewards: [{
 				count: 4
 				id: "700200000000030A"
@@ -336,23 +391,53 @@
 					type: "item"
 				}
 				{
-					id: "700200000000020B"
-					item: { count: 1, id: "sophisticatedstorage:compacting_upgrade" }
-					type: "item"
-				}
-				{
 					id: "700200000000020C"
 					item: { count: 1, id: "sophisticatedstorage:pickup_upgrade" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "700200000000020D"
 					item: { count: 1, id: "sophisticatedstorage:void_upgrade" }
+					optional_task: true
 					type: "item"
 				}
 			]
 			x: 6.0d
 			y: 0.5d
+		}
+		{
+			dependencies: ["7002000000000103"]
+			id: "7002000000000107"
+			optional: true
+			rewards: [
+				{
+					id: "700200000000030F"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:basic_to_gold_tier_upgrade"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7002000000000310"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "700200000000020B"
+				item: { count: 1, id: "sophisticatedstorage:compacting_upgrade" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["7002000000000103"]
@@ -383,7 +468,7 @@
 				item: { count: 1, id: "sophisticatedstorage:controller" }
 				type: "item"
 			}]
-			x: 5.0d
+			x: 6.0d
 			y: 2.0d
 		}
 	]

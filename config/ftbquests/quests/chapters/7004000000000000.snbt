@@ -86,7 +86,6 @@
 				id: "whaleborne:cannon"
 			}
 			id: "7004000000000102"
-			min_required_tasks: 1
 			optional: true
 			rewards: [
 				{
@@ -119,6 +118,7 @@
 				{
 					id: "7004000000000203"
 					item: { count: 1, id: "whaleborne:anchor" }
+					optional_task: true
 					type: "item"
 				}
 			]
@@ -131,7 +131,6 @@
 				id: "create_aeronautics_toolgun:survival_structure_tool"
 			}
 			id: "7004000000000103"
-			min_required_tasks: 1
 			rewards: [
 				{
 					count: 2
@@ -162,11 +161,13 @@
 				{
 					id: "7004000000000205"
 					item: { count: 1, id: "create_aeronautics_toolgun:magnetic_gun" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "7004000000000206"
 					item: { count: 1, id: "create_aeronautics_toolgun:portable_structure_container" }
+					optional_task: true
 					type: "item"
 				}
 			]
@@ -179,7 +180,6 @@
 				id: "aeronautics_utility_objects:brass_universal_joint"
 			}
 			id: "7004000000000104"
-			min_required_tasks: 1
 			rewards: [
 				{
 					count: 2
@@ -211,11 +211,13 @@
 				{
 					id: "7004000000000208"
 					item: { count: 1, id: "aeronautics_utility_objects:hydraulic_connection_head" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "7004000000000209"
 					item: { count: 1, id: "aeronautics_utility_objects:damping_stress_bearing" }
+					optional_task: true
 					type: "item"
 				}
 			]
@@ -228,7 +230,6 @@
 				id: "aeronautics:propeller_bearing"
 			}
 			id: "7004000000000105"
-			min_required_tasks: 1
 			rewards: [
 				{
 					id: "700400000000030B"
@@ -239,11 +240,11 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 2
 					id: "700400000000030C"
 					item: {
 						count: 1
-						id: "aeronautics:white_envelope"
+						id: "aeronautics:andesite_propeller"
 					}
 					type: "item"
 				}
@@ -259,9 +260,50 @@
 				{
 					id: "700400000000020B"
 					item: { count: 1, id: "aeronautics:propeller_bearing" }
+					optional_task: true
 					type: "item"
 				}
 				{
+					id: "700400000000020E"
+					item: { count: 1, id: "simulated:red_portable_engine" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7004000000000104"]
+			icon: {
+				id: "aeronautics:white_envelope"
+			}
+			id: "700400000000010C"
+			rewards: [
+				{
+					count: 16
+					id: "700400000000031B"
+					item: {
+						count: 1
+						id: "aeronautics:white_envelope"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "700400000000031C"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
 					id: "700400000000020C"
 					item: { count: 1, id: "aeronautics:white_envelope" }
 					type: "item"
@@ -269,16 +311,12 @@
 				{
 					id: "700400000000020D"
 					item: { count: 1, id: "aeronautics:adjustable_burner" }
-					type: "item"
-				}
-				{
-					id: "700400000000020E"
-					item: { count: 1, id: "simulated:red_portable_engine" }
+					optional_task: true
 					type: "item"
 				}
 			]
 			x: 3.0d
-			y: -1.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7004000000000104"]
@@ -286,7 +324,6 @@
 				id: "simulated:steering_wheel"
 			}
 			id: "7004000000000106"
-			min_required_tasks: 1
 			rewards: [
 				{
 					id: "700400000000030D"
@@ -316,37 +353,41 @@
 				{
 					id: "7004000000000210"
 					item: { count: 1, id: "simulated:throttle_lever" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "7004000000000211"
 					item: { count: 1, id: "simulated:linked_typewriter" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "7004000000000212"
 					item: { count: 1, id: "simulated:navigation_table" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "7004000000000213"
 					item: { count: 1, id: "simulated:gyroscopic_mechanism" }
+					optional_task: true
 					type: "item"
 				}
 			]
 			x: 3.0d
-			y: 1.0d
+			y: 1.5d
 		}
 		{
 			dependencies: [
 				"7004000000000105"
-				"7004000000000106"
+				"700400000000010C"
 			]
+			dependency_requirement: "one_completed"
 			icon: {
 				id: "aeronautics:levitite"
 			}
 			id: "7004000000000107"
-			min_required_tasks: 1
 			rewards: [
 				{
 					id: "700400000000030F"
@@ -375,18 +416,20 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "7004000000000214"
-					item: { count: 1, id: "aeronautics:levitite" }
-					type: "item"
-				}
-				{
 					id: "7004000000000215"
 					item: { count: 1, id: "simulated:docking_connector" }
 					type: "item"
 				}
 				{
+					id: "7004000000000214"
+					item: { count: 1, id: "aeronautics:levitite" }
+					optional_task: true
+					type: "item"
+				}
+				{
 					id: "7004000000000216"
 					item: { count: 1, id: "create_aeronautics_toolgun:portable_structure_container" }
+					optional_task: true
 					type: "item"
 				}
 			]
@@ -447,6 +490,57 @@
 		{
 			dependencies: ["7004000000000108"]
 			icon: {
+				id: "create_submarine:oxygene_diffuser"
+			}
+			id: "700400000000010D"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "700400000000031D"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "700400000000031E"
+					item: {
+						count: 1
+						id: "create:copper_casing"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7004000000000220"
+					item: { count: 1, id: "create_submarine:oxygene_diffuser" }
+					type: "item"
+				}
+				{
+					id: "7004000000000221"
+					item: { count: 1, id: "create_submarine:iron_pressurizer" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7004000000000222"
+					item: { count: 1, id: "create_submarine:ballast_vent" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["7004000000000108"]
+			icon: {
 				id: "kubejs:zinc_original_ore_rock"
 			}
 			id: "7004000000000109"
@@ -486,7 +580,6 @@
 				id: "create:track"
 			}
 			id: "700400000000010A"
-			min_required_tasks: 1
 			optional: true
 			rewards: [
 				{
@@ -527,16 +620,19 @@
 				{
 					id: "700400000000021B"
 					item: { count: 1, id: "create:track_station" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "700400000000021C"
 					item: { count: 1, id: "railways:semaphore" }
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "700400000000021D"
 					item: { count: 1, id: "railways:handcar" }
+					optional_task: true
 					type: "item"
 				}
 			]
@@ -549,7 +645,6 @@
 				id: "escalated:metal_walkway_steps"
 			}
 			id: "700400000000010B"
-			min_required_tasks: 1
 			optional: true
 			rewards: [{
 				count: 16
@@ -571,6 +666,7 @@
 				{
 					id: "700400000000021F"
 					item: { count: 1, id: "escalated:metal_walkway_steps" }
+					optional_task: true
 					type: "item"
 				}
 			]
