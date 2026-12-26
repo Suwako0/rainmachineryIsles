@@ -558,7 +558,7 @@ element {
   auto_sizing_base_gui_height = 505
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -185
+  x = -186
   y = -120
   width = 373
   height = 188
@@ -576,10 +576,10 @@ element {
   advanced_horizontal_tilt_mode = false
   should_be_affected_by_decoration_overlays = false
   in_editor_color = #FFC800FF
-  advanced_posx = -2147483648
-  advanced_posy = -2147483648
-  advanced_width = -2147483648
-  advanced_height = -2147483648
+  advanced_posx = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"guiwidth"}/2-0.992*((188+((0.58*{"placeholder":"guiheight"}+0.45*{"placeholder":"guiwidth"}-abs(0.58*{"placeholder":"guiheight"}-0.45*{"placeholder":"guiwidth"}))/2)-abs(188-((0.58*{"placeholder":"guiheight"}+0.45*{"placeholder":"guiwidth"}-abs(0.58*{"placeholder":"guiheight"}-0.45*{"placeholder":"guiwidth"}))/2)))/2)"}}
+  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"guiheight"}/2-73-0.25*((188+((0.58*{"placeholder":"guiheight"}+0.45*{"placeholder":"guiwidth"}-abs(0.58*{"placeholder":"guiheight"}-0.45*{"placeholder":"guiwidth"}))/2)-abs(188-((0.58*{"placeholder":"guiheight"}+0.45*{"placeholder":"guiwidth"}-abs(0.58*{"placeholder":"guiheight"}-0.45*{"placeholder":"guiwidth"}))/2)))/2)"}}
+  advanced_width = {"placeholder":"calc","values":{"decimal":"false","expression":"1.984*((188+((0.58*{"placeholder":"guiheight"}+0.45*{"placeholder":"guiwidth"}-abs(0.58*{"placeholder":"guiheight"}-0.45*{"placeholder":"guiwidth"}))/2)-abs(188-((0.58*{"placeholder":"guiheight"}+0.45*{"placeholder":"guiwidth"}-abs(0.58*{"placeholder":"guiheight"}-0.45*{"placeholder":"guiwidth"}))/2)))/2)"}}
+  advanced_height = {"placeholder":"calc","values":{"decimal":"false","expression":"((188+((0.58*{"placeholder":"guiheight"}+0.45*{"placeholder":"guiwidth"}-abs(0.58*{"placeholder":"guiheight"}-0.45*{"placeholder":"guiwidth"}))/2)-abs(188-((0.58*{"placeholder":"guiheight"}+0.45*{"placeholder":"guiwidth"}-abs(0.58*{"placeholder":"guiheight"}-0.45*{"placeholder":"guiwidth"}))/2)))/2)"}}
   stretch_x = false
   stretch_y = false
   appearance_delay_seconds = 1.0
@@ -916,10 +916,10 @@ vanilla_button {
   auto_sizing_base_gui_height = 505
   sticky_anchor = false
   anchor_point = mid-centered
-  x = 50
+  x = 55
   y = 108
   width = 100
-  height = 22
+  height = 20
   stay_on_screen = true
   element_loading_requirement_container_identifier = c29cdc22-32fb-4b9c-82a3-71f1e939bcb8-1798285386434
   [loading_requirement_container_meta:c29cdc22-32fb-4b9c-82a3-71f1e939bcb8-1798285386434] = [groups:][instances:]
@@ -935,7 +935,7 @@ vanilla_button {
   should_be_affected_by_decoration_overlays = true
   in_editor_color = #FFC800FF
   advanced_posx = -2147483648
-  advanced_posy = 360
+  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"(3*{"placeholder":"guiheight"}+60-abs({"placeholder":"guiheight"}-372))/4"}}
   advanced_width = 100
   advanced_height = 20
   stretch_x = false
@@ -1367,9 +1367,9 @@ vanilla_button {
   auto_sizing_base_gui_height = 505
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -55
-  y = 110
-  width = 98
+  x = -50
+  y = 108
+  width = 100
   height = 20
   stay_on_screen = true
   element_loading_requirement_container_identifier = 050da70c-2e1b-4eb2-9a79-b7b8a867de4a-1798285386434
@@ -1386,7 +1386,7 @@ vanilla_button {
   should_be_affected_by_decoration_overlays = true
   in_editor_color = #FFC800FF
   advanced_posx = -2147483648
-  advanced_posy = 360
+  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"(3*{"placeholder":"guiheight"}+60-abs({"placeholder":"guiheight"}-372))/4"}}
   advanced_width = 100
   advanced_height = 20
   stretch_x = false
@@ -1458,8 +1458,8 @@ vanilla_button {
   auto_sizing_base_gui_height = 505
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -160
-  y = 99
+  x = -155
+  y = 108
   width = 100
   height = 20
   stay_on_screen = true
@@ -1477,7 +1477,7 @@ vanilla_button {
   should_be_affected_by_decoration_overlays = true
   in_editor_color = #FFC800FF
   advanced_posx = -2147483648
-  advanced_posy = 360
+  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"(3*{"placeholder":"guiheight"}+60-abs({"placeholder":"guiheight"}-372))/4"}}
   advanced_width = 100
   advanced_height = 20
   stretch_x = false
