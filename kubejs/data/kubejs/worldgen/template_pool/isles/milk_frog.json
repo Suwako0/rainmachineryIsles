@@ -1,0 +1,15 @@
+{
+  "name": "kubejs:isles/milk_frog",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "kubejs:milk_frog",
+        "processors": "kubejs:isles_salvage",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

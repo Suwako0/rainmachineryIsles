@@ -1,0 +1,28 @@
+{
+  "structures": [
+    {
+      "structure": "kubejs:milk_frog",
+      "weight": 2
+    },
+    {
+      "structure": "kubejs:moon_magic_house",
+      "weight": 4
+    },
+    {
+      "structure": "kubejs:steam_workshop",
+      "weight": 3
+    },
+    {
+      "structure": "kubejs:windmill_farm",
+      "weight": 5
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 34,
+    "separation": 20,
+    "salt": 196271021,
+    "frequency": 0.6,
+    "spread_type": "linear"
+  }
+}

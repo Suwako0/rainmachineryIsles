@@ -1,0 +1,15 @@
+{
+  "name": "kubejs:isles/zephyr_04",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "kubejs:zephyr_04",
+        "processors": "kubejs:isles_salvage",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

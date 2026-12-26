@@ -1,0 +1,7 @@
+type = last_world
+
+last_world {
+  is_server = false
+  world = E:/mc/1.20/HMCL-3.5.3.exe/.minecraft/versions/FloatingReverie/saves/新的世界
+}
+

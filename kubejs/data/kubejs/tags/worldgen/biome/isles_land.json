@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "#kubejs:isles_open",
+    "#minecraft:is_taiga",
+    "#minecraft:is_jungle",
+    "minecraft:grove",
+    "minecraft:dark_forest",
+    "minecraft:windswept_forest"
+  ]
+}

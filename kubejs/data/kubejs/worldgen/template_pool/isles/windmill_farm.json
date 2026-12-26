@@ -1,0 +1,15 @@
+{
+  "name": "kubejs:isles/windmill_farm",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "kubejs:windmill_farm",
+        "processors": "kubejs:isles_salvage",
+        "projection": "rigid"
+      }
+    }
+  ]
+}
