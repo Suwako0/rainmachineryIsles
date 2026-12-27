@@ -7,7 +7,57 @@
 		id: "waystones:waystone"
 	}
 	id: "64EBC85990650BEA"
-	images: [ ]
+	images: [
+		{
+			alpha: 226
+			click_action: "none:"
+			color: 14343650
+			height: 14.22222d
+			id: "7200000000000005"
+			image: "kubejs:textures/quest/atlas/haven.png"
+			position_locked: 1b
+			rotation: 0.0d
+			width: 21.33333d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.777778d
+			id: "7300000000000501"
+			image: "kubejs:textures/quest/routes/haven_0.png"
+			order: 1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.569444d
+			x: 0.232143d
+			y: -2.47619d
+		}
+		{
+			click_action: "none:"
+			height: 0.611111d
+			id: "7300000000000502"
+			image: "kubejs:textures/quest/routes/haven_1.png"
+			order: 1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.652778d
+			x: -5.35119d
+			y: -3.309523d
+		}
+		{
+			click_action: "none:"
+			height: 0.611111d
+			id: "7300000000000503"
+			image: "kubejs:textures/quest/routes/haven_2.png"
+			order: 1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.652778d
+			x: 3.910714d
+			y: 0.404762d
+		}
+	]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
@@ -22,15 +72,15 @@
 				}
 				type: "item"
 			}]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				id: "025AA03FD1E6A2AF"
 				item: { count: 1, id: "paraglider:paraglider" }
 				type: "item"
 			}]
-			x: -5.5d
-			y: -1.5d
+			x: -4.154762d
+			y: -3.309524d
 		}
 		{
 			dependencies: ["329C0186F4B04BF0"]
@@ -58,7 +108,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -79,8 +129,8 @@
 					type: "item"
 				}
 			]
-			x: -5.5d
-			y: -3.5d
+			x: -3.059524d
+			y: -3.904762d
 		}
 		{
 			id: "56CEA377B79FD7DB"
@@ -93,7 +143,7 @@
 				}
 				type: "item"
 			}]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -120,8 +170,8 @@
 					type: "item"
 				}
 			]
-			x: -3.5d
-			y: -1.5d
+			x: -5.297619d
+			y: -1.511905d
 		}
 		{
 			id: "4AAC8843372095FE"
@@ -141,15 +191,15 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				id: "4276973DD79B20F6"
 				item: { count: 1, id: "waystones:waystone" }
 				type: "item"
 			}]
-			x: -5.5d
-			y: 0.5d
+			x: -7.02381d
+			y: -1.202381d
 		}
 		{
 			icon: {
@@ -162,8 +212,8 @@
 				id: "3501D5C0A5E74429"
 				type: "checkmark"
 			}]
-			x: -3.5d
-			y: 0.5d
+			x: -6.297619d
+			y: 0.25d
 		}
 		{
 			icon: {
@@ -190,13 +240,13 @@
 				}
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.38d
 			tasks: [{
 				id: "63CE5CA074EFD10B"
 				type: "checkmark"
 			}]
-			x: 0.0d
-			y: -1.5d
+			x: 0.238095d
+			y: -1.488095d
 		}
 		{
 			dependencies: ["34C7813229535028"]
@@ -224,7 +274,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -261,8 +311,8 @@
 					type: "item"
 				}
 			]
-			x: -1.0d
-			y: 0.5d
+			x: -1.214286d
+			y: -0.761905d
 		}
 		{
 			dependencies: ["34C7813229535028"]
@@ -281,8 +331,8 @@
 				id: "7002000000000206"
 				type: "checkmark"
 			}]
-			x: 1.0d
-			y: 0.5d
+			x: 2.0d
+			y: -1.619048d
 		}
 		{
 			icon: {
@@ -295,8 +345,8 @@
 				id: "79534F8142C10C81"
 				type: "checkmark"
 			}]
-			x: 4.0d
-			y: -1.5d
+			x: 5.559524d
+			y: -0.654762d
 		}
 		{
 			icon: {
@@ -317,8 +367,8 @@
 				id: "746E1083333FFFEE"
 				type: "checkmark"
 			}]
-			x: 6.0d
-			y: -1.5d
+			x: 3.27381d
+			y: -1.285714d
 		}
 		{
 			icon: {
@@ -343,7 +393,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -364,8 +414,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 0.5d
+			x: 5.107143d
+			y: 0.404762d
 		}
 		{
 			dependencies: ["7002000000000103"]
@@ -382,7 +432,7 @@
 				}
 				type: "item"
 			}]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -403,8 +453,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 0.5d
+			x: 7.238095d
+			y: -0.095238d
 		}
 		{
 			dependencies: ["7002000000000103"]
@@ -429,15 +479,15 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				id: "700200000000020B"
 				item: { count: 1, id: "sophisticatedstorage:compacting_upgrade" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 2.0d
+			x: 3.952381d
+			y: 1.345238d
 		}
 		{
 			dependencies: ["7002000000000103"]
@@ -461,15 +511,15 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				id: "700200000000020E"
 				item: { count: 1, id: "sophisticatedstorage:controller" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 2.0d
+			x: 7.0d
+			y: 1.095238d
 		}
 		{
 			dependencies: ["7002000000000101"]
@@ -484,7 +534,7 @@
 				}
 				type: "item"
 			}]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -498,8 +548,8 @@
 					type: "item"
 				}
 			]
-			x: -2.0d
-			y: 2.5d
+			x: -0.988095d
+			y: 1.535714d
 		}
 		{
 			dependencies: ["7104000000000101"]
@@ -525,15 +575,15 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				id: "7104000000001020"
 				item: { count: 1, id: "create:raw_zinc" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 4.5d
+			x: -2.380952d
+			y: 2.059524d
 		}
 		{
 			dependencies: ["7002000000000101"]
@@ -555,7 +605,7 @@
 					xp: 30
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				count: 9L
@@ -563,8 +613,8 @@
 				item: { count: 1, id: "kubejs:lapis_ore_dust" }
 				type: "item"
 			}]
-			x: 0.5d
-			y: 2.5d
+			x: -3.904762d
+			y: 1.321429d
 		}
 		{
 			dependencies: ["7002000000000107"]
@@ -579,7 +629,7 @@
 				}
 				type: "item"
 			}]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -593,8 +643,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 4.0d
+			x: 2.654762d
+			y: 2.880952d
 		}
 	]
 }

@@ -7,15 +7,65 @@
 		id: "aeronautics:andesite_propeller"
 	}
 	id: "7004000000000000"
-	images: [ ]
+	images: [
+		{
+			alpha: 226
+			click_action: "none:"
+			color: 14343650
+			height: 15.28358d
+			id: "7200000000000007"
+			image: "kubejs:textures/quest/atlas/transit.png"
+			position_locked: 1b
+			rotation: 0.0d
+			width: 22.92537d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.656716d
+			id: "7300000000000701"
+			image: "kubejs:textures/quest/routes/transit_0.png"
+			order: 1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.552238d
+			x: -3.933901d
+			y: -0.84435d
+		}
+		{
+			click_action: "none:"
+			height: 0.835821d
+			id: "7300000000000702"
+			image: "kubejs:textures/quest/routes/transit_1.png"
+			order: 1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.373134d
+			x: -3.921108d
+			y: 1.65032d
+		}
+		{
+			click_action: "none:"
+			height: 0.835821d
+			id: "7300000000000703"
+			image: "kubejs:textures/quest/routes/transit_2.png"
+			order: 1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.880597d
+			x: 5.999999d
+			y: -1.189765d
+		}
+	]
 	order_index: 1
 	quest_links: [{
 		id: "7004000000000401"
 		linked_quest: "049CC9206DAB9CC9"
 		shape: "hexagon"
-		size: 1.5d
-		x: -6.0d
-		y: 0.0d
+		size: 1.2d
+		x: -2.251599d
+		y: -0.84435d
 	}]
 	quests: [
 		{
@@ -39,15 +89,15 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				id: "7004000000000201"
 				item: { count: 1, id: "whaleborne:helm" }
 				type: "item"
 			}]
-			x: -6.0d
-			y: -3.5d
+			x: -3.914712d
+			y: 2.49467d
 		}
 		{
 			dependencies: ["7004000000000101"]
@@ -70,15 +120,15 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				id: "4EC58539746B38C9"
 				item: { count: 1, id: "whaleborne:sail" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: -3.5d
+			x: -6.153518d
+			y: 2.328358d
 		}
 		{
 			dependencies: ["6EBA714191D5841F"]
@@ -107,7 +157,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -122,8 +172,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: -3.5d
+			x: -8.072495d
+			y: 1.509595d
 		}
 		{
 			dependencies: ["049CC9206DAB9CC9"]
@@ -150,7 +200,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -171,8 +221,8 @@
 					type: "item"
 				}
 			]
-			x: -3.0d
-			y: 0.0d
+			x: 1.471215d
+			y: -0.447761d
 		}
 		{
 			dependencies: ["7004000000000103"]
@@ -200,7 +250,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -221,8 +271,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 0.0d
+			x: 2.878465d
+			y: -1.266525d
 		}
 		{
 			dependencies: ["7004000000000104"]
@@ -249,7 +299,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -270,8 +320,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: -1.5d
+			x: 4.298507d
+			y: -2.264392d
 		}
 		{
 			dependencies: ["7004000000000104"]
@@ -299,7 +349,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -315,8 +365,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 0.0d
+			x: 4.375267d
+			y: -3.684435d
 		}
 		{
 			dependencies: ["7004000000000104"]
@@ -342,7 +392,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -375,8 +425,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 1.5d
+			x: 2.45629d
+			y: -3.415778d
 		}
 		{
 			dependencies: [
@@ -413,7 +463,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.45d
 			tasks: [
 				{
 					id: "7004000000000215"
@@ -434,7 +484,7 @@
 				}
 			]
 			x: 6.0d
-			y: 0.0d
+			y: -2.238806d
 		}
 		{
 			dependencies: ["049CC9206DAB9CC9"]
@@ -471,7 +521,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -485,8 +535,8 @@
 					type: "item"
 				}
 			]
-			x: -3.0d
-			y: 3.5d
+			x: 0.115139d
+			y: 1.714286d
 		}
 		{
 			dependencies: ["7004000000000108"]
@@ -515,7 +565,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -536,8 +586,8 @@
 					type: "item"
 				}
 			]
-			x: -3.0d
-			y: 5.5d
+			x: -2.149254d
+			y: 2.827292d
 		}
 		{
 			dependencies: ["7004000000000108"]
@@ -564,7 +614,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				count: 9L
@@ -572,8 +622,8 @@
 				item: { count: 1, id: "kubejs:zinc_ore_dust" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 3.5d
+			x: 1.176972d
+			y: 4.221748d
 		}
 		{
 			dependencies: ["049CC9206DAB9CC9"]
@@ -609,7 +659,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -637,8 +687,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 3.5d
+			x: 3.083156d
+			y: 1.727079d
 		}
 		{
 			dependencies: ["700400000000010A"]
@@ -656,7 +706,7 @@
 				}
 				type: "item"
 			}]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -671,12 +721,20 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 3.5d
+			x: 5.974414d
+			y: 0.908316d
 		}
 		{
+			dep_control_pts: {
+				049CC9206DAB9CC9: [
+					-3.460554d
+					-1.362473d
+					-3.063965d
+					-3.588486d
+				]
+			}
 			dependencies: ["049CC9206DAB9CC9"]
-			hide_dependency_lines: true
+			hide_dependency_lines: false
 			id: "7106000000000101"
 			optional: true
 			rewards: [{
@@ -688,15 +746,15 @@
 				}
 				type: "item"
 			}]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				id: "7106000000001010"
 				item: { count: 1, id: "simulated:red_portable_engine" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: -5.0d
+			x: -2.686567d
+			y: -4.823028d
 		}
 		{
 			dependencies: ["7106000000000101"]
@@ -722,7 +780,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -738,8 +796,8 @@
 					type: "item"
 				}
 			]
-			x: 5.5d
-			y: -5.0d
+			x: -4.567164d
+			y: -3.953092d
 		}
 		{
 			dependencies: ["7106000000000102"]
@@ -761,7 +819,7 @@
 					xp: 60
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -775,8 +833,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: -5.0d
+			x: -7.304904d
+			y: -3.313433d
 		}
 	]
 }

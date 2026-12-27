@@ -9,34 +9,65 @@
 	id: "5647CCED0438D1E2"
 	images: [
 		{
+			alpha: 226
 			click_action: "none:"
-			height: 9.0d
+			color: 14343650
+			height: 22.26087d
 			id: "34E171A4A407E900"
-			image: "create:block/crafter_side"
+			image: "kubejs:textures/quest/atlas/market.png"
+			position_locked: 1b
 			rotation: 0.0d
-			width: 8.5d
-			x: -5.625d
-			y: 0.125d
+			width: 33.3913d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			click_action: "none:"
-			height: 4.0d
-			id: "7008000000000401"
-			image: "create:block/brass_casing"
+			height: 1.152174d
+			id: "7300000000000401"
+			image: "kubejs:textures/quest/routes/market_0.png"
+			order: 1
+			position_locked: 1b
 			rotation: 0.0d
-			width: 6.75d
-			x: 3.75d
-			y: -1.625d
+			width: 3.130434d
+			x: 5.16149d
+			y: -5.692546d
 		}
 		{
 			click_action: "none:"
-			height: 2.75d
-			id: "7008000000000402"
-			image: "create:block/industrial_iron_block"
+			height: 0.891304d
+			id: "7300000000000402"
+			image: "kubejs:textures/quest/routes/market_1.png"
+			order: 1
+			position_locked: 1b
 			rotation: 0.0d
-			width: 8.0d
-			x: 4.5d
-			y: 2.25d
+			width: 3.130434d
+			x: -7.565216d
+			y: -6.121117d
+		}
+		{
+			click_action: "none:"
+			height: 0.891304d
+			id: "7300000000000403"
+			image: "kubejs:textures/quest/routes/market_2.png"
+			order: 1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.130434d
+			x: 9.335403d
+			y: -3.773291d
+		}
+		{
+			click_action: "none:"
+			height: 0.891304d
+			id: "7300000000000404"
+			image: "kubejs:textures/quest/routes/market_3.png"
+			order: 1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.130434d
+			x: 5.440993d
+			y: 0.885093d
 		}
 	]
 	order_index: 0
@@ -54,14 +85,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "69D15475FD9211DC"
 				item: { count: 1, id: "ecologicalgarden:deer_horn" }
 				type: "item"
 			}]
-			x: -8.75d
-			y: -3.0d
+			x: -8.086957d
+			y: -4.565217d
 		}
 		{
 			can_repeat: true
@@ -75,14 +107,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "5786176D1139235A"
 				item: { count: 1, id: "ecologicalgarden:marmot_grass_seed" }
 				type: "item"
 			}]
-			x: -7.5d
-			y: -3.0d
+			x: -7.043478d
+			y: -4.080745d
 		}
 		{
 			can_repeat: true
@@ -96,14 +129,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "0020EDF6286901BA"
 				item: { count: 1, id: "ecologicalgarden:wombat_cube_feces" }
 				type: "item"
 			}]
-			x: -6.25d
-			y: -3.0d
+			x: -6.0d
+			y: -3.596273d
 		}
 		{
 			can_repeat: true
@@ -117,14 +151,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "194D2A3786226617"
 				item: { count: 1, id: "ecologicalgarden:alaskan_malamute_coarse_fur" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: -3.0d
+			x: -4.956522d
+			y: -3.111801d
 		}
 		{
 			can_repeat: true
@@ -138,14 +173,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "286B977F3224028B"
 				item: { count: 1, id: "ecologicalgarden:arctic_fox_fur" }
 				type: "item"
 			}]
-			x: -3.75d
-			y: -3.0d
+			x: -3.913043d
+			y: -2.627329d
 		}
 		{
 			can_repeat: true
@@ -159,14 +195,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "36D63045E45482A9"
 				item: { count: 1, id: "ecologicalgarden:bamboo_rat_chewed_fibers" }
 				type: "item"
 			}]
-			x: -2.5d
-			y: -3.0d
+			x: -2.869565d
+			y: -2.142857d
 		}
 		{
 			can_repeat: true
@@ -180,14 +217,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "306882604201106E"
 				item: { count: 1, id: "ecologicalgarden:capybara_skin_secretion" }
 				type: "item"
 			}]
-			x: -8.75d
-			y: -1.75d
+			x: -1.826087d
+			y: -1.658385d
 		}
 		{
 			can_repeat: true
@@ -201,14 +239,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "52A65DA922ACC0AA"
 				item: { count: 1, id: "ecologicalgarden:fennec_fox_ear_fur" }
 				type: "item"
 			}]
-			x: -7.5d
-			y: -1.75d
+			x: -0.782609d
+			y: -1.173913d
 		}
 		{
 			can_repeat: true
@@ -222,14 +261,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "35462B5675205578"
 				item: { count: 1, id: "ecologicalgarden:ferret_fur" }
 				type: "item"
 			}]
-			x: -6.25d
-			y: -1.75d
+			x: -9.0d
+			y: -3.521739d
 		}
 		{
 			can_repeat: true
@@ -243,14 +283,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "07766D4D67595D37"
 				item: { count: 1, id: "ecologicalgarden:gerbil_drought_seed" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: -1.75d
+			x: -7.956522d
+			y: -3.037267d
 		}
 		{
 			can_repeat: true
@@ -264,14 +305,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "11E99A43C49DBD56"
 				item: { count: 1, id: "ecologicalgarden:golden_gradient_cat_fur_ball" }
 				type: "item"
 			}]
-			x: -3.75d
-			y: -1.75d
+			x: -6.913043d
+			y: -2.552795d
 		}
 		{
 			can_repeat: true
@@ -285,14 +327,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "5D2AED01C3927D65"
 				item: { count: 1, id: "ecologicalgarden:guinea_pig_fur" }
 				type: "item"
 			}]
-			x: -2.5d
-			y: -1.75d
+			x: -5.869565d
+			y: -2.068323d
 		}
 		{
 			can_repeat: true
@@ -306,14 +349,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "361C5596E5A87D3C"
 				item: { count: 1, id: "ecologicalgarden:hedgehog_soft_spine_molting" }
 				type: "item"
 			}]
-			x: -8.75d
-			y: -0.5d
+			x: -4.826087d
+			y: -1.583851d
 		}
 		{
 			can_repeat: true
@@ -327,14 +371,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "320F69205BAB13CE"
 				item: { count: 1, id: "ecologicalgarden:ivory" }
 				type: "item"
 			}]
-			x: -7.5d
-			y: -0.5d
+			x: -3.782609d
+			y: -1.099379d
 		}
 		{
 			can_repeat: true
@@ -348,14 +393,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "4BFF302FFC6E7F87"
 				item: { count: 1, id: "ecologicalgarden:keur_duck_egg" }
 				type: "item"
 			}]
-			x: -6.25d
-			y: -0.5d
+			x: -2.73913d
+			y: -0.614907d
 		}
 		{
 			can_repeat: true
@@ -369,14 +415,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "7DEF0F8B2C5BAD75"
 				item: { count: 1, id: "ecologicalgarden:koala_eucalyptus_residue" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: -0.5d
+			x: -1.695652d
+			y: -0.130435d
 		}
 		{
 			can_repeat: true
@@ -390,14 +437,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "02FD1F4EF6ECF25C"
 				item: { count: 1, id: "ecologicalgarden:lion_mane_fluff" }
 				type: "item"
 			}]
-			x: -3.75d
-			y: -0.5d
+			x: -9.913043d
+			y: -2.478261d
 		}
 		{
 			can_repeat: true
@@ -411,14 +459,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "49EA0CC91FD662E7"
 				item: { count: 1, id: "ecologicalgarden:lop_eared_rabbit_down" }
 				type: "item"
 			}]
-			x: -2.5d
-			y: -0.5d
+			x: -8.869565d
+			y: -1.993789d
 		}
 		{
 			can_repeat: true
@@ -432,14 +481,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "2762139DA4DF9EB9"
 				item: { count: 1, id: "ecologicalgarden:panda_feces" }
 				type: "item"
 			}]
-			x: -8.75d
-			y: 0.75d
+			x: -7.826087d
+			y: -1.509317d
 		}
 		{
 			can_repeat: true
@@ -453,14 +503,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "53D1F7D82D45E1E2"
 				item: { count: 1, id: "ecologicalgarden:peacock_feather" }
 				type: "item"
 			}]
-			x: -7.5d
-			y: 0.75d
+			x: -6.782609d
+			y: -1.024845d
 		}
 		{
 			can_repeat: true
@@ -474,14 +525,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "5DDBE606EAA49835"
 				item: { count: 1, id: "ecologicalgarden:penguin_feather" }
 				type: "item"
 			}]
-			x: -6.25d
-			y: 0.75d
+			x: -5.73913d
+			y: -0.540373d
 		}
 		{
 			can_repeat: true
@@ -495,14 +547,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "1D3FFDDF3DCF41D8"
 				item: { count: 1, id: "ecologicalgarden:raccoon_dog_tail" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: 0.75d
+			x: -4.695652d
+			y: -0.055901d
 		}
 		{
 			can_repeat: true
@@ -516,14 +569,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "4745C88D337E69B8"
 				item: { count: 1, id: "ecologicalgarden:raccoon_shining_stone" }
 				type: "item"
 			}]
-			x: -3.75d
-			y: 0.75d
+			x: -3.652174d
+			y: 0.428571d
 		}
 		{
 			can_repeat: true
@@ -537,14 +591,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "090B71A09A17E67F"
 				item: { count: 1, id: "ecologicalgarden:red_fox_tail_hair" }
 				type: "item"
 			}]
-			x: -2.5d
-			y: 0.75d
+			x: -2.608696d
+			y: 0.913043d
 		}
 		{
 			can_repeat: true
@@ -558,14 +613,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "519555B4FC087373"
 				item: { count: 1, id: "ecologicalgarden:sand_cat_paw_dander" }
 				type: "item"
 			}]
-			x: -8.75d
-			y: 2.0d
+			x: -10.826087d
+			y: -1.434783d
 		}
 		{
 			can_repeat: true
@@ -579,14 +635,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "2DE7769B2E03BBC6"
 				item: { count: 1, id: "ecologicalgarden:snow_hare_winter_fur" }
 				type: "item"
 			}]
-			x: -7.5d
-			y: 2.0d
+			x: -9.782609d
+			y: -0.950311d
 		}
 		{
 			can_repeat: true
@@ -600,14 +657,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "37C3C9DF8A49F782"
 				item: { count: 1, id: "ecologicalgarden:tiger_whiskers" }
 				type: "item"
 			}]
-			x: -6.25d
-			y: 2.0d
+			x: -8.73913d
+			y: -0.465839d
 		}
 		{
 			can_repeat: true
@@ -621,14 +679,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "097E42075AD322F3"
 				item: { count: 1, id: "ecologicalgarden:polar_bear_fur" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: 2.0d
+			x: -7.695652d
+			y: 0.018634d
 		}
 		{
 			can_repeat: true
@@ -642,14 +701,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "79F8707EBF015C2A"
 				item: { count: 1, id: "ecologicalgarden:wolf_fur" }
 				type: "item"
 			}]
-			x: -3.75d
-			y: 2.0d
+			x: -6.652174d
+			y: 0.503106d
 		}
 		{
 			can_repeat: true
@@ -663,14 +723,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "457EC410F8F61594"
 				item: { count: 1, id: "ecologicalgarden:cow_hoof" }
 				type: "item"
 			}]
-			x: -2.5d
-			y: 2.0d
+			x: -5.608696d
+			y: 0.987578d
 		}
 		{
 			can_repeat: true
@@ -684,14 +745,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "3BF60454CCB44C4F"
 				item: { count: 1, id: "ecologicalgarden:pig_fur" }
 				type: "item"
 			}]
-			x: -6.25d
-			y: 3.25d
+			x: -4.565217d
+			y: 1.47205d
 		}
 		{
 			can_repeat: true
@@ -705,14 +767,15 @@
 				}
 				type: "item"
 			}]
+			size: 0.94d
 			tasks: [{
 				consume_items: true
 				id: "07B7C18D969DCF24"
 				item: { count: 1, id: "ecologicalgarden:sugar_glider_nectar_jar" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: 3.25d
+			x: -3.521739d
+			y: 1.956522d
 		}
 		{
 			can_repeat: false
@@ -737,13 +800,13 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.45d
 			tasks: [{
 				id: "550A1813BB88BFD2"
 				type: "checkmark"
 			}]
-			x: 0.0d
-			y: -5.5d
+			x: 5.161491d
+			y: -4.47205d
 		}
 		{
 			can_repeat: true
@@ -807,8 +870,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 2.25d
+			x: 3.074534d
+			y: 1.975155d
 		}
 		{
 			can_repeat: true
@@ -872,8 +935,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 2.25d
+			x: 4.602484d
+			y: 2.42236d
 		}
 		{
 			can_repeat: true
@@ -937,8 +1000,8 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
-			y: 2.25d
+			x: 6.167702d
+			y: 2.850932d
 		}
 		{
 			can_repeat: true
@@ -1002,8 +1065,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 2.25d
+			x: 7.714286d
+			y: 3.26087d
 		}
 		{
 			can_repeat: true
@@ -1067,8 +1130,8 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
-			y: 2.25d
+			x: 9.354037d
+			y: 3.708075d
 		}
 		{
 			can_repeat: true
@@ -1100,8 +1163,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: -2.5d
+			x: 2.329193d
+			y: -3.89441d
 		}
 		{
 			can_repeat: true
@@ -1116,7 +1179,7 @@
 				table_id: 1168413359128888365L
 				type: "random"
 			}]
-			shape: "square"
+			shape: "circle"
 			tasks: [
 				{
 					consume_items: true
@@ -1133,8 +1196,8 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
-			y: -2.5d
+			x: 3.726708d
+			y: -3.484472d
 		}
 		{
 			can_repeat: true
@@ -1166,8 +1229,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: -2.5d
+			x: 5.124224d
+			y: -3.074534d
 		}
 		{
 			can_repeat: true
@@ -1191,8 +1254,8 @@
 				item: { count: 1, id: "kubejs:environment_coin" }
 				type: "item"
 			}]
-			x: 2.25d
-			y: -0.75d
+			x: 6.521739d
+			y: -2.664596d
 		}
 		{
 			can_repeat: true
@@ -1214,8 +1277,8 @@
 				item: { count: 1, id: "kubejs:environment_coin" }
 				type: "item"
 			}]
-			x: 3.75d
-			y: -0.75d
+			x: 7.919255d
+			y: -2.254658d
 		}
 		{
 			can_repeat: true
@@ -1237,8 +1300,8 @@
 				item: { count: 1, id: "kubejs:environment_coin" }
 				type: "item"
 			}]
-			x: 5.25d
-			y: -0.75d
+			x: 9.31677d
+			y: -1.84472d
 		}
 		{
 			can_repeat: true
@@ -1252,7 +1315,7 @@
 				id: "76CF0A06B91BA47A"
 				type: "command"
 			}]
-			shape: "square"
+			shape: "circle"
 			tasks: [{
 				consume_items: true
 				count: 100L
@@ -1260,8 +1323,8 @@
 				item: { count: 1, id: "kubejs:environment_coin" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: -2.5d
+			x: 10.714286d
+			y: -1.434783d
 		}
 	]
 }

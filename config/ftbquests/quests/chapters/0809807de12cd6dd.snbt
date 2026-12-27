@@ -7,16 +7,57 @@
 		id: "bountifulfares:passion_glazed_salmon"
 	}
 	id: "0809807DE12CD6DD"
-	images: [{
-		click_action: "none:"
-		height: 4.0d
-		id: "3D5B24F0F4BB62F1"
-		image: "ecologicalgarden:textures/gui/button/entity/wheat.png"
-		rotation: 0.0d
-		width: 4.0d
-		x: -8.0d
-		y: -2.0d
-	}]
+	images: [
+		{
+			alpha: 226
+			click_action: "none:"
+			color: 14343650
+			height: 22.26087d
+			id: "3D5B24F0F4BB62F1"
+			image: "kubejs:textures/quest/atlas/kitchen.png"
+			position_locked: 1b
+			rotation: 0.0d
+			width: 33.3913d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.152174d
+			id: "7300000000000101"
+			image: "kubejs:textures/quest/routes/kitchen_0.png"
+			order: 1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.130434d
+			x: -8.031055d
+			y: -7.444098d
+		}
+		{
+			click_action: "none:"
+			height: 1.152174d
+			id: "7300000000000102"
+			image: "kubejs:textures/quest/routes/kitchen_1.png"
+			order: 1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.130435d
+			x: -0.149068d
+			y: 3.437888d
+		}
+		{
+			click_action: "none:"
+			height: 1.152174d
+			id: "7300000000000103"
+			image: "kubejs:textures/quest/routes/kitchen_2.png"
+			order: 1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.130435d
+			x: -10.863353d
+			y: -7.444098d
+		}
+	]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
@@ -43,8 +84,8 @@
 				item: { count: 1, id: "minecraft:bread" }
 				type: "item"
 			}]
-			x: -6.0d
-			y: -6.0d
+			x: -8.031055d
+			y: -6.428571d
 		}
 		{
 			dependencies: ["22DFEA959DC401BD"]
@@ -60,8 +101,8 @@
 				item: { count: 1, id: "create:wheat_flour" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: -9.5d
+			x: -4.397515d
+			y: -7.919254d
 		}
 		{
 			dependencies: ["22DFEA959DC401BD"]
@@ -76,8 +117,8 @@
 				item: { count: 1, id: "minecraft:sugar" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: -8.0d
+			x: -4.919255d
+			y: -6.968944d
 		}
 		{
 			dependencies: ["22DFEA959DC401BD"]
@@ -92,8 +133,8 @@
 				item: { count: 1, id: "bakeries:salt" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: -6.5d
+			x: -4.919255d
+			y: -5.888199d
 		}
 		{
 			dependencies: ["22DFEA959DC401BD"]
@@ -115,8 +156,8 @@
 					type: "item"
 				}
 			]
-			x: -4.0d
-			y: -5.0d
+			x: -4.919255d
+			y: -4.807453d
 		}
 		{
 			dependencies: ["22DFEA959DC401BD"]
@@ -131,8 +172,8 @@
 				item: { count: 1, id: "bakeries:bottle_milk" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: -3.5d
+			x: -4.919255d
+			y: -3.726708d
 		}
 		{
 			dependencies: ["22DFEA959DC401BD"]
@@ -148,8 +189,8 @@
 				item: { count: 1, id: "bakeries:whole_wheat_flour" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: -2.0d
+			x: -6.521739d
+			y: -2.757764d
 		}
 		{
 			dependencies: ["76E8460FAEFEEAB9"]
@@ -164,8 +205,8 @@
 				item: { count: 1, id: "bakeries:bottle_yeast" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: -2.0d
+			x: -3.838509d
+			y: -2.664596d
 		}
 		{
 			dependencies: [
@@ -187,8 +228,8 @@
 				item: { count: 1, id: "bakeries:sweet_dough" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: -6.0d
+			x: -1.714286d
+			y: -4.248447d
 		}
 		{
 			dependencies: ["546EDBC2FF81DB43"]
@@ -210,8 +251,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: -6.0d
+			x: 0.63354d
+			y: -3.968944d
 		}
 		{
 			dependencies: ["3E7AC13F9EB5173B"]
@@ -234,8 +275,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: -7.0d
+			x: 2.944099d
+			y: -4.695652d
 		}
 		{
 			dependencies: [
@@ -253,8 +294,8 @@
 				item: { count: 1, id: "bakeries:mould_toast_dough" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: -6.0d
+			x: 5.310559d
+			y: -3.540373d
 		}
 		{
 			dependencies: ["3E7AC13F9EB5173B"]
@@ -269,8 +310,8 @@
 				item: { count: 1, id: "bakeries:mould" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: -5.0d
+			x: 2.888199d
+			y: -3.167702d
 		}
 		{
 			dependencies: ["280BBDE90521CD69"]
@@ -297,8 +338,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: -6.0d
+			x: 7.47205d
+			y: -3.391304d
 		}
 		{
 			dependencies: ["316A5A3577781534"]
@@ -333,8 +374,8 @@
 				item: { count: 1, id: "bakeries:sliced_toast" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: -6.0d
+			x: 9.540373d
+			y: -3.298137d
 		}
 		{
 			dependencies: ["40B3FBC64DD71783"]
@@ -360,8 +401,8 @@
 				item: { count: 1, id: "bakeries:meat_floss_bread_roll" }
 				type: "item"
 			}]
-			x: 9.5d
-			y: -7.5d
+			x: 11.776398d
+			y: -4.565217d
 		}
 		{
 			dependencies: ["40B3FBC64DD71783"]
@@ -387,8 +428,8 @@
 				item: { count: 1, id: "bakeries:bake_sliced_toast" }
 				type: "item"
 			}]
-			x: 9.5d
-			y: -6.0d
+			x: 11.962733d
+			y: -3.298137d
 		}
 		{
 			dependencies: ["40B3FBC64DD71783"]
@@ -414,8 +455,8 @@
 				item: { count: 1, id: "bakeries:honey_butter_spread_toast" }
 				type: "item"
 			}]
-			x: 9.5d
-			y: -4.5d
+			x: 11.496894d
+			y: -2.012422d
 		}
 		{
 			id: "5F377F31F1635FC7"
@@ -429,8 +470,8 @@
 				item: { count: 1, id: "bountifulfares:grass_seeds" }
 				type: "item"
 			}]
-			x: -6.0d
-			y: 5.0d
+			x: -0.149068d
+			y: 2.42236d
 		}
 		{
 			can_repeat: true
@@ -452,8 +493,8 @@
 				item: { count: 1, id: "bountifulfares:flour" }
 				type: "item"
 			}]
-			x: -7.5d
-			y: -2.5d
+			x: -11.552795d
+			y: -5.236025d
 		}
 		{
 			can_repeat: true
@@ -475,8 +516,8 @@
 				item: { count: 1, id: "bakeries:flour" }
 				type: "item"
 			}]
-			x: -7.5d
-			y: -1.0d
+			x: -9.596273d
+			y: -3.763975d
 		}
 		{
 			id: "4E6C052D1C98839C"
@@ -493,8 +534,8 @@
 				id: "175F258A47D5271D"
 				type: "checkmark"
 			}]
-			x: -9.0d
-			y: -1.5d
+			x: -10.863353d
+			y: -6.428571d
 		}
 		{
 			dependencies: ["5F377F31F1635FC7"]
@@ -516,8 +557,8 @@
 				id: "25795AC68467FEA2"
 				type: "checkmark"
 			}]
-			x: -2.5d
-			y: 1.0d
+			x: -9.559006d
+			y: -0.708075d
 		}
 		{
 			dependencies: ["4227E09F186789CA"]
@@ -540,8 +581,8 @@
 				item: { count: 1, id: "bountifulfares:apple_sapling" }
 				type: "item"
 			}]
-			x: -4.25d
-			y: 0.0d
+			x: -12.242236d
+			y: -1.173913d
 		}
 		{
 			dependencies: ["4227E09F186789CA"]
@@ -564,8 +605,8 @@
 				item: { count: 1, id: "bountifulfares:orange_sapling" }
 				type: "item"
 			}]
-			x: -3.15d
-			y: -0.55d
+			x: -11.403727d
+			y: -2.515528d
 		}
 		{
 			dependencies: ["4227E09F186789CA"]
@@ -588,8 +629,8 @@
 				item: { count: 1, id: "bountifulfares:lemon_sapling" }
 				type: "item"
 			}]
-			x: -1.85d
-			y: -0.55d
+			x: -9.57764d
+			y: -2.720497d
 		}
 		{
 			dependencies: ["4227E09F186789CA"]
@@ -612,8 +653,8 @@
 				item: { count: 1, id: "bountifulfares:plum_sapling" }
 				type: "item"
 			}]
-			x: -0.75d
-			y: 0.0d
+			x: -7.751553d
+			y: -2.385093d
 		}
 		{
 			dependencies: ["4227E09F186789CA"]
@@ -636,8 +677,8 @@
 				item: { count: 1, id: "bountifulfares:hoary_apple_sapling" }
 				type: "item"
 			}]
-			x: -1.0d
-			y: 2.0d
+			x: -6.670807d
+			y: -0.913043d
 		}
 		{
 			dependencies: ["4227E09F186789CA"]
@@ -660,8 +701,8 @@
 				item: { count: 1, id: "bountifulfares:walnut_sapling" }
 				type: "item"
 			}]
-			x: -0.25d
-			y: 1.0d
+			x: -8.962733d
+			y: 0.931677d
 		}
 		{
 			dependencies: ["4227E09F186789CA"]
@@ -684,8 +725,8 @@
 				item: { count: 1, id: "bountifulfares:golden_apple_sapling" }
 				type: "item"
 			}]
-			x: -4.75d
-			y: 1.0d
+			x: -10.956522d
+			y: 0.987578d
 		}
 		{
 			dependencies: ["5F377F31F1635FC7"]
@@ -716,12 +757,12 @@
 				item: { count: 1, id: "bountifulfares:sun_hat" }
 				type: "item"
 			}]
-			x: -6.0d
-			y: -1.0d
+			x: -4.881988d
+			y: 1.937888d
 		}
 		{
 			dependencies: ["5F377F31F1635FC7"]
-			hide_dependency_lines: true
+			hide_dependency_lines: false
 			id: "51DAA56A35327411"
 			rewards: [
 				{
@@ -740,8 +781,8 @@
 				id: "43DE56EA9596E245"
 				type: "checkmark"
 			}]
-			x: 2.5d
-			y: 1.0d
+			x: -0.037267d
+			y: -1.173913d
 		}
 		{
 			dependencies: ["51DAA56A35327411"]
@@ -764,8 +805,8 @@
 				item: { count: 1, id: "bountifulfares:green_tea_candle" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 0.0d
+			x: -2.944099d
+			y: -1.229814d
 		}
 		{
 			dependencies: ["51DAA56A35327411"]
@@ -788,8 +829,8 @@
 				item: { count: 1, id: "bountifulfares:black_tea_candle" }
 				type: "item"
 			}]
-			x: 2.5d
-			y: -0.5d
+			x: -1.84472d
+			y: -2.478261d
 		}
 		{
 			dependencies: ["51DAA56A35327411"]
@@ -812,8 +853,8 @@
 				item: { count: 1, id: "bountifulfares:chamomile_candle" }
 				type: "item"
 			}]
-			x: 3.5d
-			y: 0.0d
+			x: -0.074534d
+			y: -2.850932d
 		}
 		{
 			dependencies: ["51DAA56A35327411"]
@@ -836,8 +877,8 @@
 				item: { count: 1, id: "bountifulfares:honeysuckle_candle" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 1.0d
+			x: 1.993789d
+			y: -2.552795d
 		}
 		{
 			dependencies: ["51DAA56A35327411"]
@@ -860,8 +901,8 @@
 				item: { count: 1, id: "bountifulfares:bellflower_candle" }
 				type: "item"
 			}]
-			x: 3.5d
-			y: 2.0d
+			x: 3.018634d
+			y: -1.229814d
 		}
 		{
 			dependencies: ["51DAA56A35327411"]
@@ -884,8 +925,8 @@
 				item: { count: 1, id: "bountifulfares:torchflower_candle" }
 				type: "item"
 			}]
-			x: 2.5d
-			y: 2.5d
+			x: 1.881988d
+			y: 0.055901d
 		}
 		{
 			dependencies: ["51DAA56A35327411"]
@@ -908,8 +949,8 @@
 				item: { count: 1, id: "bountifulfares:walnut_candle" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 2.0d
+			x: -1.118012d
+			y: 0.559006d
 		}
 		{
 			dependencies: ["51DAA56A35327411"]
@@ -932,8 +973,8 @@
 				item: { count: 1, id: "bountifulfares:coconut_candle" }
 				type: "item"
 			}]
-			x: 1.0d
-			y: 1.0d
+			x: -2.590062d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5F377F31F1635FC7"]
@@ -947,8 +988,8 @@
 				id: "31E7BAF09D96E6D2"
 				type: "checkmark"
 			}]
-			x: 5.5d
-			y: 4.5d
+			x: 9.298137d
+			y: -0.223602d
 		}
 		{
 			dependencies: ["085CFB7125C8CE99"]
@@ -963,8 +1004,8 @@
 				item: { count: 1, id: "bountifulfares:sweet_berry_pips" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 3.5d
+			x: 6.931677d
+			y: -1.509317d
 		}
 		{
 			dependencies: ["085CFB7125C8CE99"]
@@ -979,8 +1020,8 @@
 				item: { count: 1, id: "bountifulfares:maize_seeds" }
 				type: "item"
 			}]
-			x: 5.5d
-			y: 3.0d
+			x: 9.242236d
+			y: -1.770186d
 		}
 		{
 			dependencies: ["085CFB7125C8CE99"]
@@ -995,8 +1036,8 @@
 				item: { count: 1, id: "bountifulfares:leek_seeds" }
 				type: "item"
 			}]
-			x: 6.5d
-			y: 3.5d
+			x: 11.664596d
+			y: -0.89441d
 		}
 		{
 			dependencies: ["085CFB7125C8CE99"]
@@ -1011,8 +1052,8 @@
 				item: { count: 1, id: "bountifulfares:spongekin_seeds" }
 				type: "item"
 			}]
-			x: 7.0d
-			y: 4.5d
+			x: 11.291925d
+			y: 0.89441d
 		}
 		{
 			dependencies: ["085CFB7125C8CE99"]
@@ -1027,8 +1068,8 @@
 				item: { count: 1, id: "bountifulfares:lapisberry_seeds" }
 				type: "item"
 			}]
-			x: 6.5d
-			y: 5.5d
+			x: 8.329193d
+			y: 1.304348d
 		}
 		{
 			dependencies: ["085CFB7125C8CE99"]
@@ -1043,8 +1084,8 @@
 				item: { count: 1, id: "bountifulfares:hoary_seeds" }
 				type: "item"
 			}]
-			x: 5.5d
-			y: 6.0d
+			x: 6.931677d
+			y: -0.279503d
 		}
 		{
 			dependencies: ["5F377F31F1635FC7"]
@@ -1070,15 +1111,15 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				id: "7009000000000201"
 				item: { count: 1, id: "bountifulfares:gristmill" }
 				type: "item"
 			}]
-			x: -6.0d
-			y: 9.0d
+			x: -4.21118d
+			y: 4.993788d
 		}
 		{
 			dependencies: ["7009000000000101"]
@@ -1104,15 +1145,15 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				id: "7009000000000202"
 				item: { count: 1, id: "bountifulfares:fermentation_vessel" }
 				type: "item"
 			}]
-			x: -3.5d
-			y: 9.0d
+			x: 3.931677d
+			y: 4.993789d
 		}
 		{
 			dependencies: ["7009000000000102"]
@@ -1141,7 +1182,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -1168,8 +1209,8 @@
 					type: "item"
 				}
 			]
-			x: -1.0d
-			y: 9.0d
+			x: 2.347826d
+			y: 6.559006d
 		}
 		{
 			dependencies: ["7009000000000103"]
@@ -1203,7 +1244,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.45d
 			tasks: [
 				{
 					id: "7009000000000207"
@@ -1223,8 +1264,8 @@
 					type: "item"
 				}
 			]
-			x: 2.25d
-			y: 9.0d
+			x: -0.614907d
+			y: 7.118012d
 		}
 	]
 }

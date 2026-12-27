@@ -7,27 +7,80 @@
 		id: "aquamirae:ship_graveyard_echo"
 	}
 	id: "7006000000000000"
-	images: [ ]
+	images: [
+		{
+			alpha: 226
+			click_action: "none:"
+			color: 14343650
+			height: 17.65517d
+			id: "7200000000000009"
+			image: "kubejs:textures/quest/atlas/ruins.png"
+			position_locked: 1b
+			rotation: 0.0d
+			width: 26.48276d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.706897d
+			id: "7300000000000901"
+			image: "kubejs:textures/quest/routes/ruins_0.png"
+			order: 1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.689655d
+			x: -9.827587d
+			y: -2.756158d
+		}
+		{
+			click_action: "none:"
+			height: 0.913793d
+			id: "7300000000000902"
+			image: "kubejs:textures/quest/routes/ruins_1.png"
+			order: 1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.482759d
+			x: -0.650246d
+			y: -3.421182d
+		}
+		{
+			click_action: "none:"
+			height: 0.913793d
+			id: "7300000000000903"
+			image: "kubejs:textures/quest/routes/ruins_2.png"
+			order: 1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.482759d
+			x: -6.339902d
+			y: -5.637931d
+		}
+	]
 	order_index: 0
 	quest_links: [
 		{
 			id: "7006000000000401"
 			linked_quest: "3CA5851DD8FF7348"
-			size: 1.5d
-			x: -9.5d
-			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			x: -8.083744d
+			y: -2.748768d
 		}
 		{
 			id: "7006000000000402"
 			linked_quest: "52DE0882BB6912D5"
-			x: -6.5d
-			y: -5.0d
+			shape: "hexagon"
+			size: 1.2d
+			x: -6.339901d
+			y: -4.655172d
 		}
 	]
 	quests: [
 		{
 			dependencies: ["3CA5851DD8FF7348"]
-			hide_dependency_lines: true
+			hide_dependency_lines: false
 			icon: {
 				id: "immersive_pillagers:raiders_horn"
 			}
@@ -91,8 +144,8 @@
 					type: "structure"
 				}
 			]
-			x: -3.5d
-			y: -5.0d
+			x: -4.448276d
+			y: -4.211823d
 		}
 		{
 			dependencies: ["7006000000000101"]
@@ -147,8 +200,8 @@
 					value: 3L
 				}
 			]
-			x: -0.5d
-			y: -5.0d
+			x: -2.763547d
+			y: -4.876847d
 		}
 		{
 			dependencies: ["7006000000000102"]
@@ -202,11 +255,20 @@
 					value: 1L
 				}
 			]
-			x: 2.5d
-			y: -5.0d
+			x: -0.871921d
+			y: -5.157635d
 		}
 		{
+			dep_control_pts: {
+				3CA5851DD8FF7348: [
+					-4.123153d
+					-2.704434d
+					-2.408867d
+					-3.561577d
+				]
+			}
 			dependencies: ["3CA5851DD8FF7348"]
+			hide_dependency_lines: false
 			icon: {
 				id: "aquamirae:ship_graveyard_echo"
 			}
@@ -237,8 +299,8 @@
 				id: "434558B5C337F390"
 				type: "biome"
 			}]
-			x: -6.5d
-			y: -2.5d
+			x: 2.216749d
+			y: -4.403941d
 		}
 		{
 			dependencies: ["14AF1620D09732A0"]
@@ -286,8 +348,8 @@
 					type: "item"
 				}
 			]
-			x: -3.5d
-			y: -2.5d
+			x: 4.359606d
+			y: -5.334975d
 		}
 		{
 			dependencies: ["7006000000000110"]
@@ -336,8 +398,8 @@
 					type: "item"
 				}
 			]
-			x: -0.5d
-			y: -2.5d
+			x: 6.059113d
+			y: -4.344828d
 		}
 		{
 			dependencies: ["7006000000000104"]
@@ -380,7 +442,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.45d
 			tasks: [
 				{
 					id: "7006000000000210"
@@ -395,8 +457,8 @@
 					value: 1L
 				}
 			]
-			x: 2.5d
-			y: -2.5d
+			x: 8.128079d
+			y: -4.167488d
 		}
 		{
 			dependencies: ["7006000000000105"]
@@ -424,7 +486,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -463,8 +525,8 @@
 					type: "item"
 				}
 			]
-			x: 5.5d
-			y: -2.5d
+			x: 9.827586d
+			y: -4.684729d
 		}
 		{
 			dependencies: ["3CA5851DD8FF7348"]
@@ -495,8 +557,8 @@
 				item: { count: 1, id: "dimdungeons:item_portal_key" }
 				type: "item"
 			}]
-			x: -6.5d
-			y: 0.0d
+			x: -5.068966d
+			y: -2.423645d
 		}
 		{
 			dependencies: ["21BEA2DA0F7A8CB3"]
@@ -538,8 +600,8 @@
 					type: "item"
 				}
 			]
-			x: -3.5d
-			y: 0.0d
+			x: -2.940887d
+			y: -1.758621d
 		}
 		{
 			dependencies: ["7006000000000107"]
@@ -573,7 +635,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.45d
 			tasks: [
 				{
 					dimension: "dimdungeons:dungeon_dimension"
@@ -590,8 +652,8 @@
 					type: "item"
 				}
 			]
-			x: -0.5d
-			y: 0.0d
+			x: 0.221675d
+			y: -0.857143d
 		}
 		{
 			dependencies: ["7006000000000108"]
@@ -625,7 +687,7 @@
 					xp: 300
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -646,8 +708,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: 0.0d
+			x: 3.325123d
+			y: -0.79803d
 		}
 		{
 			dependencies: ["7006000000000107"]
@@ -676,7 +738,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -694,8 +756,8 @@
 					type: "dimension"
 				}
 			]
-			x: -3.5d
-			y: 2.0d
+			x: -2.453202d
+			y: 0.192118d
 		}
 		{
 			dependencies: ["3CA5851DD8FF7348"]
@@ -729,8 +791,8 @@
 					type: "item"
 				}
 			]
-			x: -6.5d
-			y: 4.0d
+			x: -7.729064d
+			y: -0.118227d
 		}
 		{
 			dependencies: ["787F180D7A09997E"]
@@ -783,12 +845,12 @@
 					type: "item"
 				}
 			]
-			x: -3.5d
-			y: 4.0d
+			x: -9.280788d
+			y: 0.650246d
 		}
 		{
 			dependencies: ["787F180D7A09997E"]
-			hide_dependency_lines: true
+			hide_dependency_lines: false
 			id: "700600000000010B"
 			rewards: [
 				{
@@ -826,8 +888,8 @@
 				item: { count: 1, id: "netherdepthsupgrade:lava_fishing_rod" }
 				type: "item"
 			}]
-			x: -0.5d
-			y: 4.0d
+			x: -6.753695d
+			y: 1.241379d
 		}
 		{
 			dependencies: ["700600000000010B"]
@@ -865,7 +927,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -898,12 +960,20 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: 4.0d
+			x: -8.748768d
+			y: 2.73399d
 		}
 		{
+			dep_control_pts: {
+				3CA5851DD8FF7348: [
+					-3.17734d
+					1.108374d
+					-0.08867d
+					2.763547d
+				]
+			}
 			dependencies: ["3CA5851DD8FF7348"]
-			hide_dependency_lines: true
+			hide_dependency_lines: false
 			icon: {
 				id: "betterend:ender_shard"
 			}
@@ -934,8 +1004,8 @@
 					type: "item"
 				}
 			]
-			x: -6.5d
-			y: 6.5d
+			x: 4.226601d
+			y: 1.551724d
 		}
 		{
 			dependencies: ["700600000000010D"]
@@ -984,8 +1054,8 @@
 					type: "item"
 				}
 			]
-			x: -3.5d
-			y: 6.5d
+			x: 6.53202d
+			y: 1.211823d
 		}
 		{
 			dependencies: ["700600000000010E"]
@@ -1027,7 +1097,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.45d
 			tasks: [
 				{
 					id: "700600000000022D"
@@ -1053,12 +1123,20 @@
 					type: "item"
 				}
 			]
-			x: -0.5d
-			y: 6.5d
+			x: 9.251232d
+			y: 0.738916d
 		}
 		{
+			dep_control_pts: {
+				3CA5851DD8FF7348: [
+					-5.379311d
+					0.901478d
+					-4.403941d
+					2.866995d
+				]
+			}
 			dependencies: ["3CA5851DD8FF7348"]
-			hide_dependency_lines: true
+			hide_dependency_lines: false
 			icon: {
 				id: "royalvariations:spiritual_crown"
 			}
@@ -1084,7 +1162,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -1099,8 +1177,8 @@
 					type: "item"
 				}
 			]
-			x: -6.5d
-			y: 9.0d
+			x: -2.674877d
+			y: 4.108374d
 		}
 		{
 			dependencies: ["7006000000000112"]
@@ -1129,7 +1207,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -1146,8 +1224,8 @@
 					value: 1L
 				}
 			]
-			x: -3.5d
-			y: 9.0d
+			x: -1.123153d
+			y: 3.502463d
 		}
 		{
 			dependencies: ["7006000000000113"]
@@ -1175,7 +1253,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -1192,8 +1270,8 @@
 					value: 1L
 				}
 			]
-			x: -0.5d
-			y: 9.0d
+			x: 0.62069d
+			y: 4.137931d
 		}
 		{
 			dependencies: ["7006000000000114"]
@@ -1260,12 +1338,20 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: 9.0d
+			x: 2.098522d
+			y: 4.950739d
 		}
 		{
+			dep_control_pts: {
+				3CA5851DD8FF7348: [
+					-5.778325d
+					0.753695d
+					-4.729064d
+					2.098522d
+				]
+			}
 			dependencies: ["3CA5851DD8FF7348"]
-			hide_dependency_lines: true
+			hide_dependency_lines: false
 			icon: {
 				id: "creaturefeature:dream_silk"
 			}
@@ -1291,7 +1377,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -1318,8 +1404,8 @@
 					type: "item"
 				}
 			]
-			x: -6.5d
-			y: 11.5d
+			x: -5.1133d
+			y: 4.522167d
 		}
 		{
 			dependencies: ["7006000000000116"]
@@ -1348,7 +1434,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -1375,8 +1461,8 @@
 					type: "item"
 				}
 			]
-			x: -3.5d
-			y: 11.5d
+			x: -3.812808d
+			y: 5.82266d
 		}
 		{
 			id: "7108000000000101"
@@ -1386,15 +1472,15 @@
 				type: "xp"
 				xp: 40
 			}]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				id: "7108000000001010"
 				item: { count: 1, id: "dimdungeons:item_blank_theme_key" }
 				type: "item"
 			}]
-			x: -6.5d
-			y: 2.0d
+			x: -0.650246d
+			y: -2.527094d
 		}
 		{
 			dependencies: ["7006000000000108"]
@@ -1419,7 +1505,7 @@
 					xp: 45
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				dimension: "minecraft:overworld"
@@ -1429,8 +1515,8 @@
 				id: "7108000000001020"
 				type: "dimension"
 			}]
-			x: -0.5d
-			y: 2.0d
+			x: 2.142857d
+			y: 0.35468d
 		}
 	]
 }

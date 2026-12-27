@@ -7,24 +7,62 @@
 		id: "create:precision_mechanism"
 	}
 	id: "7003000000000000"
-	images: [ ]
+	images: [
+		{
+			alpha: 226
+			click_action: "none:"
+			color: 14343650
+			height: 18.28571d
+			id: "7200000000000006"
+			image: "kubejs:textures/quest/atlas/factory.png"
+			position_locked: 1b
+			rotation: 0.0d
+			width: 27.42857d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.732143d
+			id: "7300000000000601"
+			image: "kubejs:textures/quest/routes/factory_0.png"
+			order: 1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.785714d
+			x: -9.535714d
+			y: -1.645408d
+		}
+		{
+			click_action: "none:"
+			height: 0.946429d
+			id: "7300000000000602"
+			image: "kubejs:textures/quest/routes/factory_1.png"
+			order: 1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.982143d
+			x: 8.946428d
+			y: -2.303571d
+		}
+	]
 	order_index: 0
 	quest_links: [
 		{
 			id: "7003000000000401"
 			linked_quest: "02DCE47C7EAEADE7"
 			shape: "hexagon"
-			size: 1.5d
-			x: -8.0d
-			y: -1.5d
+			size: 1.2d
+			x: -7.744898d
+			y: -1.637755d
 		}
 		{
 			id: "7003000000000402"
 			linked_quest: "383E2C892B4B16C8"
 			shape: "hexagon"
-			size: 1.5d
-			x: -3.0d
-			y: 8.25d
+			size: 1.2d
+			x: 8.954082d
+			y: -1.30102d
 		}
 	]
 	quests: [
@@ -83,8 +121,8 @@
 					type: "item"
 				}
 			]
-			x: -5.0d
-			y: -6.0d
+			x: -7.163265d
+			y: -3.535714d
 		}
 		{
 			dependencies: ["7003000000000108"]
@@ -127,8 +165,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: -3.75d
+			x: 2.709184d
+			y: -1.484694d
 		}
 		{
 			dependencies: ["7105000000000101"]
@@ -173,8 +211,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: -6.0d
+			x: -2.908163d
+			y: -3.903061d
 		}
 		{
 			dependencies: [
@@ -221,8 +259,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: -6.0d
+			x: 2.25d
+			y: -5.158163d
 		}
 		{
 			dependencies: ["7003000000000103"]
@@ -256,8 +294,8 @@
 				item: { count: 1, id: "create:mechanical_saw" }
 				type: "item"
 			}]
-			x: 2.5d
-			y: -6.0d
+			x: -0.75d
+			y: -3.321429d
 		}
 		{
 			dependencies: ["02DCE47C7EAEADE7"]
@@ -303,8 +341,8 @@
 					type: "item"
 				}
 			]
-			x: -5.0d
-			y: -1.5d
+			x: -5.602041d
+			y: -0.795918d
 		}
 		{
 			dependencies: ["7003000000000105"]
@@ -352,8 +390,8 @@
 					type: "item"
 				}
 			]
-			x: -2.5d
-			y: -1.5d
+			x: -4.928571d
+			y: 0.673469d
 		}
 		{
 			dependencies: ["7003000000000105"]
@@ -385,8 +423,8 @@
 				item: { count: 1, id: "create:blaze_burner" }
 				type: "item"
 			}]
-			x: -2.5d
-			y: -3.75d
+			x: -2.816327d
+			y: -1.454082d
 		}
 		{
 			dependencies: [
@@ -432,8 +470,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: -1.5d
+			x: 0.857143d
+			y: -0.107143d
 		}
 		{
 			dependencies: ["7003000000000102"]
@@ -465,8 +503,8 @@
 				item: { count: 1, id: "create:precision_mechanism" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: -1.5d
+			x: 4.30102d
+			y: -0.122449d
 		}
 		{
 			dependencies: ["7003000000000109"]
@@ -500,8 +538,8 @@
 				id: "7003000000000214"
 				type: "checkmark"
 			}]
-			x: 7.5d
-			y: -1.5d
+			x: 4.454082d
+			y: -2.204082d
 		}
 		{
 			dependencies: ["700300000000010A"]
@@ -530,7 +568,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -545,8 +583,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: -1.5d
+			x: 6.336735d
+			y: -3.520408d
 		}
 		{
 			dependencies: ["7003000000000106"]
@@ -588,8 +626,8 @@
 					type: "item"
 				}
 			]
-			x: -2.5d
-			y: 1.0d
+			x: -5.969388d
+			y: 2.112245d
 		}
 		{
 			dependencies: ["700300000000010B"]
@@ -620,8 +658,8 @@
 				item: { count: 1, id: "createdieselgenerators:distillation_controller" }
 				type: "item"
 			}]
-			x: -2.5d
-			y: 3.0d
+			x: -8.678571d
+			y: 1.607143d
 		}
 		{
 			dependencies: ["700300000000010C"]
@@ -668,8 +706,8 @@
 					type: "item"
 				}
 			]
-			x: -2.5d
-			y: 5.0d
+			x: -8.020408d
+			y: 4.040816d
 		}
 		{
 			dependencies: ["7003000000000106"]
@@ -710,8 +748,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 1.0d
+			x: -3.244898d
+			y: 2.403061d
 		}
 		{
 			dependencies: ["700300000000010E"]
@@ -743,8 +781,8 @@
 				item: { count: 1, id: "create_enchantment_industry:printer" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 3.0d
+			x: -1.714286d
+			y: 3.505102d
 		}
 		{
 			dependencies: ["700300000000010F"]
@@ -787,8 +825,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 5.0d
+			x: 0.107143d
+			y: 5.295918d
 		}
 		{
 			dependencies: ["7003000000000108"]
@@ -843,8 +881,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 0.0d
+			x: -0.045918d
+			y: 1.683673d
 		}
 		{
 			dependencies: ["7003000000000109"]
@@ -881,8 +919,8 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
-			y: 0.0d
+			x: 6.260204d
+			y: 1.760204d
 		}
 		{
 			dependencies: ["7003000000000108"]
@@ -943,8 +981,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: -3.75d
+			x: 2.663265d
+			y: 0.933673d
 		}
 		{
 			dependencies: ["7003000000000108"]
@@ -973,7 +1011,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -993,8 +1031,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: 1.0d
+			x: 1.913265d
+			y: 2.693878d
 		}
 		{
 			dependencies: ["7003000000000117"]
@@ -1022,7 +1060,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -1037,8 +1075,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: 3.0d
+			x: 5.127551d
+			y: 2.72449d
 		}
 		{
 			dependencies: ["7003000000000109"]
@@ -1059,8 +1097,8 @@
 				item: { count: 1, id: "gear_giant:gear_giant_core" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: -3.75d
+			x: 5.433673d
+			y: -0.413265d
 		}
 		{
 			dependencies: ["383E2C892B4B16C8"]
@@ -1077,8 +1115,8 @@
 				item: { count: 1, id: "gear_giant:brass_gear_chest" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 6.5d
+			x: 7.806122d
+			y: 0.137755d
 		}
 		{
 			dependencies: ["383E2C892B4B16C8"]
@@ -1095,8 +1133,8 @@
 				item: { count: 1, id: "gear_giant:mechanical_hook" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 10.0d
+			x: 9.857143d
+			y: 1.423469d
 		}
 		{
 			dependencies: ["7003000000000101"]
@@ -1124,8 +1162,8 @@
 					type: "item"
 				}
 			]
-			x: -2.5d
-			y: -6.0d
+			x: -5.219388d
+			y: -2.433673d
 		}
 		{
 			dependencies: ["7003000000000107"]
@@ -1147,8 +1185,8 @@
 				item: { count: 1, id: "create:brass_ingot" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: -3.75d
+			x: -1.530612d
+			y: -0.566327d
 		}
 		{
 			dependencies: ["7003000000000106"]
@@ -1170,8 +1208,8 @@
 				item: { count: 1, id: "create:electron_tube" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: -1.5d
+			x: -2.678571d
+			y: 0.382653d
 		}
 	]
 }

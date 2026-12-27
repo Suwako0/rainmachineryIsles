@@ -7,7 +7,57 @@
 		id: "paraglider:paraglider"
 	}
 	id: "3FE166DB82846524"
-	images: [ ]
+	images: [
+		{
+			alpha: 226
+			click_action: "none:"
+			color: 14343650
+			height: 18.28571d
+			id: "7200000000000003"
+			image: "kubejs:textures/quest/atlas/voyage.png"
+			position_locked: 1b
+			rotation: 0.0d
+			width: 27.42857d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "7300000000000301"
+			image: "kubejs:textures/quest/routes/voyage_0.png"
+			order: 1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.839286d
+			x: -10.063775d
+			y: -0.795918d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "7300000000000302"
+			image: "kubejs:textures/quest/routes/voyage_1.png"
+			order: 1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.785714d
+			x: 1.163265d
+			y: 2.081633d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "7300000000000303"
+			image: "kubejs:textures/quest/routes/voyage_2.png"
+			order: 1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.785714d
+			x: 7.377551d
+			y: -1.852041d
+		}
+	]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -41,13 +91,13 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.45d
 			tasks: [{
 				id: "3BC347E25592B2D9"
 				type: "checkmark"
 			}]
-			x: -10.0d
-			y: 0.0d
+			x: -10.056122d
+			y: 0.336735d
 		}
 		{
 			dependencies: ["3F6903C3E6AE602B"]
@@ -74,7 +124,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -95,8 +145,8 @@
 					type: "item"
 				}
 			]
-			x: -7.5d
-			y: 0.0d
+			x: -8.44898d
+			y: 0.612245d
 		}
 		{
 			dependencies: ["7DC0E43B54FCFC8F"]
@@ -147,15 +197,15 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.45d
 			tasks: [{
 				consume_items: false
 				id: "3738BF49336CB89D"
 				item: { count: 1, id: "create:cogwheel" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: 0.0d
+			x: -6.443878d
+			y: 0.413265d
 		}
 		{
 			dependencies: ["02DCE47C7EAEADE7"]
@@ -180,15 +230,15 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.25d
 			tasks: [{
 				id: "7001000000000203"
 				item: { count: 1, id: "create:precision_mechanism" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 0.0d
+			x: -4.683673d
+			y: 0.658163d
 		}
 		{
 			dependencies: ["7001000000000101"]
@@ -213,7 +263,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				consume_items: false
@@ -221,8 +271,8 @@
 				item: { count: 1, id: "ecologicalgarden:breeding_guide" }
 				type: "item"
 			}]
-			x: 0.5d
-			y: -2.5d
+			x: -2.678571d
+			y: -2.096939d
 		}
 		{
 			dependencies: ["0180CB955520D588"]
@@ -299,8 +349,8 @@
 					type: "item"
 				}
 			]
-			x: 3.5d
-			y: -2.5d
+			x: -1.22449d
+			y: -2.556122d
 		}
 		{
 			dependencies: ["7001000000000101"]
@@ -325,7 +375,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				consume_items: false
@@ -333,8 +383,8 @@
 				item: { count: 1, id: "simulated:physics_assembler" }
 				type: "item"
 			}]
-			x: 0.5d
-			y: 2.5d
+			x: -3.94898d
+			y: 4.239796d
 		}
 		{
 			dependencies: ["049CC9206DAB9CC9"]
@@ -367,8 +417,8 @@
 				id: "043ADF49CE8039DF"
 				type: "checkmark"
 			}]
-			x: 2.5d
-			y: 2.5d
+			x: -2.494898d
+			y: 4.790816d
 		}
 		{
 			dependencies: ["3CA5851DD8FF7348"]
@@ -390,16 +440,24 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.45d
 			tasks: [{
 				id: "0B301859AB880723"
 				item: { count: 1, id: "gear_giant:gear_giant_heart" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 2.5d
+			x: -0.780612d
+			y: 4.867347d
 		}
 		{
+			dep_control_pts: {
+				383E2C892B4B16C8: [
+					1.034694d
+					4.478571d
+					-0.710204d
+					2.82551d
+				]
+			}
 			dependencies: [
 				"3B61D9650E9D51D7"
 				"383E2C892B4B16C8"
@@ -416,19 +474,19 @@
 				type: "item"
 			}]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.45d
 			tasks: [{
 				consume_items: false
 				id: "750082CD44747D06"
 				item: { count: 1, id: "northstar:telescope" }
 				type: "item"
 			}]
-			x: 7.0d
-			y: 0.0d
+			x: 1.163265d
+			y: 0.94898d
 		}
 		{
 			dependencies: ["0665A5AE6D83F8AB"]
-			hide_until_deps_complete: true
+			hide_until_deps_complete: false
 			icon: {
 				id: "northstar_planet_addon:moon_deer_antler"
 			}
@@ -469,8 +527,8 @@
 					type: "item"
 				}
 			]
-			x: 9.5d
-			y: 0.0d
+			x: 3.704082d
+			y: 0.336735d
 		}
 		{
 			dependencies: [
@@ -478,7 +536,7 @@
 				"7102000000000102"
 				"7102000000000103"
 			]
-			hide_until_deps_complete: true
+			hide_until_deps_complete: false
 			icon: {
 				id: "northstar_planet_addon:molten_core_soul"
 			}
@@ -510,12 +568,12 @@
 				id: "7102000000002001"
 				type: "checkmark"
 			}]
-			x: 15.5d
-			y: 0.0d
+			x: 7.377551d
+			y: -0.811224d
 		}
 		{
 			dependencies: ["7001000000000103"]
-			hide_until_deps_complete: true
+			hide_until_deps_complete: false
 			icon: {
 				id: "northstar_planet_addon:phosphoros_core"
 			}
@@ -545,7 +603,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 2.0d
+			size: 1.6d
 			tasks: [
 				{
 					entity: "northstar_planet_addon:aphrodite"
@@ -560,8 +618,8 @@
 					type: "item"
 				}
 			]
-			x: 18.5d
-			y: 0.0d
+			x: 9.382653d
+			y: -0.719388d
 		}
 		{
 			dependencies: ["7001000000000102"]
@@ -570,16 +628,16 @@
 			}
 			id: "7102000000000101"
 			optional: true
-			shape: "square"
-			size: 1.0d
+			shape: "circle"
+			size: 0.78d
 			tasks: [{
 				entity: "northstar_planet_addon:ares"
 				id: "7001000000000206"
 				type: "kill"
 				value: 1L
 			}]
-			x: 12.5d
-			y: -2.5d
+			x: 5.387755d
+			y: -1.209184d
 		}
 		{
 			dependencies: ["7001000000000102"]
@@ -588,16 +646,16 @@
 			}
 			id: "7102000000000102"
 			optional: true
-			shape: "square"
-			size: 1.0d
+			shape: "circle"
+			size: 0.78d
 			tasks: [{
 				entity: "northstar_planet_addon:mercurius"
 				id: "7001000000000207"
 				type: "kill"
 				value: 1L
 			}]
-			x: 12.5d
-			y: 0.0d
+			x: 5.387755d
+			y: -0.352041d
 		}
 		{
 			dependencies: ["7001000000000102"]
@@ -606,16 +664,16 @@
 			}
 			id: "7102000000000103"
 			optional: true
-			shape: "square"
-			size: 1.0d
+			shape: "circle"
+			size: 0.78d
 			tasks: [{
 				entity: "northstar_planet_addon:janus"
 				id: "7001000000000208"
 				type: "kill"
 				value: 1L
 			}]
-			x: 12.5d
-			y: 2.5d
+			x: 5.387755d
+			y: 0.505102d
 		}
 	]
 }

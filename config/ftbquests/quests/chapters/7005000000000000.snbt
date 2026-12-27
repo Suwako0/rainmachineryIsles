@@ -7,24 +7,62 @@
 		id: "kubejs:gun_parts"
 	}
 	id: "7005000000000000"
-	images: [ ]
+	images: [
+		{
+			alpha: 226
+			click_action: "none:"
+			color: 14343650
+			height: 14.62857d
+			id: "7200000000000008"
+			image: "kubejs:textures/quest/atlas/ranch.png"
+			position_locked: 1b
+			rotation: 0.0d
+			width: 21.94286d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.8d
+			id: "7300000000000801"
+			image: "kubejs:textures/quest/routes/ranch_0.png"
+			order: 1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.271429d
+			x: -5.271429d
+			y: -3.404082d
+		}
+		{
+			click_action: "none:"
+			height: 0.8d
+			id: "7300000000000802"
+			image: "kubejs:textures/quest/routes/ranch_1.png"
+			order: 1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.271429d
+			x: -6.495919d
+			y: 4.089796d
+		}
+	]
 	order_index: 2
 	quest_links: [
 		{
 			id: "7005000000000401"
 			linked_quest: "0180CB955520D588"
 			shape: "hexagon"
-			size: 1.25d
-			x: -6.0d
-			y: -2.0d
+			size: 1.2d
+			x: -5.265306d
+			y: -2.485714d
 		}
 		{
 			id: "7005000000000402"
 			linked_quest: "3B61D9650E9D51D7"
 			shape: "hexagon"
-			size: 1.25d
-			x: -6.0d
-			y: 1.5d
+			size: 1.2d
+			x: -6.489796d
+			y: 3.171429d
 		}
 	]
 	quests: [
@@ -62,7 +100,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -76,8 +114,8 @@
 					type: "item"
 				}
 			]
-			x: -3.0d
-			y: -2.0d
+			x: -3.281633d
+			y: -1.8d
 		}
 		{
 			dependencies: ["7005000000000101"]
@@ -112,8 +150,8 @@
 				id: "700500000000020B"
 				type: "checkmark"
 			}]
-			x: 0.0d
-			y: -4.0d
+			x: -1.481633d
+			y: -3.306122d
 		}
 		{
 			dependencies: ["7005000000000101"]
@@ -138,7 +176,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				count: 50L
@@ -146,8 +184,8 @@
 				item: { count: 1, id: "kubejs:environment_coin" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: -2.0d
+			x: -0.306122d
+			y: -1.457143d
 		}
 		{
 			dependencies: ["7005000000000102"]
@@ -172,15 +210,15 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				id: "7005000000000204"
 				item: { count: 1, id: "kubejs:gun_parts" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: -2.0d
+			x: 2.228571d
+			y: -1.481633d
 		}
 		{
 			dependencies: ["3B61D9650E9D51D7"]
@@ -204,15 +242,15 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				id: "7005000000000205"
 				item: { count: 1, id: "northstar:iron_cogwheel" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: 1.5d
+			x: -3.771429d
+			y: 3.085714d
 		}
 		{
 			dependencies: ["7005000000000104"]
@@ -237,7 +275,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				count: 16L
@@ -245,8 +283,8 @@
 				item: { count: 1, id: "kubejs:bullet_parts" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 1.5d
+			x: -1.187755d
+			y: 4.065306d
 		}
 		{
 			dependencies: [
@@ -292,8 +330,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 1.5d
+			x: 2.693878d
+			y: 2.546939d
 		}
 		{
 			dependencies: ["7005000000000106"]
@@ -333,8 +371,8 @@
 				id: "700500000000020C"
 				type: "checkmark"
 			}]
-			x: 6.0d
-			y: -2.0d
+			x: 4.2d
+			y: 1.236735d
 		}
 		{
 			dependencies: ["7005000000000106"]
@@ -358,14 +396,14 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				id: "08ACE6D3626FE7E3"
 				type: "checkmark"
 			}]
-			x: 6.0d
-			y: 0.0d
+			x: 5.485714d
+			y: 2.706122d
 		}
 		{
 			dependencies: ["7005000000000106"]
@@ -400,8 +438,8 @@
 				id: "7005000000000209"
 				type: "checkmark"
 			}]
-			x: 6.0d
-			y: 2.5d
+			x: 3.036735d
+			y: 4.077551d
 		}
 		{
 			dependencies: ["7005000000000107"]
@@ -445,8 +483,8 @@
 				id: "700500000000020D"
 				type: "checkmark"
 			}]
-			x: 9.0d
-			y: 2.5d
+			x: 1.053061d
+			y: 4.432653d
 		}
 		{
 			dependencies: ["52DE0882BB6912D5"]
@@ -465,13 +503,13 @@
 				type: "item"
 			}]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.45d
 			tasks: [{
 				id: "700500000000020A"
 				type: "checkmark"
 			}]
-			x: 9.0d
-			y: 0.0d
+			x: 7.518367d
+			y: 1.714286d
 		}
 		{
 			dependencies: ["7005000000000102"]
@@ -486,15 +524,15 @@
 				}
 				type: "item"
 			}]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				id: "7107000000001010"
 				item: { count: 1, id: "create:sturdy_sheet" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: -4.0d
+			x: 3.930612d
+			y: -2.706122d
 		}
 	]
 }

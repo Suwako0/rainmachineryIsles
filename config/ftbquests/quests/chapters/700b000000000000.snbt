@@ -7,7 +7,45 @@
 		id: "forthefishking:fishing_journal"
 	}
 	id: "700B000000000000"
-	images: [ ]
+	images: [
+		{
+			alpha: 226
+			click_action: "none:"
+			color: 14343650
+			height: 13.83784d
+			id: "720000000000000B"
+			image: "kubejs:textures/quest/atlas/fish.png"
+			position_locked: 1b
+			rotation: 0.0d
+			width: 20.75676d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.756757d
+			id: "7300000000000B01"
+			image: "kubejs:textures/quest/routes/fish_0.png"
+			order: 1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.148649d
+			x: -7.175677d
+			y: -2.594595d
+		}
+		{
+			click_action: "none:"
+			height: 0.756757d
+			id: "7300000000000B02"
+			image: "kubejs:textures/quest/routes/fish_1.png"
+			order: 1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.148649d
+			x: 1.337838d
+			y: -2.015444d
+		}
+	]
 	order_index: 2
 	quest_links: [ ]
 	quests: [
@@ -37,14 +75,14 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.45d
 			tasks: [{
 				id: "700B000000000201"
 				item: { count: 1, id: "minecraft:fishing_rod" }
 				type: "item"
 			}]
-			x: -8.0d
-			y: -3.5d
+			x: -7.169884d
+			y: -1.586873d
 		}
 		{
 			dependencies: ["700B000000000101"]
@@ -72,7 +110,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -87,8 +125,8 @@
 					type: "item"
 				}
 			]
-			x: -5.0d
-			y: -3.5d
+			x: -5.270271d
+			y: -1.795367d
 		}
 		{
 			dependencies: ["700B000000000102"]
@@ -116,7 +154,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -131,8 +169,8 @@
 					type: "item"
 				}
 			]
-			x: -2.0d
-			y: -3.5d
+			x: -3.474904d
+			y: -1.783784d
 		}
 		{
 			dependencies: ["700B000000000103"]
@@ -161,7 +199,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -176,12 +214,20 @@
 					type: "item"
 				}
 			]
-			x: 1.0d
-			y: -3.5d
+			x: -1.749035d
+			y: -2.015444d
 		}
 		{
+			dep_control_pts: {
+				700B000000000101: [
+					-5.18919d
+					-2.687259d
+					-2.015444d
+					-2.513514d
+				]
+			}
 			dependencies: ["700B000000000101"]
-			hide_dependency_lines: true
+			hide_dependency_lines: false
 			icon: {
 				id: "bettervannilafishes:scallop_meat"
 			}
@@ -207,7 +253,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -228,8 +274,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: -3.5d
+			x: 0.312741d
+			y: -2.861004d
 		}
 		{
 			icon: {
@@ -256,14 +302,14 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.45d
 			tasks: [{
 				id: "700B00000000020B"
 				item: { count: 1, id: "forthefishking:fishing_journal" }
 				type: "item"
 			}]
-			x: -8.0d
-			y: 0.0d
+			x: 1.343629d
+			y: -1.007722d
 		}
 		{
 			dependencies: ["700B000000000105"]
@@ -289,7 +335,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				count: 4L
@@ -297,8 +343,8 @@
 				item: { count: 1, id: "forthefishking:trophy_bait" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: 0.0d
+			x: 3.173745d
+			y: -1.471042d
 		}
 		{
 			dependencies: ["700B000000000106"]
@@ -324,7 +370,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				count: 2L
@@ -332,8 +378,8 @@
 				item: { count: 1, id: "forthefishking:fish_king_bait" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 0.0d
+			x: 4.552124d
+			y: -2.027027d
 		}
 		{
 			dependencies: ["700B000000000107"]
@@ -362,7 +408,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -377,8 +423,8 @@
 					type: "item"
 				}
 			]
-			x: 1.0d
-			y: 0.0d
+			x: 5.779923d
+			y: -2.617761d
 		}
 		{
 			dependencies: ["700B000000000108"]
@@ -413,7 +459,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.45d
 			tasks: [
 				{
 					id: "700B000000000210"
@@ -427,12 +473,20 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 0.0d
+			x: 6.972973d
+			y: -3.277992d
 		}
 		{
+			dep_control_pts: {
+				700B000000000101: [
+					-7.216217d
+					0.474903d
+					-7.204634d
+					1.714286d
+				]
+			}
 			dependencies: ["700B000000000101"]
-			hide_dependency_lines: true
+			hide_dependency_lines: false
 			icon: {
 				id: "stardew_fishing:blazing_oarfish"
 			}
@@ -457,7 +511,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -472,12 +526,20 @@
 					type: "item"
 				}
 			]
-			x: -8.0d
-			y: 3.5d
+			x: -7.07722d
+			y: 2.53668d
 		}
 		{
+			dep_control_pts: {
+				700B000000000101: [
+					-6.057916d
+					2.03861d
+					-4.552124d
+					2.988417d
+				]
+			}
 			dependencies: ["700B000000000101"]
-			hide_dependency_lines: true
+			hide_dependency_lines: false
 			icon: {
 				id: "stardew_fishing:goliath_grouper"
 			}
@@ -502,7 +564,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -517,12 +579,20 @@
 					type: "item"
 				}
 			]
-			x: -5.0d
-			y: 3.5d
+			x: -3.127413d
+			y: 3.440154d
 		}
 		{
+			dep_control_pts: {
+				700B000000000101: [
+					-5.166024d
+					1.494209d
+					-2.293437d
+					1.749035d
+				]
+			}
 			dependencies: ["700B000000000101"]
-			hide_dependency_lines: true
+			hide_dependency_lines: false
 			icon: {
 				id: "stardew_fishing:crystalline_snakehead"
 			}
@@ -547,7 +617,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -562,12 +632,20 @@
 					type: "item"
 				}
 			]
-			x: -2.0d
-			y: 3.5d
+			x: -0.196911d
+			y: 2.559846d
 		}
 		{
+			dep_control_pts: {
+				700B000000000101: [
+					-3.845561d
+					0.972973d
+					2.189189d
+					0.84556d
+				]
+			}
 			dependencies: ["700B000000000101"]
-			hide_dependency_lines: true
+			hide_dependency_lines: false
 			icon: {
 				id: "stardew_fishing:chromatic_arapaima"
 			}
@@ -592,7 +670,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -607,12 +685,20 @@
 					type: "item"
 				}
 			]
-			x: 1.0d
-			y: 3.5d
+			x: 3.23166d
+			y: 3.162162d
 		}
 		{
+			dep_control_pts: {
+				700B000000000101: [
+					-3.72973d
+					0.301158d
+					5.594595d
+					-0.092664d
+				]
+			}
 			dependencies: ["700B000000000101"]
-			hide_dependency_lines: true
+			hide_dependency_lines: false
 			icon: {
 				id: "stardew_fishing:golden_snook"
 			}
@@ -637,7 +723,7 @@
 					type: "item"
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [
 				{
@@ -652,8 +738,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 3.5d
+			x: 6.532819d
+			y: 2.65251d
 		}
 	]
 }

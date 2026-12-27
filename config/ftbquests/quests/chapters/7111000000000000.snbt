@@ -7,7 +7,45 @@
 		id: "minecraft:spyglass"
 	}
 	id: "7111000000000000"
-	images: [ ]
+	images: [
+		{
+			alpha: 226
+			click_action: "none:"
+			color: 14343650
+			height: 14.42254d
+			id: "720000000000000C"
+			image: "kubejs:textures/quest/atlas/isles.png"
+			position_locked: 1b
+			rotation: 0.0d
+			width: 21.6338d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.788732d
+			id: "7300000000000C01"
+			image: "kubejs:textures/quest/routes/isles_0.png"
+			order: 1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.239436d
+			x: -0.162978d
+			y: -2.764587d
+		}
+		{
+			click_action: "none:"
+			height: 0.788732d
+			id: "7300000000000C02"
+			image: "kubejs:textures/quest/routes/isles_1.png"
+			order: 1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.408451d
+			x: -0.265594d
+			y: 4.152917d
+		}
+	]
 	order_index: 2
 	quest_links: [ ]
 	quests: [
@@ -33,7 +71,7 @@
 					xp: 35
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				icon: {
@@ -43,8 +81,8 @@
 				structure: "kubejs:windmill_farm"
 				type: "structure"
 			}]
-			x: -3.0d
-			y: -5.0d
+			x: -4.985915d
+			y: -0.94165d
 		}
 		{
 			icon: {
@@ -68,7 +106,7 @@
 					xp: 35
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				icon: {
@@ -78,8 +116,8 @@
 				structure: "kubejs:steam_workshop"
 				type: "structure"
 			}]
-			x: -3.0d
-			y: -2.5d
+			x: -0.156942d
+			y: -1.943662d
 		}
 		{
 			icon: {
@@ -103,7 +141,7 @@
 					xp: 35
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				icon: {
@@ -113,8 +151,8 @@
 				structure: "kubejs:moon_magic_house"
 				type: "structure"
 			}]
-			x: -3.0d
-			y: 0.0d
+			x: 4.792757d
+			y: -0.39839d
 		}
 		{
 			icon: {
@@ -138,7 +176,7 @@
 					xp: 35
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				icon: {
@@ -148,8 +186,8 @@
 				structure: "kubejs:milk_frog"
 				type: "structure"
 			}]
-			x: -3.0d
-			y: 2.5d
+			x: -3.018109d
+			y: 4.06841d
 		}
 		{
 			icon: {
@@ -173,7 +211,7 @@
 					xp: 35
 				}
 			]
-			shape: "square"
+			shape: "circle"
 			size: 1.0d
 			tasks: [{
 				icon: {
@@ -183,8 +221,8 @@
 				structure: "kubejs:zephyr_04"
 				type: "structure"
 			}]
-			x: -3.0d
-			y: 5.0d
+			x: 2.993964d
+			y: 4.152918d
 		}
 		{
 			dependencies: [
@@ -224,10 +262,30 @@
 				item: { count: 1, id: "minecraft:compass" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 0.0d
+			x: -0.265594d
+			y: -0.253521d
 		}
 		{
+			dep_control_pts: {
+				7111000000000101: [
+					-5.638732d
+					5.78179d
+					-2.125654d
+					6.77173d
+				]
+				7111000000000102: [
+					11.371327d
+					-5.228269d
+					12.795874d
+					13.133902d
+				]
+				7111000000000103: [
+					6.651005d
+					5.697283d
+					4.44175d
+					6.687223d
+				]
+			}
 			dependencies: [
 				"7111000000000101"
 				"7111000000000102"
@@ -236,7 +294,7 @@
 				"7111000000000105"
 				"7111000000000106"
 			]
-			hide_dependency_lines: true
+			hide_dependency_lines: false
 			id: "7111000000000107"
 			optional: true
 			rewards: [
@@ -270,8 +328,8 @@
 				item: { count: 1, id: "minecraft:spyglass" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 0.0d
+			x: -0.265594d
+			y: 3.17505d
 		}
 	]
 }
