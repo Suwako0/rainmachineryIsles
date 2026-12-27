@@ -1,0 +1,277 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7111000000000000"
+	group: "7000000000000001"
+	icon: {
+		id: "minecraft:spyglass"
+	}
+	id: "7111000000000000"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:wheat"
+			}
+			id: "7111000000000101"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "7111000000003010"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+				{
+					id: "7111000000003011"
+					type: "xp"
+					xp: 35
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				icon: {
+					id: "minecraft:wheat"
+				}
+				id: "7111000000001010"
+				structure: "kubejs:windmill_farm"
+				type: "structure"
+			}]
+			x: -3.0d
+			y: -5.0d
+		}
+		{
+			icon: {
+				id: "create:cogwheel"
+			}
+			id: "7111000000000102"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7111000000003020"
+					item: {
+						count: 1
+						id: "create:shaft"
+					}
+					type: "item"
+				}
+				{
+					id: "7111000000003021"
+					type: "xp"
+					xp: 35
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				icon: {
+					id: "create:cogwheel"
+				}
+				id: "7111000000001020"
+				structure: "kubejs:steam_workshop"
+				type: "structure"
+			}]
+			x: -3.0d
+			y: -2.5d
+		}
+		{
+			icon: {
+				id: "minecraft:amethyst_shard"
+			}
+			id: "7111000000000103"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "7111000000003030"
+					item: {
+						count: 1
+						id: "minecraft:paper"
+					}
+					type: "item"
+				}
+				{
+					id: "7111000000003031"
+					type: "xp"
+					xp: 35
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				icon: {
+					id: "minecraft:amethyst_shard"
+				}
+				id: "7111000000001030"
+				structure: "kubejs:moon_magic_house"
+				type: "structure"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:ochre_froglight"
+			}
+			id: "7111000000000104"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7111000000003040"
+					item: {
+						count: 1
+						id: "minecraft:honey_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "7111000000003041"
+					type: "xp"
+					xp: 35
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				icon: {
+					id: "minecraft:ochre_froglight"
+				}
+				id: "7111000000001040"
+				structure: "kubejs:milk_frog"
+				type: "structure"
+			}]
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "minecraft:white_wool"
+			}
+			id: "7111000000000105"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "7111000000003050"
+					item: {
+						count: 1
+						id: "minecraft:firework_rocket"
+					}
+					type: "item"
+				}
+				{
+					id: "7111000000003051"
+					type: "xp"
+					xp: 35
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				icon: {
+					id: "minecraft:white_wool"
+				}
+				id: "7111000000001050"
+				structure: "kubejs:zephyr_04"
+				type: "structure"
+			}]
+			x: -3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"7111000000000101"
+				"7111000000000102"
+				"7111000000000103"
+				"7111000000000104"
+				"7111000000000105"
+			]
+			id: "7111000000000106"
+			min_required_dependencies: 3
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7111000000003060"
+					item: {
+						count: 1
+						id: "minecraft:map"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7111000000003061"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [{
+				id: "7111000000001060"
+				item: { count: 1, id: "minecraft:compass" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7111000000000101"
+				"7111000000000102"
+				"7111000000000103"
+				"7111000000000104"
+				"7111000000000105"
+				"7111000000000106"
+			]
+			hide_dependency_lines: true
+			id: "7111000000000107"
+			optional: true
+			rewards: [
+				{
+					id: "7111000000003070"
+					item: {
+						count: 1
+						id: "minecraft:name_tag"
+					}
+					type: "item"
+				}
+				{
+					count: 50
+					id: "7111000000003071"
+					item: {
+						count: 1
+						id: "kubejs:environment_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7111000000003072"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [{
+				id: "7111000000001070"
+				item: { count: 1, id: "minecraft:spyglass" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+}

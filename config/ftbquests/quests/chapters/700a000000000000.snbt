@@ -109,7 +109,7 @@
 					id: "700A000000000304"
 					item: {
 						count: 1
-						id: "simulatedcoasters:red_balloon"
+						id: "minecraft:red_wool"
 					}
 					type: "item"
 				}
@@ -287,59 +287,6 @@
 		}
 		{
 			icon: {
-				id: "create:framed_glass"
-			}
-			id: "700A000000000105"
-			optional: true
-			rewards: [
-				{
-					count: 16
-					id: "700A00000000030A"
-					item: {
-						count: 1
-						id: "create:framed_glass"
-					}
-					type: "item"
-				}
-				{
-					count: 16
-					id: "700A00000000030B"
-					item: {
-						count: 1
-						id: "create:tiled_glass_pane"
-					}
-					type: "item"
-				}
-			]
-			shape: "square"
-			size: 1.0d
-			tasks: [
-				{
-					count: 4L
-					id: "700A00000000020D"
-					item: { count: 1, id: "minecraft:glass" }
-					type: "item"
-				}
-				{
-					count: 4L
-					id: "700A00000000020E"
-					item: { count: 1, id: "create:framed_glass" }
-					optional_task: true
-					type: "item"
-				}
-				{
-					count: 4L
-					id: "700A00000000020F"
-					item: { count: 1, id: "create:tiled_glass" }
-					optional_task: true
-					type: "item"
-				}
-			]
-			x: -4.5d
-			y: 2.5d
-		}
-		{
-			icon: {
 				id: "livingwind:wind_vane"
 			}
 			id: "700A000000000106"
@@ -421,6 +368,52 @@
 			}]
 			x: 2.0d
 			y: 1.25d
+		}
+		{
+			id: "4119DC28CB54B4C2"
+			rewards: [
+				{
+					count: 2
+					id: "1ABFF278770B3EDA"
+					item: {
+						components: {
+							"minecraft:potion_contents": {
+								potion: "frozeneffect:frozen"
+							}
+						}
+						count: 1
+						id: "minecraft:splash_potion"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "19290FCD09ECBFA0"
+					item: {
+						components: {
+							"minecraft:potion_contents": {
+								potion: "frozeneffect:long_frozen"
+							}
+						}
+						count: 1
+						id: "minecraft:splash_potion"
+					}
+					type: "item"
+				}
+				{
+					id: "0F0DCA076480BC21"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "2B3F57CF636D3754"
+				item: { count: 1, id: "minecraft:glass" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 2.5d
 		}
 	]
 }

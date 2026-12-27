@@ -206,11 +206,11 @@
 			id: "7002000000000101"
 			rewards: [
 				{
-					count: 4
+					count: 6
 					id: "7002000000000305"
 					item: {
 						count: 1
-						id: "create:belt_connector"
+						id: "minecraft:dried_kelp"
 					}
 					type: "item"
 				}
@@ -470,6 +470,131 @@
 			}]
 			x: 6.0d
 			y: 2.0d
+		}
+		{
+			dependencies: ["7002000000000101"]
+			id: "7104000000000101"
+			optional: true
+			rewards: [{
+				count: 3
+				id: "7104000000003010"
+				item: {
+					count: 1
+					id: "minecraft:cooked_salmon"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7104000000001010"
+					item: { count: 1, id: "create:copper_diving_helmet" }
+					type: "item"
+				}
+				{
+					id: "7104000000001011"
+					item: { count: 1, id: "create:copper_backtank" }
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7104000000000101"]
+			id: "7104000000000102"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "7104000000003020"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7104000000003021"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7104000000001020"
+				item: { count: 1, id: "create:raw_zinc" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7002000000000101"]
+			id: "7104000000000103"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7104000000003030"
+					item: {
+						count: 1
+						id: "minecraft:book"
+					}
+					type: "item"
+				}
+				{
+					id: "7104000000003031"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				count: 9L
+				id: "7104000000001030"
+				item: { count: 1, id: "kubejs:lapis_ore_dust" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7002000000000107"]
+			id: "7104000000000104"
+			optional: true
+			rewards: [{
+				count: 6
+				id: "7104000000003040"
+				item: {
+					count: 1
+					id: "minecraft:redstone"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7104000000001040"
+					item: { count: 1, id: "minecraft:crafter" }
+					type: "item"
+				}
+				{
+					id: "7104000000001041"
+					item: { count: 1, id: "minecraft:comparator" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 4.0d
 		}
 	]
 }

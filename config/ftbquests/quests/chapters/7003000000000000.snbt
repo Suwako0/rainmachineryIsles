@@ -84,10 +84,10 @@
 				}
 			]
 			x: -5.0d
-			y: -4.5d
+			y: -6.0d
 		}
 		{
-			dependencies: ["7003000000000101"]
+			dependencies: ["7003000000000108"]
 			icon: {
 				id: "create:deployer"
 			}
@@ -127,11 +127,11 @@
 					type: "item"
 				}
 			]
-			x: -2.0d
-			y: -4.5d
+			x: 5.0d
+			y: -3.75d
 		}
 		{
-			dependencies: ["7003000000000102"]
+			dependencies: ["7105000000000101"]
 			icon: {
 				id: "create:belt_connector"
 			}
@@ -142,7 +142,7 @@
 					id: "7003000000000306"
 					item: {
 						count: 1
-						id: "create:brass_funnel"
+						id: "create:andesite_funnel"
 					}
 					type: "item"
 				}
@@ -151,7 +151,7 @@
 					id: "7003000000000307"
 					item: {
 						count: 1
-						id: "create:smart_chute"
+						id: "create:chute"
 					}
 					type: "item"
 				}
@@ -173,11 +173,15 @@
 					type: "item"
 				}
 			]
-			x: 1.0d
-			y: -4.5d
+			x: 0.0d
+			y: -6.0d
 		}
 		{
-			dependencies: ["7003000000000103"]
+			dependencies: [
+				"7003000000000115"
+				"7003000000000102"
+			]
+			hide_dependency_lines: false
 			icon: {
 				id: "create:crushing_wheel"
 			}
@@ -217,23 +221,22 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: -4.5d
+			x: 5.0d
+			y: -6.0d
 		}
 		{
-			dependencies: ["7003000000000104"]
+			dependencies: ["7003000000000103"]
 			icon: {
 				id: "create:encased_fan"
 			}
 			id: "7003000000000115"
-			optional: true
 			rewards: [
 				{
 					count: 2
 					id: "7003000000000328"
 					item: {
 						count: 1
-						id: "create:encased_fan"
+						id: "create:propeller"
 					}
 					type: "item"
 				}
@@ -253,8 +256,8 @@
 				item: { count: 1, id: "create:mechanical_saw" }
 				type: "item"
 			}]
-			x: 7.0d
-			y: -4.5d
+			x: 2.5d
+			y: -6.0d
 		}
 		{
 			dependencies: ["02DCE47C7EAEADE7"]
@@ -366,11 +369,11 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 4
 					id: "700300000000030F"
 					item: {
 						count: 1
-						id: "create:brass_ingot"
+						id: "minecraft:copper_ingot"
 					}
 					type: "item"
 				}
@@ -382,11 +385,14 @@
 				item: { count: 1, id: "create:blaze_burner" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: -1.5d
+			x: -2.5d
+			y: -3.75d
 		}
 		{
-			dependencies: ["7003000000000107"]
+			dependencies: [
+				"7105000000000102"
+				"7105000000000103"
+			]
 			icon: {
 				id: "create:brass_casing"
 			}
@@ -430,7 +436,7 @@
 			y: -1.5d
 		}
 		{
-			dependencies: ["7003000000000108"]
+			dependencies: ["7003000000000102"]
 			id: "7003000000000109"
 			rewards: [
 				{
@@ -470,10 +476,11 @@
 			id: "700300000000010A"
 			rewards: [
 				{
+					count: 4
 					id: "7003000000000314"
 					item: {
 						count: 1
-						id: "create:steam_engine"
+						id: "create:fluid_pipe"
 					}
 					type: "item"
 				}
@@ -937,7 +944,7 @@
 				}
 			]
 			x: 2.5d
-			y: -3.5d
+			y: -3.75d
 		}
 		{
 			dependencies: ["7003000000000108"]
@@ -1053,7 +1060,7 @@
 				type: "item"
 			}]
 			x: 7.5d
-			y: -3.0d
+			y: -3.75d
 		}
 		{
 			dependencies: ["383E2C892B4B16C8"]
@@ -1090,6 +1097,81 @@
 			}]
 			x: 0.0d
 			y: 10.0d
+		}
+		{
+			dependencies: ["7003000000000101"]
+			id: "7105000000000101"
+			rewards: [{
+				count: 4
+				id: "7105000000003010"
+				item: {
+					count: 1
+					id: "create:shaft"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7105000000001010"
+					item: { count: 1, id: "create:gearbox" }
+					type: "item"
+				}
+				{
+					id: "7105000000001011"
+					item: { count: 1, id: "create:speedometer" }
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["7003000000000107"]
+			id: "7105000000000102"
+			rewards: [{
+				count: 8
+				id: "7105000000003020"
+				item: {
+					count: 1
+					id: "minecraft:redstone"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "7105000000001020"
+				item: { count: 1, id: "create:brass_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.75d
+		}
+		{
+			dependencies: ["7003000000000106"]
+			hide_dependency_lines: false
+			id: "7105000000000103"
+			rewards: [{
+				count: 2
+				id: "7105000000003030"
+				item: {
+					count: 1
+					id: "minecraft:quartz"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7105000000001030"
+				item: { count: 1, id: "create:electron_tube" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.5d
 		}
 	]
 }

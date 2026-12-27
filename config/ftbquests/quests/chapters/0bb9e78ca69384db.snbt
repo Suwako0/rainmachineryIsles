@@ -80,7 +80,7 @@
 			id: "0FB47A29A76B9668"
 			rewards: [
 				{
-					count: 10
+					count: 2
 					id: "6CE6ED6D16B7946D"
 					item: {
 						count: 1
@@ -97,7 +97,6 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "25B58E3C215CE89F"
 					item: {
 						count: 1
@@ -125,18 +124,11 @@
 					type: "item"
 				}
 				{
-					id: "69A063DAF0441A91"
-					item: { count: 1, id: "northstar:auto_lander" }
-					type: "item"
-				}
-				{
-					count: 3L
 					id: "553CC6EED3879B1C"
 					item: { count: 1, id: "create:super_glue" }
 					type: "item"
 				}
 				{
-					count: 9L
 					id: "596212C081921245"
 					item: { count: 1, id: "northstar:rocket_thruster" }
 					type: "item"
@@ -201,7 +193,7 @@
 			y: -7.5d
 		}
 		{
-			dependencies: ["7ADE7690444157AC"]
+			dependencies: ["7007000000000104"]
 			icon: {
 				id: "northstar:electrolysis_machine"
 			}
@@ -213,7 +205,7 @@
 					id: "7007000000000301"
 					item: {
 						count: 1
-						id: "northstar:solar_panel"
+						id: "create:fluid_tank"
 					}
 					type: "item"
 				}
@@ -256,11 +248,11 @@
 					type: "item"
 				}
 			]
-			x: -5.0d
-			y: -9.0d
+			x: -4.0d
+			y: 1.5d
 		}
 		{
-			dependencies: ["7007000000000101"]
+			dependencies: ["7101000000000107"]
 			icon: {
 				id: "northstar:solar_panel"
 			}
@@ -666,6 +658,7 @@
 				id: "northstar_planet_addon:red_ironstone"
 			}
 			id: "7007000000000103"
+			optional: true
 			rewards: [
 				{
 					count: 4
@@ -997,7 +990,7 @@
 					id: "7007000000000315"
 					item: {
 						count: 1
-						id: "northstar_planet_addon:sunfish_jam"
+						id: "minecraft:glow_berries"
 					}
 					type: "item"
 				}
@@ -2207,10 +2200,11 @@
 					type: "item"
 				}
 				{
+					count: 4
 					id: "7007000000000341"
 					item: {
 						count: 1
-						id: "northstar:auto_lander"
+						id: "create:fluid_tank"
 					}
 					type: "item"
 				}
@@ -2234,10 +2228,7 @@
 			y: 17.0d
 		}
 		{
-			dependencies: [
-				"7007000000000118"
-				"7007000000000119"
-			]
+			dependencies: ["7007000000000119"]
 			id: "700700000000011B"
 			rewards: [
 				{
@@ -2323,11 +2314,11 @@
 			optional: true
 			rewards: [
 				{
-					count: 2
+					count: 4
 					id: "7007000000000344"
 					item: {
 						count: 1
-						id: "northstar_planet_addon:orbital_piercer_rod"
+						id: "northstar:titanium_sheet"
 					}
 					type: "item"
 				}
@@ -2451,6 +2442,293 @@
 			]
 			x: 5.5d
 			y: 15.0d
+		}
+		{
+			dependencies: ["0665A5AE6D83F8AB"]
+			hide_dependency_lines: true
+			id: "7101000000000101"
+			optional: true
+			rewards: [{
+				count: 2
+				id: "7101000000003010"
+				item: {
+					count: 1
+					id: "create:zinc_ingot"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				count: 3L
+				id: "7101000000001010"
+				item: { count: 1, id: "northstar:rutile_concentrate" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["7101000000000101"]
+			id: "7101000000000102"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "7101000000003020"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					type: "item"
+				}
+				{
+					id: "7101000000003021"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7101000000001020"
+				item: { count: 1, id: "northstar:titanium_tetrachloride_bucket" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -11.5d
+		}
+		{
+			dependencies: ["7101000000000102"]
+			id: "7101000000000103"
+			optional: true
+			rewards: [{
+				count: 2
+				id: "7101000000003030"
+				item: {
+					count: 1
+					id: "create:sturdy_sheet"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7101000000001030"
+				item: { count: 1, id: "northstar:titanium_sheet" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["7101000000000103"]
+			id: "7101000000000104"
+			optional: true
+			rewards: [
+				{
+					count: 3
+					id: "7101000000003040"
+					item: {
+						count: 1
+						id: "create:copper_sheet"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "7101000000003041"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7101000000001040"
+				item: { count: 1, id: "northstar:circuit" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -11.5d
+		}
+		{
+			dependencies: ["7101000000000103"]
+			id: "7101000000000105"
+			optional: true
+			rewards: [{
+				count: 4
+				id: "7101000000003050"
+				item: {
+					count: 1
+					id: "minecraft:iron_ingot"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7101000000001050"
+				item: { count: 1, id: "northstar:hardened_precision_mechanism" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -13.5d
+		}
+		{
+			dependencies: [
+				"7101000000000104"
+				"7101000000000105"
+			]
+			id: "7101000000000106"
+			optional: true
+			rewards: [{
+				id: "7101000000003060"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [{
+				id: "7101000000001060"
+				item: { count: 1, id: "northstar:targeting_computer" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["7ADE7690444157AC"]
+			hide_dependency_lines: false
+			id: "7101000000000107"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "7101000000003070"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					type: "item"
+				}
+				{
+					id: "7101000000003071"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7101000000001070"
+					item: { count: 1, id: "northstar:atmospheric_concentrator" }
+					type: "item"
+				}
+				{
+					id: "7101000000001071"
+					item: { count: 1, id: "northstar:oxygen_filler" }
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["0665A5AE6D83F8AB"]
+			hide_dependency_lines: true
+			id: "7101000000000108"
+			optional: true
+			rewards: [{
+				count: 8
+				id: "7101000000003080"
+				item: {
+					count: 1
+					id: "minecraft:bone_meal"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7101000000001080"
+				item: { count: 1, id: "northstar:biofuel_bucket" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -10.25d
+		}
+		{
+			dependencies: ["753F1BEC85F7F64B"]
+			id: "7101000000000109"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "7101000000003090"
+					item: {
+						count: 1
+						id: "minecraft:paper"
+					}
+					type: "item"
+				}
+				{
+					id: "7101000000003091"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7101000000001090"
+				item: { count: 1, id: "northstar:polished_lunar_sapphire" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7101000000000109"]
+			id: "7101000000000110"
+			optional: true
+			rewards: [{
+				id: "7101000000003100"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "69A063DAF0441A91"
+				item: { count: 1, id: "northstar:auto_lander" }
+				type: "item"
+			}]
+			x: -12.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7101000000000109"]
+			id: "7101000000000111"
+			optional: true
+			rewards: [{
+				id: "7101000000003110"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7101000000001110"
+				item: { count: 1, id: "northstar:interplanetary_navigator" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: -1.75d
 		}
 	]
 }

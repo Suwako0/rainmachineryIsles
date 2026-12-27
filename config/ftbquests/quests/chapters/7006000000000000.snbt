@@ -650,7 +650,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["7006000000000109"]
+			dependencies: ["7006000000000107"]
 			icon: {
 				id: "dimdungeons:item_blank_build_key"
 			}
@@ -694,8 +694,8 @@
 					type: "dimension"
 				}
 			]
-			x: 5.5d
-			y: 0.0d
+			x: -3.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["3CA5851DD8FF7348"]
@@ -730,7 +730,7 @@
 				}
 			]
 			x: -6.5d
-			y: 2.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["787F180D7A09997E"]
@@ -784,10 +784,11 @@
 				}
 			]
 			x: -3.5d
-			y: 2.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["787F180D7A09997E"]
+			hide_dependency_lines: true
 			id: "700600000000010B"
 			rewards: [
 				{
@@ -826,7 +827,7 @@
 				type: "item"
 			}]
 			x: -0.5d
-			y: 2.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["700600000000010B"]
@@ -898,7 +899,7 @@
 				}
 			]
 			x: 2.5d
-			y: 2.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["3CA5851DD8FF7348"]
@@ -934,7 +935,7 @@
 				}
 			]
 			x: -6.5d
-			y: 5.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["700600000000010D"]
@@ -984,7 +985,7 @@
 				}
 			]
 			x: -3.5d
-			y: 5.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["700600000000010E"]
@@ -1053,7 +1054,7 @@
 				}
 			]
 			x: -0.5d
-			y: 5.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["3CA5851DD8FF7348"]
@@ -1099,7 +1100,7 @@
 				}
 			]
 			x: -6.5d
-			y: 7.5d
+			y: 9.0d
 		}
 		{
 			dependencies: ["7006000000000112"]
@@ -1146,7 +1147,7 @@
 				}
 			]
 			x: -3.5d
-			y: 7.5d
+			y: 9.0d
 		}
 		{
 			dependencies: ["7006000000000113"]
@@ -1192,7 +1193,7 @@
 				}
 			]
 			x: -0.5d
-			y: 7.5d
+			y: 9.0d
 		}
 		{
 			dependencies: ["7006000000000114"]
@@ -1260,7 +1261,7 @@
 				}
 			]
 			x: 2.5d
-			y: 7.5d
+			y: 9.0d
 		}
 		{
 			dependencies: ["3CA5851DD8FF7348"]
@@ -1318,7 +1319,7 @@
 				}
 			]
 			x: -6.5d
-			y: 10.0d
+			y: 11.5d
 		}
 		{
 			dependencies: ["7006000000000116"]
@@ -1375,7 +1376,61 @@
 				}
 			]
 			x: -3.5d
-			y: 10.0d
+			y: 11.5d
+		}
+		{
+			id: "7108000000000101"
+			optional: true
+			rewards: [{
+				id: "7108000000003010"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7108000000001010"
+				item: { count: 1, id: "dimdungeons:item_blank_theme_key" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7006000000000108"]
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "7108000000000102"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7108000000003020"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+				{
+					id: "7108000000003021"
+					type: "xp"
+					xp: 45
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "7108000000001020"
+				type: "dimension"
+			}]
+			x: -0.5d
+			y: 2.0d
 		}
 	]
 }

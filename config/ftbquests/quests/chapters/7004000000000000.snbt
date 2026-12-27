@@ -462,10 +462,11 @@
 					type: "item"
 				}
 				{
+					count: 4
 					id: "7004000000000314"
 					item: {
 						count: 1
-						id: "create_submarine:oxygene_diffuser"
+						id: "create:fluid_pipe"
 					}
 					type: "item"
 				}
@@ -554,7 +555,7 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 4
 					id: "7004000000000316"
 					item: {
 						count: 1
@@ -672,6 +673,110 @@
 			]
 			x: 6.0d
 			y: 3.5d
+		}
+		{
+			dependencies: ["049CC9206DAB9CC9"]
+			hide_dependency_lines: true
+			id: "7106000000000101"
+			optional: true
+			rewards: [{
+				count: 4
+				id: "7106000000003010"
+				item: {
+					count: 1
+					id: "create:shaft"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7106000000001010"
+				item: { count: 1, id: "simulated:red_portable_engine" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7106000000000101"]
+			id: "7106000000000102"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "7106000000003020"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7106000000003021"
+					item: {
+						count: 1
+						id: "minecraft:lever"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "7106000000001020"
+					item: { count: 1, id: "offroad:wheel_mount" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "7106000000001021"
+					item: { count: 1, id: "offroad:tire" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7106000000000102"]
+			id: "7106000000000103"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7106000000003030"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+				{
+					id: "7106000000003031"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7106000000001030"
+					item: { count: 1, id: "offroad:borehead_bearing" }
+					type: "item"
+				}
+				{
+					id: "7106000000001031"
+					item: { count: 1, id: "offroad:rockcutting_wheel" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -5.0d
 		}
 	]
 }

@@ -19,10 +19,11 @@
 			optional: true
 			rewards: [
 				{
+					count: 2
 					id: "700B000000000301"
 					item: {
 						count: 1
-						id: "stardew_fishing:cork_bobber"
+						id: "minecraft:barrel"
 					}
 					type: "item"
 				}
@@ -30,7 +31,7 @@
 					id: "700B000000000302"
 					item: {
 						count: 1
-						id: "forthefishking:fishing_journal"
+						id: "minecraft:book"
 					}
 					type: "item"
 				}
@@ -66,7 +67,7 @@
 					id: "700B000000000304"
 					item: {
 						count: 1
-						id: "forthefishking:trophy_bait"
+						id: "minecraft:sweet_berries"
 					}
 					type: "item"
 				}
@@ -238,11 +239,10 @@
 			optional: true
 			rewards: [
 				{
-					count: 4
 					id: "700B00000000030B"
 					item: {
 						count: 1
-						id: "forthefishking:trophy_bait"
+						id: "minecraft:glow_ink_sac"
 					}
 					type: "item"
 				}

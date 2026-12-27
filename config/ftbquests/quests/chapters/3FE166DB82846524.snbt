@@ -316,11 +316,11 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 6
 					id: "7001000000000307"
 					item: {
 						count: 1
-						id: "aeronautics:andesite_propeller"
+						id: "create:shaft"
 					}
 					type: "item"
 				}
@@ -473,12 +473,17 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["7001000000000102"]
+			dependencies: [
+				"7102000000000101"
+				"7102000000000102"
+				"7102000000000103"
+			]
 			hide_until_deps_complete: true
 			icon: {
 				id: "northstar_planet_addon:molten_core_soul"
 			}
 			id: "7001000000000103"
+			min_required_dependencies: 2
 			rewards: [
 				{
 					count: 4
@@ -501,29 +506,11 @@
 			]
 			shape: "hexagon"
 			size: 1.25d
-			tasks: [
-				{
-					entity: "northstar_planet_addon:ares"
-					id: "7001000000000206"
-					optional_task: true
-					type: "kill"
-					value: 1L
-				}
-				{
-					entity: "northstar_planet_addon:mercurius"
-					id: "7001000000000207"
-					type: "kill"
-					value: 1L
-				}
-				{
-					entity: "northstar_planet_addon:janus"
-					id: "7001000000000208"
-					optional_task: true
-					type: "kill"
-					value: 1L
-				}
-			]
-			x: 12.0d
+			tasks: [{
+				id: "7102000000002001"
+				type: "checkmark"
+			}]
+			x: 15.5d
 			y: 0.0d
 		}
 		{
@@ -573,8 +560,62 @@
 					type: "item"
 				}
 			]
-			x: 15.0d
+			x: 18.5d
 			y: 0.0d
+		}
+		{
+			dependencies: ["7001000000000102"]
+			icon: {
+				id: "northstar_planet_addon:molten_core_soul"
+			}
+			id: "7102000000000101"
+			optional: true
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				entity: "northstar_planet_addon:ares"
+				id: "7001000000000206"
+				type: "kill"
+				value: 1L
+			}]
+			x: 12.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7001000000000102"]
+			icon: {
+				id: "northstar_planet_addon:messenger_soul"
+			}
+			id: "7102000000000102"
+			optional: true
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				entity: "northstar_planet_addon:mercurius"
+				id: "7001000000000207"
+				type: "kill"
+				value: 1L
+			}]
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7001000000000102"]
+			icon: {
+				id: "northstar_planet_addon:duality_soul"
+			}
+			id: "7102000000000103"
+			optional: true
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				entity: "northstar_planet_addon:janus"
+				id: "7001000000000208"
+				type: "kill"
+				value: 1L
+			}]
+			x: 12.5d
+			y: 2.5d
 		}
 	]
 }

@@ -540,7 +540,7 @@
 				item: { count: 1, id: "bountifulfares:apple_sapling" }
 				type: "item"
 			}]
-			x: -4.0d
+			x: -4.25d
 			y: 0.0d
 		}
 		{
@@ -564,8 +564,8 @@
 				item: { count: 1, id: "bountifulfares:orange_sapling" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: -0.5d
+			x: -3.15d
+			y: -0.55d
 		}
 		{
 			dependencies: ["4227E09F186789CA"]
@@ -588,8 +588,8 @@
 				item: { count: 1, id: "bountifulfares:lemon_sapling" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: -0.5d
+			x: -1.85d
+			y: -0.55d
 		}
 		{
 			dependencies: ["4227E09F186789CA"]
@@ -612,7 +612,7 @@
 				item: { count: 1, id: "bountifulfares:plum_sapling" }
 				type: "item"
 			}]
-			x: -1.0d
+			x: -0.75d
 			y: 0.0d
 		}
 		{
@@ -660,7 +660,7 @@
 				item: { count: 1, id: "bountifulfares:walnut_sapling" }
 				type: "item"
 			}]
-			x: -0.5d
+			x: -0.25d
 			y: 1.0d
 		}
 		{
@@ -684,7 +684,7 @@
 				item: { count: 1, id: "bountifulfares:golden_apple_sapling" }
 				type: "item"
 			}]
-			x: -4.5d
+			x: -4.75d
 			y: 1.0d
 		}
 		{
@@ -721,6 +721,7 @@
 		}
 		{
 			dependencies: ["5F377F31F1635FC7"]
+			hide_dependency_lines: true
 			id: "51DAA56A35327411"
 			rewards: [
 				{
