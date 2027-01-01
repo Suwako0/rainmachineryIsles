@@ -27,6 +27,20 @@ ServerEvents.recipes(e =>{
         .loops(3)
         //循环次数，默认为5
 
+    //<---------- 为了鱼王 ---------->
+    const fishKingBait = 'forthefishking:fish_king_bait'
+    e.remove({id: fishKingBait})
+    e.shaped(Item.of(fishKingBait, 2), [
+        ' S ',
+        'GBG',
+        ' P '
+    ], {
+        S: 'create:golden_sheet',
+        G: 'minecraft:gold_nugget',
+        B: 'forthefishking:trophy_bait',
+        P: 'minecraft:prismarine_crystals'
+    }).id(fishKingBait)
+
     //<---------- TACZ ---------->
     e.replaceInput({output:'tacz:gun_smith_table'},'minecraft:iron_ingot', 'create:iron_sheet')
     e.replaceInput({output:'tacz:workbench_c'},'minecraft:iron_ingot', 'create:iron_sheet')
