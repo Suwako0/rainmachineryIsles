@@ -12,38 +12,62 @@
 			alpha: 226
 			click_action: "none:"
 			color: 14343650
-			height: 13.83784d
+			height: 15.058824d
 			id: "720000000000000B"
 			image: "kubejs:textures/quest/atlas/fish.png"
 			position_locked: 1b
 			rotation: 0.0d
-			width: 20.75676d
+			width: 22.588235d
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			click_action: "none:"
-			height: 0.756757d
+			height: 0.823529d
 			id: "7300000000000B01"
 			image: "kubejs:textures/quest/routes/fish_0.png"
 			order: 1
 			position_locked: 1b
 			rotation: 0.0d
-			width: 2.148649d
-			x: -7.175677d
-			y: -2.594595d
+			width: 2.338235d
+			x: -7.796218d
+			y: -1.260504d
 		}
 		{
 			click_action: "none:"
-			height: 0.756757d
+			height: 0.823529d
 			id: "7300000000000B02"
 			image: "kubejs:textures/quest/routes/fish_1.png"
 			order: 1
 			position_locked: 1b
 			rotation: 0.0d
-			width: 2.148649d
-			x: 1.337838d
-			y: -2.015444d
+			width: 1.955882d
+			x: -0.64916d
+			y: -2.962185d
+		}
+		{
+			click_action: "none:"
+			height: 0.823529d
+			id: "7300000000000B03"
+			image: "kubejs:textures/quest/routes/fish_2.png"
+			order: 1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.338235d
+			x: 1.228992d
+			y: 2.155462d
+		}
+		{
+			click_action: "none:"
+			height: 0.823529d
+			id: "7300000000000B04"
+			image: "kubejs:textures/quest/routes/fish_3.png"
+			order: 1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.573529d
+			x: -5.653361d
+			y: -3.642857d
 		}
 	]
 	order_index: 2
@@ -75,123 +99,109 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.45d
+			size: 1.4d
 			tasks: [{
 				id: "700B000000000201"
 				item: { count: 1, id: "minecraft:fishing_rod" }
 				type: "item"
 			}]
-			x: -7.169884d
-			y: -1.586873d
+			x: -7.789916d
+			y: -0.138655d
 		}
 		{
-			dependencies: ["700B000000000101"]
+			dependencies: ["700B000000000105"]
 			icon: {
-				id: "stardew_fishing:cork_bobber"
+				id: "forthefishking:fish_specimen"
 			}
-			id: "700B000000000102"
+			id: "740B000000000101"
 			optional: true
 			rewards: [
 				{
-					id: "700B000000000303"
+					count: 6
+					id: "740B000000003010"
 					item: {
 						count: 1
-						id: "stardew_fishing:trap_bobber"
+						id: "minecraft:oak_planks"
 					}
 					type: "item"
 				}
-				{
-					count: 4
-					id: "700B000000000304"
-					item: {
-						count: 1
-						id: "minecraft:sweet_berries"
-					}
-					type: "item"
-				}
-			]
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					id: "700B000000000202"
-					item: { count: 1, id: "stardew_fishing:cork_bobber" }
-					type: "item"
-				}
-				{
-					id: "700B000000000203"
-					item: { count: 1, id: "stardew_fishing:trap_bobber" }
-					optional_task: true
-					type: "item"
-				}
-			]
-			x: -5.270271d
-			y: -1.795367d
-		}
-		{
-			dependencies: ["700B000000000102"]
-			icon: {
-				id: "stardew_fishing:sonar_bobber"
-			}
-			id: "700B000000000103"
-			optional: true
-			rewards: [
-				{
-					id: "700B000000000305"
-					item: {
-						count: 1
-						id: "stardew_fishing:treasure_bobber"
-					}
-					type: "item"
-				}
-				{
-					count: 60
-					id: "700B000000000306"
-					item: {
-						count: 1
-						id: "kubejs:environment_coin"
-					}
-					type: "item"
-				}
-			]
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					id: "700B000000000204"
-					item: { count: 1, id: "stardew_fishing:sonar_bobber" }
-					type: "item"
-				}
-				{
-					id: "700B000000000205"
-					item: { count: 1, id: "stardew_fishing:treasure_bobber" }
-					optional_task: true
-					type: "item"
-				}
-			]
-			x: -3.474904d
-			y: -1.783784d
-		}
-		{
-			dependencies: ["700B000000000103"]
-			icon: {
-				id: "stardew_fishing:quality_bobber"
-			}
-			id: "700B000000000104"
-			optional: true
-			rewards: [
 				{
 					count: 2
-					id: "700B000000000307"
+					id: "740B000000003011"
 					item: {
 						count: 1
-						id: "stardew_fishing:fish_display"
+						id: "minecraft:iron_nugget"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "740B000000000201"
+				item: { count: 1, id: "forthefishking:fish_specimen" }
+				type: "item"
+			}]
+			x: -3.138655d
+			y: -0.428571d
+		}
+		{
+			dependencies: ["740B000000000101"]
+			icon: {
+				id: "forthefishking:oak_specimen_mount"
+			}
+			id: "740B000000000102"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "740B000000003020"
+					item: {
+						count: 1
+						id: "minecraft:stick"
 					}
 					type: "item"
 				}
 				{
-					count: 100
-					id: "700B000000000308"
+					count: 2
+					id: "740B000000003021"
+					item: {
+						count: 1
+						id: "minecraft:lantern"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "740B000000000202"
+				item: { count: 1, id: "forthefishking:oak_specimen_mount" }
+				type: "item"
+			}]
+			x: -0.655462d
+			y: -2.004202d
+		}
+		{
+			dependencies: ["740B000000000102"]
+			icon: {
+				id: "forthefishking:fish_specimen"
+			}
+			id: "740B000000000103"
+			optional: true
+			rewards: [
+				{
+					count: 3
+					id: "740B000000003030"
+					item: {
+						count: 1
+						id: "minecraft:leather"
+					}
+					type: "item"
+				}
+				{
+					count: 20
+					id: "740B000000003031"
 					item: {
 						count: 1
 						id: "kubejs:environment_coin"
@@ -201,33 +211,17 @@
 			]
 			shape: "circle"
 			size: 1.0d
-			tasks: [
-				{
-					id: "700B000000000206"
-					item: { count: 1, id: "stardew_fishing:quality_bobber" }
-					type: "item"
-				}
-				{
-					id: "700B000000000207"
-					item: { count: 1, id: "stardew_fishing:fish_display" }
-					optional_task: true
-					type: "item"
-				}
-			]
-			x: -1.749035d
-			y: -2.015444d
+			tasks: [{
+				count: 3L
+				id: "740B000000000203"
+				item: { count: 1, id: "forthefishking:fish_specimen" }
+				type: "item"
+			}]
+			x: 1.210084d
+			y: -1.915966d
 		}
 		{
-			dep_control_pts: {
-				700B000000000101: [
-					-5.18919d
-					-2.687259d
-					-2.015444d
-					-2.513514d
-				]
-			}
 			dependencies: ["700B000000000101"]
-			hide_dependency_lines: false
 			icon: {
 				id: "bettervannilafishes:scallop_meat"
 			}
@@ -235,7 +229,7 @@
 			optional: true
 			rewards: [
 				{
-					count: 4
+					count: 2
 					id: "700B000000000309"
 					item: {
 						count: 1
@@ -244,7 +238,7 @@
 					type: "item"
 				}
 				{
-					count: 80
+					count: 30
 					id: "700B00000000030A"
 					item: {
 						count: 1
@@ -274,10 +268,11 @@
 					type: "item"
 				}
 			]
-			x: 0.312741d
-			y: -2.861004d
+			x: -7.033613d
+			y: 2.218487d
 		}
 		{
+			dependencies: ["700B000000000101"]
 			icon: {
 				id: "forthefishking:fishing_journal"
 			}
@@ -293,31 +288,34 @@
 					type: "item"
 				}
 				{
+					count: 3
 					id: "700B00000000030C"
 					item: {
 						count: 1
-						id: "forthefishking:oak_specimen_mount"
+						id: "minecraft:sweet_berries"
 					}
 					type: "item"
 				}
 			]
 			shape: "hexagon"
-			size: 1.45d
+			size: 1.2d
 			tasks: [{
 				id: "700B00000000020B"
 				item: { count: 1, id: "forthefishking:fishing_journal" }
 				type: "item"
 			}]
-			x: 1.343629d
-			y: -1.007722d
+			x: -5.558824d
+			y: -0.743697d
 		}
 		{
 			dependencies: ["700B000000000105"]
+			icon: {
+				id: "forthefishking:trophy_bait"
+			}
 			id: "700B000000000106"
 			optional: true
 			rewards: [
 				{
-					count: 4
 					id: "700B00000000030D"
 					item: {
 						count: 1
@@ -326,11 +324,11 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "700B00000000030E"
 					item: {
 						count: 1
-						id: "minecraft:sweet_berries"
+						id: "minecraft:gold_nugget"
 					}
 					type: "item"
 				}
@@ -343,16 +341,19 @@
 				item: { count: 1, id: "forthefishking:trophy_bait" }
 				type: "item"
 			}]
-			x: 3.173745d
-			y: -1.471042d
+			x: -5.647059d
+			y: -2.672269d
 		}
 		{
 			dependencies: ["700B000000000106"]
+			icon: {
+				id: "forthefishking:fish_king_bait"
+			}
 			id: "700B000000000107"
 			optional: true
 			rewards: [
 				{
-					count: 4
+					count: 2
 					id: "700B00000000030F"
 					item: {
 						count: 1
@@ -361,7 +362,7 @@
 					type: "item"
 				}
 				{
-					count: 80
+					count: 35
 					id: "700B000000000310"
 					item: {
 						count: 1
@@ -370,19 +371,19 @@
 					type: "item"
 				}
 			]
-			shape: "circle"
-			size: 1.0d
+			shape: "hexagon"
+			size: 1.17d
 			tasks: [{
 				count: 2L
 				id: "700B00000000020D"
 				item: { count: 1, id: "forthefishking:fish_king_bait" }
 				type: "item"
 			}]
-			x: 4.552124d
-			y: -2.027027d
+			x: -3.239496d
+			y: -2.546218d
 		}
 		{
-			dependencies: ["700B000000000107"]
+			dependencies: ["740B000000000103"]
 			icon: {
 				id: "forthefishking:specimen_case"
 			}
@@ -390,7 +391,6 @@
 			optional: true
 			rewards: [
 				{
-					count: 2
 					id: "700B000000000311"
 					item: {
 						count: 1
@@ -399,7 +399,6 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "700B000000000312"
 					item: {
 						count: 1
@@ -423,8 +422,8 @@
 					type: "item"
 				}
 			]
-			x: 5.779923d
-			y: -2.617761d
+			x: 3.655462d
+			y: -1.39916d
 		}
 		{
 			dependencies: ["700B000000000108"]
@@ -435,7 +434,7 @@
 			optional: true
 			rewards: [
 				{
-					count: 4
+					count: 3
 					id: "700B000000000313"
 					item: {
 						count: 1
@@ -444,7 +443,7 @@
 					type: "item"
 				}
 				{
-					count: 200
+					count: 80
 					id: "700B000000000314"
 					item: {
 						count: 1
@@ -455,11 +454,11 @@
 				{
 					id: "700B000000000315"
 					type: "xp"
-					xp: 300
+					xp: 140
 				}
 			]
 			shape: "hexagon"
-			size: 1.45d
+			size: 1.4d
 			tasks: [
 				{
 					id: "700B000000000210"
@@ -473,37 +472,139 @@
 					type: "item"
 				}
 			]
-			x: 6.972973d
-			y: -3.277992d
+			x: 6.277311d
+			y: -0.995798d
 		}
 		{
-			dep_control_pts: {
-				700B000000000101: [
-					-7.216217d
-					0.474903d
-					-7.204634d
-					1.714286d
-				]
-			}
 			dependencies: ["700B000000000101"]
-			hide_dependency_lines: false
 			icon: {
-				id: "stardew_fishing:blazing_oarfish"
+				id: "forthefishking:empty_live_fish_bag"
 			}
-			id: "700B00000000010B"
+			id: "740B00000000010A"
 			optional: true
 			rewards: [
 				{
-					id: "700B000000000316"
+					count: 3
+					id: "740B0000000030A0"
 					item: {
 						count: 1
-						id: "stardew_fishing:fish_display"
+						id: "minecraft:kelp"
 					}
 					type: "item"
 				}
 				{
-					count: 120
-					id: "700B000000000317"
+					count: 4
+					id: "740B0000000030A1"
+					item: {
+						count: 1
+						id: "minecraft:glass"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "740B00000000020A"
+				item: { count: 1, id: "forthefishking:empty_live_fish_bag" }
+				type: "item"
+			}]
+			x: -3.542017d
+			y: 0.844538d
+		}
+		{
+			dependencies: ["740B00000000010A"]
+			icon: {
+				id: "forthefishking:live_fish_bag"
+			}
+			id: "740B00000000010B"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "740B0000000030B0"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "740B0000000030B1"
+					item: {
+						count: 1
+						id: "minecraft:glass"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "740B00000000020B"
+				item: { count: 1, id: "forthefishking:live_fish_bag" }
+				type: "item"
+			}]
+			x: -0.945378d
+			y: 1.890756d
+		}
+		{
+			dependencies: ["740B00000000010B"]
+			icon: {
+				id: "forthefishking:aquarium_controller"
+			}
+			id: "740B00000000010C"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "740B0000000030C0"
+					item: {
+						count: 1
+						id: "minecraft:glass"
+					}
+					type: "item"
+				}
+				{
+					id: "740B0000000030C1"
+					item: {
+						count: 1
+						id: "minecraft:sea_lantern"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "740B00000000020C"
+				item: { count: 1, id: "forthefishking:aquarium_controller" }
+				type: "item"
+			}]
+			x: 1.222689d
+			y: 3.10084d
+		}
+		{
+			dependencies: ["740B00000000010C"]
+			icon: {
+				id: "forthefishking:live_fish_bag"
+			}
+			id: "740B00000000010D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "740B0000000030D0"
+					item: {
+						count: 1
+						id: "forthefishking:empty_live_fish_bag"
+					}
+					type: "item"
+				}
+				{
+					count: 30
+					id: "740B0000000030D1"
 					item: {
 						count: 1
 						id: "kubejs:environment_coin"
@@ -513,233 +614,35 @@
 			]
 			shape: "circle"
 			size: 1.0d
-			tasks: [
-				{
-					id: "700B000000000212"
-					item: { count: 1, id: "stardew_fishing:blazing_oarfish" }
-					type: "item"
-				}
-				{
-					id: "700B000000000213"
-					item: { count: 1, id: "stardew_fishing:cyclops_mahimahi" }
-					optional_task: true
-					type: "item"
-				}
-			]
-			x: -7.07722d
-			y: 2.53668d
+			tasks: [{
+				count: 3L
+				id: "740B00000000020D"
+				item: { count: 1, id: "forthefishking:live_fish_bag" }
+				type: "item"
+			}]
+			x: 3.668067d
+			y: 3.617647d
 		}
 		{
-			dep_control_pts: {
-				700B000000000101: [
-					-6.057916d
-					2.03861d
-					-4.552124d
-					2.988417d
-				]
-			}
-			dependencies: ["700B000000000101"]
-			hide_dependency_lines: false
+			dependencies: ["740B00000000010D"]
 			icon: {
-				id: "stardew_fishing:goliath_grouper"
+				id: "minecraft:tropical_fish_bucket"
 			}
-			id: "700B00000000010C"
+			id: "740B00000000010E"
 			optional: true
-			rewards: [
-				{
-					id: "700B000000000318"
-					item: {
-						count: 1
-						id: "stardew_fishing:fish_display"
-					}
-					type: "item"
-				}
-				{
-					count: 120
-					id: "700B000000000319"
-					item: {
-						count: 1
-						id: "kubejs:environment_coin"
-					}
-					type: "item"
-				}
-			]
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					id: "700B000000000214"
-					item: { count: 1, id: "stardew_fishing:goliath_grouper" }
-					type: "item"
-				}
-				{
-					id: "700B000000000215"
-					item: { count: 1, id: "stardew_fishing:storm_tarpon" }
-					optional_task: true
-					type: "item"
-				}
-			]
-			x: -3.127413d
-			y: 3.440154d
-		}
-		{
-			dep_control_pts: {
-				700B000000000101: [
-					-5.166024d
-					1.494209d
-					-2.293437d
-					1.749035d
-				]
-			}
-			dependencies: ["700B000000000101"]
-			hide_dependency_lines: false
-			icon: {
-				id: "stardew_fishing:crystalline_snakehead"
-			}
-			id: "700B00000000010D"
-			optional: true
-			rewards: [
-				{
-					id: "700B00000000031A"
-					item: {
-						count: 1
-						id: "stardew_fishing:fish_display"
-					}
-					type: "item"
-				}
-				{
-					count: 120
-					id: "700B00000000031B"
-					item: {
-						count: 1
-						id: "kubejs:environment_coin"
-					}
-					type: "item"
-				}
-			]
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					id: "700B000000000216"
-					item: { count: 1, id: "stardew_fishing:crystalline_snakehead" }
-					type: "item"
-				}
-				{
-					id: "700B000000000217"
-					item: { count: 1, id: "stardew_fishing:demon_gar" }
-					optional_task: true
-					type: "item"
-				}
-			]
-			x: -0.196911d
-			y: 2.559846d
-		}
-		{
-			dep_control_pts: {
-				700B000000000101: [
-					-3.845561d
-					0.972973d
-					2.189189d
-					0.84556d
-				]
-			}
-			dependencies: ["700B000000000101"]
-			hide_dependency_lines: false
-			icon: {
-				id: "stardew_fishing:chromatic_arapaima"
-			}
-			id: "700B00000000010E"
-			optional: true
-			rewards: [
-				{
-					id: "700B00000000031C"
-					item: {
-						count: 1
-						id: "stardew_fishing:fish_display"
-					}
-					type: "item"
-				}
-				{
-					count: 120
-					id: "700B00000000031D"
-					item: {
-						count: 1
-						id: "kubejs:environment_coin"
-					}
-					type: "item"
-				}
-			]
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					id: "700B000000000218"
-					item: { count: 1, id: "stardew_fishing:chromatic_arapaima" }
-					type: "item"
-				}
-				{
-					id: "700B000000000219"
-					item: { count: 1, id: "stardew_fishing:vampire_payara" }
-					optional_task: true
-					type: "item"
-				}
-			]
-			x: 3.23166d
-			y: 3.162162d
-		}
-		{
-			dep_control_pts: {
-				700B000000000101: [
-					-3.72973d
-					0.301158d
-					5.594595d
-					-0.092664d
-				]
-			}
-			dependencies: ["700B000000000101"]
-			hide_dependency_lines: false
-			icon: {
-				id: "stardew_fishing:golden_snook"
-			}
-			id: "700B00000000010F"
-			optional: true
-			rewards: [
-				{
-					id: "700B00000000031E"
-					item: {
-						count: 1
-						id: "stardew_fishing:fish_display"
-					}
-					type: "item"
-				}
-				{
-					count: 120
-					id: "700B00000000031F"
-					item: {
-						count: 1
-						id: "kubejs:environment_coin"
-					}
-					type: "item"
-				}
-			]
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					id: "700B00000000021A"
-					item: { count: 1, id: "stardew_fishing:golden_snook" }
-					type: "item"
-				}
-				{
-					id: "700B00000000021B"
-					item: { count: 1, id: "stardew_fishing:sabretoothed_tigerfish" }
-					optional_task: true
-					type: "item"
-				}
-			]
-			x: 6.532819d
-			y: 2.65251d
+			rewards: [{
+				id: "740B0000000030E0"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [{
+				id: "740B00000000020E"
+				type: "checkmark"
+			}]
+			x: 6.277311d
+			y: 3.882353d
 		}
 	]
 }

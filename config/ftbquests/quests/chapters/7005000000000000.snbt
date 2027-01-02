@@ -45,6 +45,30 @@
 			x: -6.495919d
 			y: 4.089796d
 		}
+		{
+			click_action: "none:"
+			height: 0.771429d
+			id: "7300000000000803"
+			image: "kubejs:textures/quest/routes/ranch_2.png"
+			order: 1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.128571d
+			x: 0.226531d
+			y: -4.897959d
+		}
+		{
+			click_action: "none:"
+			height: 0.771429d
+			id: "7300000000000804"
+			image: "kubejs:textures/quest/routes/ranch_3.png"
+			order: 1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.128571d
+			x: -7.977551d
+			y: -2.914286d
+		}
 	]
 	order_index: 2
 	quest_links: [
@@ -533,6 +557,125 @@
 			}]
 			x: 3.930612d
 			y: -2.706122d
+		}
+		{
+			dependencies: ["7005000000000109"]
+			icon: {
+				id: "ecologicalgarden:genetic_analyzer"
+			}
+			id: "7405000000000101"
+			optional: true
+			rewards: [{
+				id: "7405000000000301"
+				item: {
+					count: 1
+					id: "minecraft:iron_ingot"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "7405000000000201"
+				item: { count: 1, id: "ecologicalgarden:genetic_analyzer" }
+				type: "item"
+			}]
+			x: 0.232653d
+			y: -3.942857d
+		}
+		{
+			dependencies: ["7405000000000101"]
+			icon: {
+				id: "ecologicalgarden:gene_glasses"
+			}
+			id: "7405000000000102"
+			optional: true
+			rewards: [{
+				id: "7405000000000302"
+				item: {
+					count: 1
+					id: "minecraft:name_tag"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "7405000000000202"
+				item: { count: 1, id: "ecologicalgarden:gene_glasses" }
+				type: "item"
+			}]
+			x: 2.387755d
+			y: -4.959184d
+		}
+		{
+			dependencies: ["7405000000000101"]
+			icon: {
+				id: "ecologicalgarden:breeding_advisor"
+			}
+			id: "7405000000000103"
+			optional: true
+			rewards: [{
+				id: "7405000000000303"
+				type: "xp"
+				xp: 65
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "7405000000000203"
+				item: { count: 1, id: "ecologicalgarden:breeding_advisor" }
+				type: "item"
+			}]
+			x: 2.889796d
+			y: -3.465306d
+		}
+		{
+			icon: {
+				id: "ecologicalgarden:chunk_claimer"
+			}
+			id: "7405000000000104"
+			optional: true
+			rewards: [{
+				count: 6
+				id: "7405000000000304"
+				item: {
+					count: 1
+					id: "minecraft:oak_fence"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "7405000000000204"
+				item: { count: 1, id: "ecologicalgarden:chunk_claimer" }
+				type: "item"
+			}]
+			x: -7.971429d
+			y: -1.897959d
+		}
+		{
+			dependencies: ["7405000000000104"]
+			icon: {
+				id: "ecologicalgarden:trading_station"
+			}
+			id: "7405000000000105"
+			optional: true
+			rewards: [{
+				id: "7405000000000305"
+				type: "xp"
+				xp: 35
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "7405000000000205"
+				item: { count: 1, id: "ecologicalgarden:trading_station" }
+				type: "item"
+			}]
+			x: -6.612245d
+			y: -1.653061d
 		}
 	]
 }
